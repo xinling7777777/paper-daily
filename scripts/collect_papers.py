@@ -36,10 +36,10 @@ DEFAULT_OUTPUT = Path("web/data/papers.json")
 DEFAULT_CONFERENCE_OUTPUT = Path("web/data/conference_papers.json")
 RETAINED_MATCH_LEVELS = {"high", "medium"}
 DEFAULT_MAX_NEW_PAPERS = 50
-DEFAULT_MAX_STORED_PAPERS = 50
+DEFAULT_MAX_STORED_PAPERS = 3000
 DEFAULT_MAX_NEW_CONFERENCE_PAPERS = 50
-DEFAULT_MAX_STORED_CONFERENCE_PAPERS = 300
-DEFAULT_MAX_DATA_BYTES = 8 * 1024 * 1024
+DEFAULT_MAX_STORED_CONFERENCE_PAPERS = 1000
+DEFAULT_MAX_DATA_BYTES = 64 * 1024 * 1024
 DEFAULT_RECENT_HISTORY_DAYS = 45
 TRANSIENT_HTTP_CODES = {429, 500, 502, 503, 504}
 DBLP_TRANSIENT_HTTP_CODES = {429, 502, 503, 504}
@@ -316,6 +316,8 @@ def load_issue_config(default_config: dict[str, Any]) -> dict[str, Any]:
         return default_config
 
     for issue in issues:
+        if env_flag("OWNER_CONFIG_ONLY") and issue.get("user", {}).get("login", "").lower() != repository.split("/")[0].lower():
+            continue
         if "pull_request" in issue:
             continue
         if issue.get("title", "").strip().lower() == title.lower():
@@ -1443,16 +1445,37 @@ def fetch_semantic_recommendations(topic: Topic, seed_papers: list[dict[str, Any
                 expanded.append(candidate)
     return dedupe_papers(expanded)[:settings["max_expanded_papers_per_topic"]]
 
+def dated_queries(queries: list[str], per_query: int, provider: str):
+    """Spread a long manual catch-up across the gap instead of only fetching the newest results."""
+    days = env_int("CATCH_UP_DAYS", 0)
+    if days <= 14:
+        for query in queries:
+            yield query, per_query, {}
+        return
+    today = dt.datetime.now(dt.timezone.utc).date()
+    start = today - dt.timedelta(days=days)
+    slots = min(4, (days + 27) // 28)
+    for index in range(slots):
+        left = start + dt.timedelta(days=index * (days + 1) // slots)
+        right = start + dt.timedelta(days=(index + 1) * (days + 1) // slots - 1)
+        dates = f"from-pub-date:{left},until-pub-date:{right}"
+        if provider == "openalex":
+            dates = f"from-publication-date:{left},to-publication-date:{right}"
+        for query in queries:
+            yield query, (per_query + slots - 1) // slots, {"filter": dates}
+
+
 def fetch_openalex(topic: Topic, max_results: int, source: SourceConfig) -> list[dict[str, Any]]:
     papers = []
     queries = topic_search_queries(topic)
     per_query = max(5, min(25, max_results))
     mailto = os.getenv("CONTACT_EMAIL") or os.getenv("OPENALEX_EMAIL")
 
-    for query in queries:
+    for query, size, filters in dated_queries(queries, per_query, "openalex"):
         params = {
+            **filters,
             "search": query,
-            "per-page": str(per_query),
+            "per-page": str(size),
             "sort": "publication_date:desc",
         }
         if mailto:
@@ -1488,10 +1511,11 @@ def fetch_crossref(topic: Topic, max_results: int, source: SourceConfig) -> list
     mailto = os.getenv("CONTACT_EMAIL") or os.getenv("CROSSREF_EMAIL")
     headers = {"User-Agent": f"paper-daily-collector/1.0 (mailto:{mailto or 'unknown@example.com'})"}
 
-    for query in queries:
+    for query, size, filters in dated_queries(queries, per_query, "crossref"):
         params = {
+            **filters,
             "query.bibliographic": query,
-            "rows": str(per_query),
+            "rows": str(size),
             "sort": "published",
             "order": "desc",
         }
@@ -2378,6 +2402,7 @@ def merge_with_retained_papers(
 ) -> tuple[list[dict[str, Any]], dict[str, int]]:
     existing_papers = existing_payload.get("papers", []) if isinstance(existing_payload, dict) else []
     existing_generated_at = str(existing_payload.get("generated_at_iso") or existing_payload.get("generated_at") or now.isoformat())
+    keep_history = env_flag("KEEP_PAPER_HISTORY")
     retained_by_key: dict[str, dict[str, Any]] = {}
     dropped_low = 0
     retained_recent = 0
@@ -2386,6 +2411,9 @@ def merge_with_retained_papers(
             continue
         key = paper_key(paper)
         if not key:
+            continue
+        if keep_history:
+            retained_by_key[key] = paper
             continue
         seen_at = parse_datetime(str(paper.get("first_seen_at") or paper.get("last_seen_at") or existing_generated_at))
         is_recent = bool(
@@ -2414,6 +2442,8 @@ def merge_with_retained_papers(
         key = paper_key(paper)
         previous = retained_by_key.get(key)
         if previous:
+            if keep_history and previous.get("chinese_summary") and not paper.get("chinese_summary", {}).get("translation"):
+                paper["chinese_summary"] = previous["chinese_summary"]
             paper.setdefault("first_seen_at", previous.get("first_seen_at") or existing_generated_at)
         else:
             paper.setdefault("first_seen_at", now_iso)
@@ -2501,6 +2531,8 @@ def collect(
 ) -> dict[str, Any]:
     default_config = load_json(config_path)
     config = load_issue_config(default_config)
+    if env_flag("OWNER_CONFIG_ONLY") and config is default_config:
+        raise RuntimeError("Owner's Research Interests issue unavailable; keeping the last published snapshot.")
     topics = parse_topics(config)
     sources = parse_sources(config)
     now = dt.datetime.now(dt.timezone.utc)
@@ -2632,6 +2664,8 @@ def collect(
         all_candidates.append(copy.deepcopy(cached_paper))
         cached_conference_candidate_count += 1
 
+    if env_flag("KEEP_PAPER_HISTORY") and successful_fetches <= successful_conference_fetches:
+        raise RuntimeError("No daily source responded; keeping the last successful snapshot.")
     if successful_fetches == 0 and failed_fetches > 0 and (existing_payload.get("papers") or existing_conference_payload.get("papers")):
         print("All configured sources failed; preserving existing paper data.", file=sys.stderr)
 
@@ -2652,6 +2686,7 @@ def collect(
             expansion_count += len(topic_expanded)
             print(f"Expanded {topic.name}: {len(topic_expanded)} related/citation candidates", flush=True)
 
+    known_daily = {paper_identity_key(p) for p in existing_payload["papers"]} if env_flag("KEEP_PAPER_HISTORY") else set()
     recent_papers = []
     daily_backfill_candidates = []
     filtered_low_relevance = 0
@@ -2667,6 +2702,8 @@ def collect(
         is_conference_paper = paper.get("source_type") == "conference"
         if not is_conference_paper:
             raw_daily_candidate_count += 1
+            if paper_identity_key(paper) in known_daily:
+                continue
         activity_at = paper_activity_datetime(paper)
         in_primary_window = is_conference_paper or activity_at >= cutoff
         in_backfill_window = (
@@ -2888,7 +2925,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--conference-output", type=Path, default=Path(os.getenv("CONFERENCE_OUTPUT", str(DEFAULT_CONFERENCE_OUTPUT))))
     parser.add_argument("--days", type=int, default=int(os.getenv("LOOKBACK_DAYS", "7")))
-    parser.add_argument("--max-per-topic", type=int, default=int(os.getenv("MAX_PER_TOPIC", "25")))
+    parser.add_argument("--max-per-topic", type=int, default=int(os.getenv("MAX_PER_TOPIC", "30")))
     parser.add_argument("--max-summaries", type=int, default=int(os.getenv("MAX_SUMMARIES", "40")))
     parser.add_argument("--max-new-papers", type=int, default=int(os.getenv("MAX_NEW_PAPERS", str(DEFAULT_MAX_NEW_PAPERS))))
     parser.add_argument("--max-stored-papers", type=int, default=int(os.getenv("MAX_STORED_PAPERS", str(DEFAULT_MAX_STORED_PAPERS))))
