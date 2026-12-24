@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 14 Oct 2026 00:42:50 +0000",
-  "generated_at_iso": "2026-10-14T00:42:50.168431+00:00",
+  "generated_at": "Thu, 24 Dec 2026 09:18:43 +0000",
+  "generated_at_iso": "2026-12-24T09:18:43.465296+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -1811,7 +1811,7 @@
       },
       "first_seen_at": "2026-10-11T00:33:49.525788+00:00",
       "last_seen_at": "2026-10-14T00:42:50.168431+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7214775572",
@@ -3034,6 +3034,164 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7225345971",
+      "source": "OpenAlex",
+      "title": "Biomimicry-informed deconstruction of the cognitive system for Sino–Western hybrid architecture: A case study of Lushan UNESCO Global Geopark",
+      "authors": [
+        "Lyuxin Xiong",
+        "Tanot Unjah",
+        "Mazlan Mohd Tahir"
+      ],
+      "summary": "Sino–Western hybrid architecture serves as a medium for cross-cultural exchange; however, its preservation faces two major challenges: unclear conservation standards and differing perceptions of cultural value. The hybrid architectural forms at Lushan developed in response to local terrain and climate, but the difficulty in defining authenticity for such buildings complicates conservation efforts. This study examines the villa cluster in Guling town, Lushan, employing biomimicry not as a design methodology but as an analytical framework to evaluate hybrid heritage through characteristics of environmental adaptation. Based on a literature review, field surveys of 45 villas, and interviews with 15 participants, including residents, heritage managers, and scholars, the study analyzes environmental adaptation, hybrid architectural styles, typological classification, and preservation challenges. The investigation reveals that, despite differing cultural origins, both Chinese and Western building traditions in Guling town developed similar responses to mountainous conditions, suggesting that environmental adaptation provides common ground for heritage evaluation that transcends cultural boundaries. Accordingly, a four-dimensional preservation framework is proposed that integrates function and culture, coordinates ecology and heritage, links landscape and narrative, and incorporates community participation. The framework addresses the methodological challenge of evaluating buildings rooted in multiple cultural traditions without privileging either lineage. Limitations of the study include its qualitative approach and focus on a single site. Nevertheless, the findings offer insights for conserving comparable hybrid architecture in other mountainous areas and point toward future research on developing quantitative indicators of environmental adaptation.",
+      "published": "2026-11-05T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7225345971",
+      "doi": "https://doi.org/10.36922/jcau026020006",
+      "pdf_url": "https://article.accscience.com/journal/JCAU/online_first/jcau026020006/article_jcau0260200061_b363ea.pdf",
+      "oa_url": "https://doi.org/10.36922/jcau026020006",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.36922/jcau026020006",
+      "publisher_url": "https://doi.org/10.36922/jcau026020006",
+      "open_access": true,
+      "license": "hybrid",
+      "categories": [
+        "Deconstruction (building)",
+        "Cultural heritage",
+        "Architectural engineering",
+        "Architecture",
+        "Field (mathematics)",
+        "Environmental resource management",
+        "Sociology",
+        "Function (biology)"
+      ],
+      "seed_topic": "sino_japanese_korean_architectural_exchange",
+      "search_query": "Sino-Japanese architectural exchange",
+      "matches": [
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.52,
+          "level": "medium",
+          "reason": "关键词命中：cultural exchange；建筑领域语境：cultural exchange、preservation、conservation",
+          "keyword_hits": [
+            "cultural exchange"
+          ],
+          "domain_hits": [
+            "cultural exchange",
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.78,
+          "domain_validation_reason": "研究对象为庐山牯岭中西合璧历史别墅群及其遗产保护与真实性评价，属于历史建筑与建筑遗产范畴，虽侧重中西交流而非中日韩交流，但仍属相关领域。",
+          "llm_reason": "论文涉及中西建筑文化交流与混合建筑遗产保护，命中cultural exchange、preservation、conservation等关键词，但其核心是中西混合建筑而非中日韩建筑交流，且聚焦环境适应性与保护框架，与您研究中日韩建筑形式、建造技术、城市规划、宗教建筑及知识传播本土化的直接关联较弱，需人工复核是否可作为跨文化建筑适应与遗产保护的比较参照。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.462,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.462,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "sino_japanese_korean_architectural_exchange",
+        "topic_name": "中日韩建筑文化交流",
+        "score": 0.52,
+        "level": "medium",
+        "reason": "关键词命中：cultural exchange；建筑领域语境：cultural exchange、preservation、conservation",
+        "keyword_hits": [
+          "cultural exchange"
+        ],
+        "domain_hits": [
+          "cultural exchange",
+          "preservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.78,
+        "domain_validation_reason": "研究对象为庐山牯岭中西合璧历史别墅群及其遗产保护与真实性评价，属于历史建筑与建筑遗产范畴，虽侧重中西交流而非中日韩交流，但仍属相关领域。",
+        "llm_reason": "论文涉及中西建筑文化交流与混合建筑遗产保护，命中cultural exchange、preservation、conservation等关键词，但其核心是中西混合建筑而非中日韩建筑交流，且聚焦环境适应性与保护框架，与您研究中日韩建筑形式、建造技术、城市规划、宗教建筑及知识传播本土化的直接关联较弱，需人工复核是否可作为跨文化建筑适应与遗产保护的比较参照。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是中西混合建筑遗产在保护中面临的两大难题：保护标准不明确，以及不同文化背景对文化价值的认知差异导致真实性难以界定，从而阻碍保护工作。",
+        "method": "研究以庐山牯岭镇别墅群为案例，将仿生学作为分析框架而非设计方法，通过文献综述、对45栋别墅的实地调查以及对15位参与者（居民、遗产管理者、学者）的访谈，分析环境适应性、混合建筑风格、类型学分类和保护挑战。",
+        "innovation": "论文提出以环境适应性作为超越文化边界的遗产评价共同基础，并据此构建四维保护框架，整合功能与文化、协调生态与遗产、连接景观与叙事、纳入社区参与，从而避免在评价多重文化传统的建筑时偏袒任一文化谱系。",
+        "evidence": "摘要报告了文献综述、45栋别墅实地调查和15位参与者访谈的定性证据，发现尽管文化起源不同，牯岭镇的中西建筑传统对山地条件发展出相似的应对方式；但未提供定量指标或对比实验数据。",
+        "limitations": "研究采用定性方法且仅聚焦单一地点，结论向其他山地混合建筑推广需谨慎；摘要未说明样本选择标准、访谈分析方法和框架的实际验证效果，需阅读全文确认。",
+        "why_relevant": "论文涉及中西建筑文化交流与混合建筑遗产保护，命中cultural exchange、preservation、conservation等关键词，但其核心是中西混合建筑而非中日韩建筑交流，且聚焦环境适应性与保护框架，与您研究中日韩建筑形式、建造技术、城市规划、宗教建筑及知识传播本土化的直接关联较弱，需人工复核是否可作为跨文化建筑适应与遗产保护的比较参照。",
+        "translation": "中西混合建筑是跨文化交流的媒介；然而，其保护面临两大挑战：保护标准不明确，以及文化价值认知存在差异。庐山的混合建筑形式是针对当地地形和气候发展而来的，但此类建筑的真实性难以界定，使保护工作复杂化。本研究考察庐山牯岭镇的别墅群，将仿生学不作为设计方法，而是作为分析框架，通过环境适应特征来评估混合遗产。基于文献综述、对45栋别墅的实地调查以及对15位参与者（包括居民、遗产管理者和学者）的访谈，研究分析了环境适应性、混合建筑风格、类型学分类和保护挑战。调查表明，尽管文化起源不同，牯岭镇的中西建筑传统对山地条件发展出了相似的应对方式，这表明环境适应性为超越文化边界的遗产评价提供了共同基础。据此，研究提出一个四维保护框架，整合功能与文化、协调生态与遗产、连接景观与叙事，并纳入社区参与。该框架应对了在不偏袒任一文化谱系的情况下评价植根于多重文化传统的建筑这一方法学挑战。研究的局限包括采用定性方法且聚焦单一地点。尽管如此，研究结果为保护其他山地地区的类似混合建筑提供了启示，并指向未来开发环境适应性定量指标的研究方向。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7214299284",
       "source": "OpenAlex",
       "title": "The Round Tower, Portsmouth. Historic Building Record",
@@ -3367,7 +3525,7 @@
       },
       "first_seen_at": "2026-10-14T00:42:50.168431+00:00",
       "last_seen_at": "2026-10-14T00:42:50.168431+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7220393371",
@@ -6113,6 +6271,154 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2611.29071v1",
+      "source": "arXiv",
+      "title": "Projecting Beauty: Transferring Image Aesthetic Analysis onto 3D Heritage and Urban Scenes",
+      "authors": [
+        "Sophia Kovalenko",
+        "Alexander M. Rusnak",
+        "Vittoria Meroni",
+        "Yasmine Kroknes-Gomez",
+        "Frédéric Kaplan"
+      ],
+      "summary": "Judgments about the beauty of buildings and streets inform architectural design, urban planning, and heritage conservation, yet increasingly rely on scanned 3D models over material fabric. Automatic aesthetic assessment remains largely confined to 2D photographs. We ask what survives when image aesthetic assessment crosses this dimensional gap to produce dense, per-point aesthetic descriptions of heritage and urban point clouds. We examine three routes that sidestep costly, and sometimes ethically dubious, human labeling at scale: (1) lifting scalar scores from image aesthetic models (NIMA, SAAN) onto geometry; (2) training Aesthetic Visual Analysis (AVA) regression heads on frozen vision backbones (DINOv3, TIPS, SigLIP2, PE, RADSeg) or, in a 3D-native variant, a generalist point encoder on feed-forward AVA reconstructions; and (3) querying lifted vision-language features with a natural-language aesthetic label, taking similarity as a score. The two supervised routes transfer poorly: heads fitting AVA in-domain produce architectural class profiles that neither reproduce one another nor track other signals, while the 3D-native probe stays near chance due to reconstruction geometry quality. Text querying is markedly more coherent. Projecting out the class-text direction from point features raises mean cross-model agreement on architectural part profiles from +0.035 to +0.352, and from +0.113 to +0.293 per point; the four backbones passing a semantic sanity check correlate at 0.31-0.73, while the failing one remains an outlier. Since model agreement is not agreement with human aesthetic perception, we detail a part-aware rating protocol to clarify where human and automatic ratings disagree. We provide a reproducible transfer protocol, an account of which pseudo-labeling routes carry signal, and dense aesthetic pseudo-labels meant as hypotheses rather than ground truth.",
+      "published": "2026-11-21T22:19:28Z",
+      "updated": "2026-11-21T22:19:28Z",
+      "paper_url": "http://arxiv.org/abs/2611.29071v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.29071v1",
+      "oa_url": "http://arxiv.org/abs/2611.29071v1",
+      "repository_url": "http://arxiv.org/abs/2611.29071v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.29071v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.CV",
+        "cs.CY"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.445,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文直接涉及遗产保护语境下的建筑与街道美学判断，并处理扫描三维遗产与城市点云，与关键词heritage conservation、built heritage、historic buildings及历史城市景观的美学评估相关。但其核心是计算机视觉方法迁移与伪标签生成，并非保护修复、再利用或遗产管理实践；对历史建筑与历史城镇保护研究属于方法层面的间接相关，需人工复核其点云数据是否覆盖历史城镇或历史街区场景。"
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.289,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.445,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+        "keyword_hits": [
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "heritage conservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文直接涉及遗产保护语境下的建筑与街道美学判断，并处理扫描三维遗产与城市点云，与关键词heritage conservation、built heritage、historic buildings及历史城市景观的美学评估相关。但其核心是计算机视觉方法迁移与伪标签生成，并非保护修复、再利用或遗产管理实践；对历史建筑与历史城镇保护研究属于方法层面的间接相关，需人工复核其点云数据是否覆盖历史城镇或历史街区场景。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是：当建筑与街道的美学判断越来越依赖扫描三维模型而非实体材质时，如何将原本局限于二维照片的图像美学评估迁移到遗产与城市点云上，生成逐点的密集美学描述。",
+        "method": "论文比较三条避免大规模人工标注的迁移路线：一是将NIMA、SAAN等图像美学模型的标量分数提升到几何上；二是在冻结视觉骨干（DINOv3、TIPS、SigLIP2、PE、RADSeg）上训练AVA回归头，或用通用点编码器做3D原生变体；三是用自然语言美学标签查询提升后的视觉-语言特征，以相似度作为分数。作者还提出从点特征中投影去除类别-文本方向，并设计部件感知评分协议来比较人机评分差异。",
+        "innovation": "论文系统比较了三条伪标签迁移路线在2D到3D美学评估中的有效性，发现监督路线迁移效果差而文本查询更连贯；提出投影去除类别-文本方向以提升跨模型一致性；并提供可复现的迁移协议和密集美学伪标签，明确将其定位为假设而非真值。",
+        "evidence": "摘要报告：两条监督路线迁移效果差，AVA域内拟合的回归头产生的建筑类别画像彼此不一致且不追踪其他信号，3D原生探针因重建几何质量接近随机；文本查询明显更连贯，投影去除类别-文本方向后，建筑部件画像的平均跨模型一致性从+0.035升至+0.352，逐点从+0.113升至+0.293；通过语义合理性检查的四个骨干相关性为0.31-0.73，未通过者仍为离群值。作者强调模型间一致性不等于与人类美学感知一致。",
+        "limitations": "摘要未说明所用遗产与城市点云数据集的具体规模、来源和建筑类型覆盖；未报告与人类评分对比的定量结果，仅提出部件感知评分协议；伪标签被明确定位为假设而非真值，实际可用性需全文验证；跨模型一致性提升是否对应真实美学判断改善仍不明确。",
+        "why_relevant": "论文直接涉及遗产保护语境下的建筑与街道美学判断，并处理扫描三维遗产与城市点云，与关键词heritage conservation、built heritage、historic buildings及历史城市景观的美学评估相关。但其核心是计算机视觉方法迁移与伪标签生成，并非保护修复、再利用或遗产管理实践；对历史建筑与历史城镇保护研究属于方法层面的间接相关，需人工复核其点云数据是否覆盖历史城镇或历史街区场景。",
+        "translation": "关于建筑与街道之美的判断影响着建筑设计、城市规划和遗产保护，但这些判断正日益依赖扫描三维模型而非实体材质。自动美学评估在很大程度上仍局限于二维照片。我们追问：当图像美学评估跨越这一维度鸿沟、为遗产与城市点云生成密集的逐点美学描述时，什么得以保留？我们考察三条路线，以规避大规模人工标注的高昂成本及有时存在的伦理问题：（1）将图像美学模型（NIMA、SAAN）的标量分数提升到几何上；（2）在冻结视觉骨干（DINOv3、TIPS、SigLIP2、PE、RADSeg）上训练美学视觉分析（AVA）回归头，或在3D原生变体中使用通用点编码器处理前馈AVA重建；（3）用自然语言美学标签查询提升后的视觉-语言特征，以相似度作为分数。两条监督路线迁移效果不佳：在AVA域内拟合的回归头产生的建筑类别画像既不能相互复现，也不追踪其他信号，而3D原生探针因重建几何质量接近随机水平。文本查询明显更为连贯。从点特征中投影去除类别-文本方向后，建筑部件画像的平均跨模型一致性从+0.035升至+0.352，逐点一致性从+0.113升至+0.293；通过语义合理性检查的四个骨干相关性为0.31-0.73，而未通过者仍为离群值。由于模型间一致性并不等于与人类美学感知一致，我们详述了一套部件感知评分协议，以厘清人类评分与自动评分在何处存在分歧。我们提供了可复现的迁移协议、关于哪些伪标签路线携带信号的说明，以及作为假设而非真值的密集美学伪标签。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7221094832",
       "source": "OpenAlex",
       "title": "Authorized heritage discourse and community agency: the uneven dynamics of heritagization in Vietnam",
@@ -8292,6 +8598,2021 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2608.29426v2",
+      "source": "arXiv",
+      "title": "Kōmē: 3D Self-Supervision at City Scale",
+      "authors": [
+        "Alexander Rusnak",
+        "Sophia Kovalenko",
+        "Jingru Wang",
+        "Ismail Moudden",
+        "Xiru Wang",
+        "Frédéric Kaplan"
+      ],
+      "summary": "Reliable semantic representations derived from city-scale 3D models are increasingly important for urban analysis, infrastructure monitoring, autonomous systems, and heritage conservation. However, urban scenes of large spatial extent captured through aerial surveying differ substantially from the indoor, object-level, and self-driving LiDAR data used to pretrain most 3D self-supervised models. We introduce Kōmē, to our knowledge the first application of Sketched Isotropic Gaussian Regularization (SIGReg) as an objective for a native point cloud encoder, and evaluate it through a frozen-feature benchmark spanning fourteen city- and building-scale corpora. Kōmē combines geometrically matched cosine invariance, SIGReg, and VICReg-style anti-collapse terms with a 12.8k-scene outdoor pretraining mixture and gravity-preserving spatial view sampling. Controlled ablations show that this objective outperforms student--teacher architecture alternatives, as well as Kōmē versions without anti-collapse terms, on the same representative outdoor corpus. On three pretraining-disjoint city datasets, Kōmē reaches $23.8\\%$ mean mIoU versus $16.3\\%$ for the next-best encoder under high-capacity frozen probing, and $17.3\\%$ versus $16.1\\%$ at a matched point and voxel budget. The same city-scale lead holds on datasets whose training sets were seen in pretraining. On localized terrestrial captures with fine-grained facade and streetscape labels, the ranking reverses. Our results show that distributionally-regularized joint embedding architectures can be successful on challenging city-scale 3D scenes, and that transfer improves when self-supervision is designed for the capture geometry and spatial context of this domain while also revealing the limits of this specialization.",
+      "published": "2026-08-29T20:07:51Z",
+      "updated": "2026-12-11T09:21:39Z",
+      "paper_url": "http://arxiv.org/abs/2608.29426v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.29426v2",
+      "oa_url": "http://arxiv.org/abs/2608.29426v2",
+      "repository_url": "http://arxiv.org/abs/2608.29426v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2608.29426v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.376,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文明确将遗产保护列为城市级3D语义表征的应用场景之一，且其城市尺度点云自监督方法可潜在支撑历史城镇、历史街区与建筑遗产的大范围三维语义分析。但摘要未提供遗产保护专项实验，关键词命中仅为heritage conservation，属于方法层面的间接相关，需人工复核其是否适用于历史建筑细粒度立面与街区保护任务。"
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.251,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.251,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.376,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+        "keyword_hits": [
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "heritage conservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文明确将遗产保护列为城市级3D语义表征的应用场景之一，且其城市尺度点云自监督方法可潜在支撑历史城镇、历史街区与建筑遗产的大范围三维语义分析。但摘要未提供遗产保护专项实验，关键词命中仅为heritage conservation，属于方法层面的间接相关，需人工复核其是否适用于历史建筑细粒度立面与街区保护任务。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是：现有3D自监督预训练模型主要基于室内、物体级或自动驾驶LiDAR数据，难以适配航空测绘获取的大范围城市级点云场景，导致城市尺度3D语义表征不可靠。",
+        "method": "提出Kōmē，首次将Sketched Isotropic Gaussian Regularization（SIGReg）作为原生点云编码器的训练目标，并结合几何匹配的余弦不变性、VICReg式防坍缩项、12.8k场景户外预训练混合数据以及保持重力的空间视图采样。通过冻结特征基准在14个城市与建筑尺度语料库上评估。",
+        "innovation": "首次将SIGReg用于原生点云编码器；设计面向航空城市点云采集几何与空间上下文的自监督目标，融合几何匹配余弦不变性、SIGReg和防坍缩正则；通过受控消融证明该目标优于学生-教师架构替代方案及无防坍缩项的版本。",
+        "evidence": "在三个预训练不相交的城市数据集上，高容量冻结探测下Kōmē达到23.8%平均mIoU，次优编码器为16.3%；在匹配点与体素预算下为17.3%对16.1%。在训练集曾见于预训练的数据集上保持城市尺度领先；但在细粒度立面与街景标注的局部地面捕获数据上排名反转。",
+        "limitations": "摘要未说明遗产保护场景的具体实验或应用验证；方法在局部地面捕获的细粒度立面与街景标注上表现反转，说明其城市尺度专业化存在迁移边界；需阅读全文确认计算成本、数据依赖及对历史建筑/街区细粒度语义的实际适用性。",
+        "why_relevant": "论文明确将遗产保护列为城市级3D语义表征的应用场景之一，且其城市尺度点云自监督方法可潜在支撑历史城镇、历史街区与建筑遗产的大范围三维语义分析。但摘要未提供遗产保护专项实验，关键词命中仅为heritage conservation，属于方法层面的间接相关，需人工复核其是否适用于历史建筑细粒度立面与街区保护任务。",
+        "translation": "从城市级3D模型中获得可靠的语义表征，对于城市分析、基础设施监测、自主系统和遗产保护日益重要。然而，通过航空测绘获取的大空间范围城市场景，与用于预训练大多数3D自监督模型的室内、物体级和自动驾驶LiDAR数据存在显著差异。我们提出Kōmē，据我们所知，这是首次将Sketched Isotropic Gaussian Regularization（SIGReg）作为原生点云编码器目标函数的应用，并通过覆盖十四个城市与建筑尺度语料库的冻结特征基准对其进行评估。Kōmē将几何匹配的余弦不变性、SIGReg和VICReg式防坍缩项，与12.8k场景户外预训练混合数据及保持重力的空间视图采样相结合。受控消融表明，在同一代表性户外语料库上，该目标优于学生-教师架构替代方案，也优于不含防坍缩项的Kōmē版本。在三个预训练不相交的城市数据集上，高容量冻结探测下Kōmē达到23.8%平均mIoU，次优编码器为16.3%；在匹配点与体素预算下为17.3%对16.1%。在训练集曾见于预训练的数据集上，同样的城市尺度领先优势依然成立。在具有细粒度立面与街景标注的局部地面捕获数据上，排名发生反转。我们的结果表明，分布正则化的联合嵌入架构可以在具有挑战性的城市尺度3D场景中取得成功，并且当自监督针对该领域的采集几何与空间上下文进行设计时，迁移效果会提升，同时也揭示了这种专业化的局限。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "openalex:W7222582435",
+      "source": "OpenAlex",
+      "title": "Trowels to Terabytes: Accessibility and Re-use of Heritage Data at the Archaeology Data Service",
+      "authors": [
+        "Nicky Garland"
+      ],
+      "summary": "The Archaeology Data Service is the leading digital repository for archaeology and heritage in the UK. The core activity of the ADS is the long-term digital preservation of the data entrusted to our care — a vital undertaking for the heritage sector — and its dissemination in accordance with the FAIR data principles. We achieve this through precise standards and metadata schemas that ensure findability and interoperability, and through open, accessible collections that maximise reuse by others. In this talk, I'll explore what accessibility looks like in practice at the ADS — from our commitment to open access data, to the usability of our collection interfaces and data catalogue. which allow users to explore these vast datasets. I'll also share recent research into how often this legacy data is being repurposed, along with examples of how our collections have been reused by others. Finally, I'll present some of the ways we're encouraging users to engage more directly with our collections — including the wider use of DOIs and the launch of new interfaces — so we can better understand how the data we care for is reused, and ensure it remains as useful as possible for others. The accessibility and reuse challenges faced by the ADS — and the lessons we've learnt in exploring these issues — are far from unique to archaeology, and I hope they offer useful takeaways for anyone grappling with similar questions in their own field.",
+      "published": "2026-10-20T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7222582435",
+      "doi": "https://doi.org/10.5281/zenodo.23423463",
+      "pdf_url": "",
+      "oa_url": "https://doi.org/10.5281/zenodo.23423463",
+      "repository_url": "https://doi.org/10.5281/zenodo.23423463",
+      "doi_url": "https://doi.org/10.5281/zenodo.23423463",
+      "publisher_url": "https://doi.org/10.5281/zenodo.23423463",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Metadata",
+        "World Wide Web",
+        "Reuse",
+        "Usability",
+        "Service (business)",
+        "Computer science",
+        "Cultural heritage",
+        "Open data"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "retrieval_method": "openalex_related",
+      "retrieval_seed": "Creating Big Data: Reflections on Working with Heterogeneous Archaeological Data from Two Diverse Heritage Regions in South Asia and Africa",
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.331,
+          "level": "low",
+          "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "openalex_related",
+          "llm_reason": "论文涉及数字遗产、开放数据、元数据标准与数据复用，与研究方向中的digital heritage、heritage conservation及数字记录数据的长期管理与再利用有间接关联；但未涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑记录等核心主题，属于遗产数据基础设施层面的泛泛相关，需人工复核其与建筑遗产具体场景的衔接。"
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.312,
+          "level": "low",
+          "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "openalex_related"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.294,
+          "level": "low",
+          "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "openalex_related"
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.294,
+          "level": "low",
+          "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "openalex_related"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.294,
+          "level": "low",
+          "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "openalex_related"
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.331,
+        "level": "low",
+        "reason": "建筑领域语境：preservation；发现路径：openalex_related",
+        "keyword_hits": [],
+        "domain_hits": [
+          "preservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "openalex_related",
+        "llm_reason": "论文涉及数字遗产、开放数据、元数据标准与数据复用，与研究方向中的digital heritage、heritage conservation及数字记录数据的长期管理与再利用有间接关联；但未涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑记录等核心主题，属于遗产数据基础设施层面的泛泛相关，需人工复核其与建筑遗产具体场景的衔接。"
+      },
+      "chinese_summary": {
+        "problem": "考古与遗产领域长期保存的数字数据如何实现可发现、可访问和可复用，以及如何评估和促进这些数据的实际再利用。",
+        "method": "介绍考古数据服务（ADS）作为数字仓储的实践：通过精确的标准与元数据模式保障数据的可发现性与互操作性，依托开放可访问的馆藏与数据目录界面支持用户探索，并利用DOI和新型界面追踪与促进数据复用。",
+        "innovation": "系统性地将FAIR原则落地为遗产数据仓储的元数据标准、开放馆藏与用户界面实践；分享对既有数据被复用频率的近期研究及复用案例；通过DOI推广与新界面提升数据复用可见性与用户参与度。",
+        "evidence": "摘要为报告性介绍，提及ADS的长期数字保存与传播实践、对数据复用频率的近期研究、复用案例、DOI推广及新界面发布，但未给出具体实验数据、统计结果或系统评估指标。",
+        "limitations": "摘要未提供复用频率研究的具体方法、样本与量化结果，也未说明界面可用性评估方式；需阅读全文或报告材料确认其证据强度与可推广性。",
+        "why_relevant": "论文涉及数字遗产、开放数据、元数据标准与数据复用，与研究方向中的digital heritage、heritage conservation及数字记录数据的长期管理与再利用有间接关联；但未涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑记录等核心主题，属于遗产数据基础设施层面的泛泛相关，需人工复核其与建筑遗产具体场景的衔接。",
+        "translation": "考古数据服务（ADS）是英国考古与遗产领域领先的数字仓储机构。ADS的核心工作是对托付给我们的数据进行长期数字保存——这对遗产领域是一项至关重要的事业——并按照FAIR数据原则进行传播。我们通过精确的标准和元数据模式来实现这一点，以确保数据的可发现性和互操作性，并通过开放、可访问的馆藏最大限度地促进他人的再利用。在本次报告中，我将探讨ADS在实践中如何体现可访问性——从我们对开放获取数据的承诺，到我们馆藏界面和数据目录的可用性，这些界面让用户能够探索这些庞大的数据集。我还将分享近期关于这些既有数据被重新利用频率的研究，以及我们的馆藏被他人复用的案例。最后，我将介绍我们鼓励用户更直接地参与馆藏的一些方式——包括更广泛地使用DOI和推出新界面——以便我们更好地理解所保管的数据如何被复用，并确保它们对他人尽可能有用。ADS面临的可访问性与复用挑战——以及我们在探索这些问题中学到的经验——远非考古学所独有，我希望它们能为任何在自己领域应对类似问题的人提供有益的启示。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2610.38800v1",
+      "source": "arXiv",
+      "title": "When Relevant Code Is Wrong: Runtime-Aware Context for AI Coding Agents",
+      "authors": [
+        "Wesley K. G. Assunção",
+        "Ramesh Periyathambi"
+      ],
+      "summary": "AI coding agents increasingly rely on retrieved code and development history to guide software changes. However, highly relevant artifacts may describe implementations that are inactive or incompatible with the target deployment. Neither semantic similarity nor recency establishes whether retrieved information remains applicable under feature flags, architectural migrations, and deployment-specific configurations. We challenge relevance-oriented retrieval by introducing operational context validity, a task-, deployment-, and time-dependent criterion for determining whether software evidence can legitimately guide implementation decisions. We instantiate this new retrieval principle in CASE, an agent-agnostic framework that connects repository artifacts with runtime configurations and architectural evolution, classifies evidence as valid, invalid, or unknown, and generates context packages distinguishing actionable guidance from historical rationale and unresolved constraints. We investigate its feasibility through a reproducible preliminary evaluation involving six development tasks, 15 artifacts, and three deployments. Conventional retrieval exposes 16 incompatible artifact occurrences as actionable, whereas CASE excludes them while retaining all applicable artifacts under the prototype's reference rules. Recency filtering reduces valid recall to 0.43, while removing feature-flag evidence from CASE reduces it to 0.13. Although these results demonstrate feasibility rather than improvements in coding-agent correctness, they reveal limitations of relevance-based retrieval and motivate a new research direction: enabling coding agents to reason not only about which information is relevant, but also whether it remains operationally valid.",
+      "published": "2026-10-28T20:05:15Z",
+      "updated": "2026-10-28T20:05:15Z",
+      "paper_url": "http://arxiv.org/abs/2610.38800v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.38800v1",
+      "oa_url": "http://arxiv.org/abs/2610.38800v1",
+      "repository_url": "http://arxiv.org/abs/2610.38800v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2610.38800v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.SE"
+      ],
+      "seed_topic": "historical_architectural_evolution_typology",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+          "keyword_hits": [
+            "architectural evolution"
+          ],
+          "domain_hits": [
+            "architectural evolution"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "仅命中关键词“architectural evolution”，但论文中的 architectural evolution 指软件架构迁移，而非历史建筑或传统建筑形式的演变、转型与类型学发展；与历史建筑形态、空间组织、功能变化和建造体系的历史演化没有实质关联。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.27,
+        "level": "low",
+        "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+        "keyword_hits": [
+          "architectural evolution"
+        ],
+        "domain_hits": [
+          "architectural evolution"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "仅命中关键词“architectural evolution”，但论文中的 architectural evolution 指软件架构迁移，而非历史建筑或传统建筑形式的演变、转型与类型学发展；与历史建筑形态、空间组织、功能变化和建造体系的历史演化没有实质关联。"
+      },
+      "chinese_summary": {
+        "problem": "AI 编码代理依赖检索到的代码和开发历史来指导软件修改，但语义相关或较新的制品可能描述已失效或与目标部署不兼容的实现，现有检索无法判断这些信息在特性开关、架构迁移和部署配置下是否仍然适用。",
+        "method": "论文提出“操作上下文有效性”原则，并实现 CASE 框架：将仓库制品与运行时配置和架构演化信息关联，把证据分类为有效、无效或未知，并生成区分可执行指导、历史依据和未解决约束的上下文包。",
+        "innovation": "论文将检索标准从“相关性”推进到“操作有效性”，提出任务、部署和时间依赖的证据有效性判据；CASE 框架把仓库制品、运行时配置与架构演化连接起来，并对证据进行有效/无效/未知分类和上下文包生成。",
+        "evidence": "摘要报告了一项可复现的初步评估，涉及 6 个开发任务、15 个制品和 3 个部署：传统检索将 16 个不兼容制品出现暴露为可执行指导，而 CASE 在原型参考规则下排除了这些不兼容项并保留了所有适用制品；近期性过滤使有效召回降至 0.43，从 CASE 中移除特性开关证据后有效召回降至 0.13。作者明确说明这些结果证明可行性，而非编码代理正确性的提升。",
+        "limitations": "评估规模较小且为初步可行性验证，未证明对编码代理最终正确性的提升；原型参考规则、证据分类的准确性以及不同仓库和部署环境下的泛化能力需阅读全文确认。",
+        "why_relevant": "仅命中关键词“architectural evolution”，但论文中的 architectural evolution 指软件架构迁移，而非历史建筑或传统建筑形式的演变、转型与类型学发展；与历史建筑形态、空间组织、功能变化和建造体系的历史演化没有实质关联。",
+        "translation": "AI 编码代理越来越依赖检索到的代码和开发历史来指导软件修改。然而，高度相关的制品可能描述的是已停用或与目标部署不兼容的实现。无论是语义相似性还是新近程度，都不能确定检索到的信息在特性开关、架构迁移和部署特定配置下是否仍然适用。我们通过引入操作上下文有效性来挑战以相关性为导向的检索；这是一种依赖于任务、部署和时间的判据，用于确定软件证据是否可以合理地指导实现决策。我们在 CASE 中实例化了这一新的检索原则，这是一个与代理无关的框架，它将仓库制品与运行时配置和架构演化连接起来，将证据分类为有效、无效或未知，并生成区分可执行指导、历史依据和未解决约束的上下文包。我们通过一项可复现的初步评估研究其可行性，该评估涉及六个开发任务、15 个制品和三个部署。传统检索将 16 个不兼容制品出现暴露为可执行指导，而 CASE 在原型参考规则下排除了它们，同时保留了所有适用制品。近期性过滤将有效召回降至 0.43，而从 CASE 中移除特性开关证据则将其降至 0.13。尽管这些结果证明的是可行性而非编码代理正确性的提升，但它们揭示了基于相关性的检索的局限性，并引出一个新的研究方向：使编码代理不仅能够推理哪些信息是相关的，还能够推理这些信息是否仍然在操作上有效。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "openalex:W7221846130",
+      "source": "OpenAlex",
+      "title": "Multidisciplinary collaboration and workflows on heritage building information modelling (HBIM) projects: a framework for improvement",
+      "authors": [
+        "Y. Chen",
+        "William Henry Collinge"
+      ],
+      "summary": "Purpose Heritage building information modelling (HBIM) projects face significant challenges, especially in relation to multidisciplinary collaboration and project workflows. This paper aims to examine HBIM work processes, presenting a practical framework to improve HBIM workflows and multidisciplinary collaboration occurring on construction heritage projects. Design/methodology/approach An initial deductive literature review provides a foundation for the study by identifying thematic HBIM industry challenges. An inductive, interpretivist and qualitative examination of HBIM combines survey questionnaire with case study and in-depth interviews to provide a holistic understanding of the opportunities and challenges confronting practitioners. Findings Findings indicate that HBIM offers great potential for improving heritage protection, but challenges around data management, human factors, technical issues and training skills remain. A resulting framework for improvement identifies five key outcomes around which improvement depends: team coordination; sharing of knowledge; standards and industry specifications; technical tools and training/education. Recommendations are rooted to case study evidence and practitioner opinion; the paper highlights the need for further research to refine practices globally. Originality/value The research contributes to the Heritage Building Information Modelling (HBIM) literature through the focused analysis of project work processes and multidisciplinary collaboration, resulting in an improvement framework for industry. The combination of literature review analysis, survey findings, case study examination and practitioner interviews provides a reliable dataset for the arguments made.",
+      "published": "2026-11-05T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7221846130",
+      "doi": "https://doi.org/10.1108/jedt-05-2026-0289",
+      "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/246501/3/JEDT%20Revised%20paper%20Untracked%205%20October%202026.pdf",
+      "oa_url": "https://eprints.whiterose.ac.uk/id/eprint/246501/",
+      "repository_url": "https://eprints.whiterose.ac.uk/id/eprint/246501/",
+      "doi_url": "https://doi.org/10.1108/jedt-05-2026-0289",
+      "publisher_url": "https://doi.org/10.1108/jedt-05-2026-0289",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Workflow",
+        "Multidisciplinary approach",
+        "Building information modeling",
+        "Knowledge management",
+        "Work (physics)",
+        "Engineering",
+        "Thematic analysis",
+        "Engineering management"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.267,
+          "level": "low",
+          "reason": "关键词命中：HBIM；建筑领域语境：HBIM",
+          "keyword_hits": [
+            "HBIM"
+          ],
+          "domain_hits": [
+            "HBIM"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.9,
+          "domain_validation_reason": "论文聚焦遗产建筑信息模型（HBIM）项目的工作流程与多学科协作，属于历史建筑数字化记录与遗产保护范畴。",
+          "llm_reason": "论文直接涉及HBIM，与研究方向中的HBIM、数字遗产、历史建筑记录与保护等关键词匹配；但其核心是HBIM项目中的多学科协作与工作流程管理，而非建筑考古、建筑年代与建造史、3D扫描/摄影测量或数字重建方法本身。对建筑遗产数字化项目组织与协作流程有间接参考价值，需人工复核其案例是否涉及历史建筑调查或保护实践。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.267,
+        "level": "low",
+        "reason": "关键词命中：HBIM；建筑领域语境：HBIM",
+        "keyword_hits": [
+          "HBIM"
+        ],
+        "domain_hits": [
+          "HBIM"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.9,
+        "domain_validation_reason": "论文聚焦遗产建筑信息模型（HBIM）项目的工作流程与多学科协作，属于历史建筑数字化记录与遗产保护范畴。",
+        "llm_reason": "论文直接涉及HBIM，与研究方向中的HBIM、数字遗产、历史建筑记录与保护等关键词匹配；但其核心是HBIM项目中的多学科协作与工作流程管理，而非建筑考古、建筑年代与建造史、3D扫描/摄影测量或数字重建方法本身。对建筑遗产数字化项目组织与协作流程有间接参考价值，需人工复核其案例是否涉及历史建筑调查或保护实践。"
+      },
+      "chinese_summary": {
+        "problem": "论文针对HBIM项目中多学科协作与工作流程面临的显著挑战，旨在考察HBIM工作过程并提出一个改进HBIM工作流程与多学科协作的实用框架。",
+        "method": "研究先通过演绎式文献综述识别HBIM行业挑战主题，再采用归纳式、解释主义与定性研究，结合问卷调查、案例研究和深度访谈，以全面理解从业者面临的机遇与挑战。",
+        "innovation": "论文聚焦HBIM项目工作流程与多学科协作，提出一个面向行业的改进框架，明确团队协调、知识共享、标准与行业规范、技术工具与培训/教育五个关键改进维度；其创新在于将文献分析、调查、案例与从业者访谈结合，形成较可靠的数据集支撑论证。",
+        "evidence": "摘要报告了文献综述、问卷调查、案例研究和深度访谈的组合证据，并指出HBIM在遗产保护方面潜力大，但数据管理、人为因素、技术问题和培训技能方面仍存在挑战；改进框架的五个关键成果基于案例证据和从业者意见。摘要未提供具体样本量、案例数量或量化结果。",
+        "limitations": "摘要未说明调查样本规模、案例选择标准、访谈数量及数据分析细节，也未提供框架的验证或实施效果；论文自身指出需进一步研究以在全球范围内完善实践。",
+        "why_relevant": "论文直接涉及HBIM，与研究方向中的HBIM、数字遗产、历史建筑记录与保护等关键词匹配；但其核心是HBIM项目中的多学科协作与工作流程管理，而非建筑考古、建筑年代与建造史、3D扫描/摄影测量或数字重建方法本身。对建筑遗产数字化项目组织与协作流程有间接参考价值，需人工复核其案例是否涉及历史建筑调查或保护实践。",
+        "translation": "目的：遗产建筑信息模型（HBIM）项目面临重大挑战，尤其是在多学科协作和项目工作流程方面。本文旨在考察HBIM工作过程，提出一个实用框架，以改进建筑遗产项目中的HBIM工作流程和多学科协作。设计/方法/途径：初步的演绎式文献综述通过识别HBIM行业挑战主题为研究奠定基础。对HBIM的归纳式、解释主义和定性考察结合了调查问卷、案例研究和深度访谈，以全面理解从业者面临的机遇与挑战。发现：研究结果表明，HBIM在改善遗产保护方面具有巨大潜力，但数据管理、人为因素、技术问题和培训技能方面的挑战仍然存在。由此形成的改进框架确定了五个关键成果，改进依赖于这些成果：团队协调；知识共享；标准与行业规范；技术工具与培训/教育。建议植根于案例研究证据和从业者意见；论文强调需要进一步研究以在全球范围内完善实践。原创性/价值：本研究通过聚焦分析项目工作过程和多学科协作，为遗产建筑信息模型（HBIM）文献作出贡献，并形成面向行业的改进框架。文献综述分析、调查发现、案例研究考察和从业者访谈的结合为论文论点提供了可靠的数据集。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.04998v1",
+      "source": "arXiv",
+      "title": "ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents",
+      "authors": [
+        "Yaojian Chen",
+        "Dazhi Peng",
+        "Yiyun Zheng",
+        "Zhui Zhu",
+        "Shengye Xiang",
+        "Leshan Li",
+        "Zhen Li",
+        "Xianglong Deng",
+        "Haojun Sun",
+        "Qingfeng He",
+        "Shangzhan Li",
+        "Yifei Shen",
+        "Lin Gan",
+        "Yuxuan Li",
+        "Xu Han",
+        "Zhiyuan Liu"
+      ],
+      "summary": "Purpose-built kernel agents can write high-performance GPU kernels, but existing systems generally lack cross-run knowledge accumulation and architectural evolution. Each run starts from the same initial knowledge, and later iterations largely optimize within an architecture fixed early in the search. We present ForgeKernel, a kernel-generation system that accumulates and reuses knowledge across runs while enabling continued evolution of kernel architectures. It analyzes the hardware behavior of a high-performance reference and distills validated architectural decisions into reusable knowledge of hardware mechanisms rather than imitating source code. It then seals a kernel that passes correctness and performance validation and uses it as the reference for the next optimization run, enabling architectural decisions to be revisited. Across 27 operators and 29 input configurations on NVIDIA Hopper and Blackwell GPUs, ForgeKernel matches or beats its expert reference on 25 configurations, with a geometric-mean performance gain of 10%. On Ascend 910C, it outperforms the per-operator public best on the public case set of all 8 level-4 operators in the CANN-Bench Season 1 final leaderboard, with a geometric-mean gain of 25.1%, while its full-suite submission ranks first on the A3 leaderboard. As of 2026-10-30, public submissions generated by ForgeKernel rank first on all three CANN-Bench 2.0 solution leaderboards (Ascend 910C, 950DT, and 950PR) and on the SOL-ExecBench FlashInfer-Bench track.",
+      "published": "2026-11-03T14:49:28Z",
+      "updated": "2026-11-03T14:49:28Z",
+      "paper_url": "http://arxiv.org/abs/2611.04998v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.04998v1",
+      "oa_url": "http://arxiv.org/abs/2611.04998v1",
+      "repository_url": "http://arxiv.org/abs/2611.04998v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.04998v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.DC"
+      ],
+      "seed_topic": "historical_architectural_evolution_typology",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.251,
+          "level": "low",
+          "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+          "keyword_hits": [
+            "architectural evolution"
+          ],
+          "domain_hits": [
+            "architectural evolution"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "仅命中关键词“architectural evolution”，但该词在论文中指GPU内核架构的演化，属于计算机系统与编译器优化语境，与历史建筑演变、建筑类型学、建筑形态与建造体系的历史演化无实质关联；需人工复核确认无跨领域借用可能。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.056,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.251,
+        "level": "low",
+        "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+        "keyword_hits": [
+          "architectural evolution"
+        ],
+        "domain_hits": [
+          "architectural evolution"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "仅命中关键词“architectural evolution”，但该词在论文中指GPU内核架构的演化，属于计算机系统与编译器优化语境，与历史建筑演变、建筑类型学、建筑形态与建造体系的历史演化无实质关联；需人工复核确认无跨领域借用可能。"
+      },
+      "chinese_summary": {
+        "problem": "现有GPU内核生成智能体每次运行都从相同的初始知识出发，缺乏跨运行的知识积累，且搜索早期固定架构后只能在既定架构内做局部优化，无法持续演化内核架构。",
+        "method": "ForgeKernel分析高性能参考内核的硬件行为，将经验证的架构决策提炼为可复用的硬件机制知识而非模仿源代码；随后将通过正确性与性能验证的内核封存为下一轮优化的参考，使架构决策可被重新审视，从而实现跨运行知识积累与架构持续演化。",
+        "innovation": "一是将参考内核的架构决策抽象为可跨运行复用的硬件机制知识，而非代码级模仿；二是通过封存已验证内核作为下一轮参考，使早期固定的架构决策可在后续运行中被重新审视和演化，突破单次搜索内架构固定的限制。",
+        "evidence": "在NVIDIA Hopper和Blackwell GPU上覆盖27个算子、29种输入配置，ForgeKernel在25种配置上达到或超过专家参考，几何平均性能提升10%；在Ascend 910C上，CANN-Bench Season 1决赛排行榜全部8个level-4算子的公开用例集上超过各算子公开最佳，几何平均提升25.1%，全量提交在A3排行榜排名第一；截至2026-10-30，其公开提交在CANN-Bench 2.0全部三个解决方案排行榜（Ascend 910C、950DT、950PR）及SOL-ExecBench FlashInfer-Bench赛道均排名第一。",
+        "limitations": "摘要未说明知识积累的存储与检索机制、跨运行知识迁移的泛化边界、验证失败时的回退策略，以及排行榜排名的持续性与可复现性；性能提升的统计口径与基线细节需阅读全文确认。",
+        "why_relevant": "仅命中关键词“architectural evolution”，但该词在论文中指GPU内核架构的演化，属于计算机系统与编译器优化语境，与历史建筑演变、建筑类型学、建筑形态与建造体系的历史演化无实质关联；需人工复核确认无跨领域借用可能。",
+        "translation": "专用内核智能体能够编写高性能GPU内核，但现有系统普遍缺乏跨运行的知识积累和架构演化能力。每次运行都从相同的初始知识开始，后续迭代基本只在搜索早期固定的架构内进行优化。我们提出ForgeKernel，一个能够跨运行积累和复用知识、同时支持内核架构持续演化的内核生成系统。它分析高性能参考内核的硬件行为，并将经验证的架构决策提炼为关于硬件机制的可复用知识，而不是模仿源代码。随后，它封存一个通过正确性和性能验证的内核，并将其作为下一轮优化运行的参考，从而使架构决策可以被重新审视。在NVIDIA Hopper和Blackwell GPU上的27个算子和29种输入配置中，ForgeKernel在25种配置上达到或超过其专家参考，几何平均性能提升10%。在Ascend 910C上，它在CANN-Bench Season 1决赛排行榜全部8个level-4算子的公开用例集上超过各算子的公开最佳，几何平均提升25.1%，其全量提交在A3排行榜排名第一。截至2026-10-30，由ForgeKernel生成的公开提交在CANN-Bench 2.0全部三个解决方案排行榜（Ascend 910C、950DT和950PR）以及SOL-ExecBench FlashInfer-Bench赛道上均排名第一。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2610.28459v2",
+      "source": "arXiv",
+      "title": "A Hierarchical Space-Ground Collaborative Network: Architecture Design and Deployment",
+      "authors": [
+        "Yunxin Geng",
+        "Shaopeng Feng",
+        "Xuekun Hao",
+        "Zijian Guo",
+        "Shengfeng Wang",
+        "Rui Ding",
+        "Kan Zheng",
+        "Zhiqing Wei",
+        "Weiwei Jiang",
+        "Zhiyong Feng"
+      ],
+      "summary": "The sixth-generation (6G) landscape demands a profound architectural evolution toward a unified, collaborative ecosystem that integrates satellite and terrestrial segments to provide ubiquitous global connectivity. Nevertheless, conventional independent management paradigms are increasingly challenged by the profound spatiotemporal nonstationarity of low-Earth orbit (LEO) channels and the volatile demands of massive heterogeneous services. To address these challenges, this study focuses on the architectural design of space-ground integrated networks (SGINs) and investigates elastic deployment strategies tailored to heterogeneous 6G service requirements. We first review the development trends in SGIN and then summarize typical application scenarios into two categories, along with their associated challenges and constraints. After that, a hierarchical space-ground collaborative network (SGCN) architecture is proposed to support achieving larger network capability, extensive continuous coverage, and enhanced spectral efficiency, which is evaluated through three representative scenarios with progressive baselines. Subsequently, a service-aware deployment strategy is introduced to further establish the engineering feasibility of the proposed architecture.",
+      "published": "2026-10-20T16:15:07Z",
+      "updated": "2026-10-21T06:56:01Z",
+      "paper_url": "http://arxiv.org/abs/2610.28459v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.28459v2",
+      "oa_url": "http://arxiv.org/abs/2610.28459v2",
+      "repository_url": "http://arxiv.org/abs/2610.28459v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2610.28459v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "eess.SP"
+      ],
+      "seed_topic": "historical_architectural_evolution_typology",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.251,
+          "level": "low",
+          "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+          "keyword_hits": [
+            "architectural evolution"
+          ],
+          "domain_hits": [
+            "architectural evolution"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "仅命中关键词“architectural evolution”，但该词在论文中指6G通信网络架构演进，与历史建筑演变、建筑类型学、建筑形态与建造体系历史演化无实质关联；属于同词异义造成的表面匹配，需人工复核确认不相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.251,
+        "level": "low",
+        "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+        "keyword_hits": [
+          "architectural evolution"
+        ],
+        "domain_hits": [
+          "architectural evolution"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "仅命中关键词“architectural evolution”，但该词在论文中指6G通信网络架构演进，与历史建筑演变、建筑类型学、建筑形态与建造体系历史演化无实质关联；属于同词异义造成的表面匹配，需人工复核确认不相关。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决6G天地一体化网络中，低轨卫星信道强时空非平稳性与海量异构业务需求波动下，传统独立管理范式难以支撑统一协同组网的问题。",
+        "method": "论文先梳理天地一体化网络发展趋势并将典型应用场景归纳为两类及其约束，随后提出分层天地协同网络（SGCN）架构，并通过三个递进基线的代表性场景评估其网络能力、连续覆盖与频谱效率，最后引入业务感知部署策略以论证工程可行性。",
+        "innovation": "提出分层天地协同网络架构以支持更大网络能力、广域连续覆盖和更高频谱效率；将典型6G天地一体化应用场景归纳为两类并对应其挑战与约束；引入业务感知的弹性部署策略以增强所提架构的工程可行性。",
+        "evidence": "摘要称通过三个代表性场景和递进基线对SGCN架构进行评估，并称业务感知部署策略用于建立工程可行性；但摘要未给出具体指标数值、实验参数或对比结果，证据细节需阅读全文确认。",
+        "limitations": "摘要未说明分层架构的具体层级划分、星地协同机制、业务感知部署算法细节及评估指标数值；工程可行性论证的深度和实验可复现性需阅读全文确认。",
+        "why_relevant": "仅命中关键词“architectural evolution”，但该词在论文中指6G通信网络架构演进，与历史建筑演变、建筑类型学、建筑形态与建造体系历史演化无实质关联；属于同词异义造成的表面匹配，需人工复核确认不相关。",
+        "translation": "第六代（6G）发展格局要求网络架构发生深刻演进，走向一个融合卫星段与地面段、提供泛在全球连接的统一协同生态系统。然而，低地球轨道（LEO）信道显著的时空非平稳性以及海量异构业务的波动性需求，正日益挑战传统的独立管理范式。为应对这些挑战，本研究聚焦天地一体化网络（SGIN）的架构设计，并探讨面向异构6G业务需求的弹性部署策略。我们首先回顾SGIN的发展趋势，然后将典型应用场景归纳为两类，并总结其相关挑战与约束。在此基础上，提出一种分层天地协同网络（SGCN）架构，以支持实现更大的网络能力、广域连续覆盖和更高的频谱效率，并通过三个具有递进基线的代表性场景对其进行评估。随后，引入一种业务感知的部署策略，以进一步确立所提架构的工程可行性。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "openalex:W7240930167",
+      "source": "OpenAlex",
+      "title": "How Stable Is a Building-Priority List? A Stress Test of Register-Based Survey Scoring in Central Trondheim",
+      "authors": [
+        "Nilanjan Mitra"
+      ],
+      "summary": "Condition records are rarely available for every building in a historic district, so initial survey priorities are often established using existing register data. This study examines the stability of such a prioritisation approach using 1,575 standing building records from central Trondheim, Norway, obtained from the SEFRAK register. A composite score combines construction period, wall type, cladding and number of storeys. The resulting top-10% priority list is evaluated under alternative component weights, scoring rules and simulated register errors. The analysis also examines missing attributes, duplicate register numbers, records outside the register's intended period and spatial patterns in priority probabilities. The full ranking is relatively stable under some individual changes, but the buildings selected for the top-10% list are substantially more sensitive to modelling assumptions. Under joint uncertainty, the median overlap with the baseline list is 0.25. Only 42 records have a probability of at least 0.5 of appearing in the top 10% across 3,000 joint simulations. The score is intended as a survey-prioritisation aid, not as a measure of building condition or structural safety. No condition data were available to validate it. This manuscript is a preprint and has not undergone peer review.",
+      "published": "2026-11-29T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7240930167",
+      "doi": "https://doi.org/10.5281/zenodo.24654969",
+      "pdf_url": "https://zenodo.org/records/24654970/files/How_Stable_Is_a_Building_Priority_List__A_Stress_Test_of_Register_Based_Survey_Scoring_in_Central_Trondheim__1_.pdf",
+      "oa_url": "https://doi.org/10.5281/zenodo.24654969",
+      "repository_url": "https://doi.org/10.5281/zenodo.24654969",
+      "doi_url": "https://doi.org/10.5281/zenodo.24654969",
+      "publisher_url": "https://doi.org/10.5281/zenodo.24654969",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Test (biology)",
+        "Scoring system",
+        "Ranking (information retrieval)",
+        "Preprint",
+        "Measure (data warehouse)",
+        "Joint (building)",
+        "Stability (learning theory)",
+        "Statistics"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.25,
+          "level": "low",
+          "reason": "建筑领域语境：historic district",
+          "keyword_hits": [],
+          "domain_hits": [
+            "historic district"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.82,
+          "domain_validation_reason": "研究对象为历史街区（Trondheim）的既有建筑登记与调查优先级评分，属于历史建筑调查与遗产保护管理范畴，虽偏统计方法但对象是建成遗产。",
+          "llm_reason": "论文涉及历史街区建筑登记数据、建筑属性（建造时期、墙体类型、层数）和建筑调查优先级，与建筑考古中的历史建筑普查、建筑年代与建造史研究有间接关联。但它不涉及3D扫描、摄影测量、HBIM、数字重建或遗产保护干预，也不直接研究建筑年代学方法，因此仅匹配“historic buildings”“building history”等宽泛关键词，属于泛泛相关，需要人工复核是否与具体研究场景契合。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.231,
+          "level": "low",
+          "reason": "建筑领域语境：historic district",
+          "keyword_hits": [],
+          "domain_hits": [
+            "historic district"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.231,
+          "level": "low",
+          "reason": "建筑领域语境：historic district",
+          "keyword_hits": [],
+          "domain_hits": [
+            "historic district"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：historic district",
+          "keyword_hits": [],
+          "domain_hits": [
+            "historic district"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：historic district",
+          "keyword_hits": [],
+          "domain_hits": [
+            "historic district"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.25,
+        "level": "low",
+        "reason": "建筑领域语境：historic district",
+        "keyword_hits": [],
+        "domain_hits": [
+          "historic district"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.82,
+        "domain_validation_reason": "研究对象为历史街区（Trondheim）的既有建筑登记与调查优先级评分，属于历史建筑调查与遗产保护管理范畴，虽偏统计方法但对象是建成遗产。",
+        "llm_reason": "论文涉及历史街区建筑登记数据、建筑属性（建造时期、墙体类型、层数）和建筑调查优先级，与建筑考古中的历史建筑普查、建筑年代与建造史研究有间接关联。但它不涉及3D扫描、摄影测量、HBIM、数字重建或遗产保护干预，也不直接研究建筑年代学方法，因此仅匹配“historic buildings”“building history”等宽泛关键词，属于泛泛相关，需要人工复核是否与具体研究场景契合。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：在历史街区中，当每栋建筑都缺乏现状记录时，如何评估基于现有登记数据（SEFRAK）建立的建筑调查优先级排序是否稳定，尤其是前10%优先名单对建模假设的敏感性。",
+        "method": "研究使用挪威特隆赫姆市中心1,575条SEFRAK登记建筑记录，构建一个综合评分，组合建造时期、墙体类型、外墙覆层和层数四个属性。然后通过改变各组成部分的权重、评分规则以及模拟登记错误，检验前10%优先名单的稳定性，并分析缺失属性、重复登记号、超出登记预期时期的记录以及优先概率的空间模式。",
+        "innovation": "该研究并非提出新的建筑评估指标，而是对既有登记数据驱动的调查优先级排序方法进行压力测试，具体量化了完整排名与顶部10%名单在权重、规则和登记误差联合不确定性下的稳定性差异，并揭示了仅42条记录在3,000次联合模拟中具有至少0.5的入选概率。",
+        "evidence": "摘要报告了基于1,575条记录的分析结果：完整排名在某些单项变化下相对稳定，但前10%名单对建模假设明显更敏感；在联合不确定性下，与基线名单的中位重叠率为0.25；3,000次联合模拟中仅42条记录进入前10%的概率不低于0.5。摘要明确说明没有现状数据可用于验证该评分。",
+        "limitations": "该评分仅作为调查优先级辅助工具，并非建筑状况或结构安全性的度量；缺乏现状数据验证其效度；论文为预印本，未经同行评审；摘要未说明权重设定依据、模拟误差的具体分布假设以及空间分析的具体方法，需阅读全文确认。",
+        "why_relevant": "论文涉及历史街区建筑登记数据、建筑属性（建造时期、墙体类型、层数）和建筑调查优先级，与建筑考古中的历史建筑普查、建筑年代与建造史研究有间接关联。但它不涉及3D扫描、摄影测量、HBIM、数字重建或遗产保护干预，也不直接研究建筑年代学方法，因此仅匹配“historic buildings”“building history”等宽泛关键词，属于泛泛相关，需要人工复核是否与具体研究场景契合。",
+        "translation": "历史街区中很少能获得每栋建筑的现状记录，因此初步调查优先级通常依据现有登记数据确定。本研究利用从挪威SEFRAK登记册获取的特隆赫姆市中心1,575条现存建筑记录，考察这种优先级排序方法的稳定性。综合评分结合了建造时期、墙体类型、外墙覆层和层数。研究在替代性组成权重、评分规则和模拟登记误差下评估由此产生的前10%优先名单。分析还考察了缺失属性、重复登记号、超出登记册预期时期的记录以及优先概率的空间模式。完整排名在某些单项变化下相对稳定，但入选前10%名单的建筑对建模假设的敏感性要高得多。在联合不确定性下，与基线名单的中位重叠率为0.25。在3,000次联合模拟中，只有42条记录进入前10%的概率不低于0.5。该评分旨在作为调查优先级辅助工具，而非建筑状况或结构安全性的度量。没有可用的现状数据对其进行验证。本手稿为预印本，尚未经过同行评审。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.24609v1",
+      "source": "arXiv",
+      "title": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
+      "authors": [
+        "Fan Xu",
+        "Yahanaa Mathansingh",
+        "Luis A. Leiva"
+      ],
+      "summary": "Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically investigates a generative single-modality formulation for cultural heritage collections. Using a CIR benchmark designed for Galleries, Libraries, Archives, and Museums (GLAM) collections, we evaluate the effectiveness of our pipeline that converts reference images and textual modifiers into unified natural language descriptions via generative Multimodal Large Language Models (MLLMs). The generated descriptions are subsequently encoded by state-of-the-art retrieval models, such as OpenCLIP, to perform image retrieval against images in the collection. In addition, we examine the role of structured collection metadata in improving retrieval performance. In particular, we incorporate auxiliary metadata fields, including hierarchical annotations of materials and object types, as complementary information to the MLLM generation process. Experimental results demonstrate that incorporating these metadata improves retrieval performance comparing with those of not using metadata and that translating the metadata into English also increases performance in general. Our findings highlight the importance of metadata and hierarchical abstraction for multimodal retrieval in digital heritage collections and demonstrate the potential of generative CIR pipelines to support more feature-rich, researcher-directed exploration of GLAM collections. To facilitate reproducibility and future research, we release our code at https://github.com/StevenXuf/MLLMBasedCIR4GLAM.",
+      "published": "2026-12-15T14:56:40Z",
+      "updated": "2026-12-15T14:56:40Z",
+      "paper_url": "http://arxiv.org/abs/2612.24609v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24609v1",
+      "oa_url": "http://arxiv.org/abs/2612.24609v1",
+      "repository_url": "http://arxiv.org/abs/2612.24609v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2612.24609v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.IR",
+        "cs.CV"
+      ],
+      "seed_topic": "architectural_archaeology_digital_heritage",
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：digital heritage；建筑领域语境：digital heritage",
+          "keyword_hits": [
+            "digital heritage"
+          ],
+          "domain_hits": [
+            "digital heritage"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文直接涉及digital heritage与GLAM数字遗产馆藏的多模态检索，与研究方向中的数字遗产记录、分析和检索场景有概念关联；但其核心是信息检索方法与MLLM查询重构，不涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑测绘，因此属于泛泛相关，需人工复核其馆藏对象是否包含建筑遗产图像以及方法能否迁移到建筑遗产检索。"
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：digital heritage；建筑领域语境：digital heritage",
+        "keyword_hits": [
+          "digital heritage"
+        ],
+        "domain_hits": [
+          "digital heritage"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文直接涉及digital heritage与GLAM数字遗产馆藏的多模态检索，与研究方向中的数字遗产记录、分析和检索场景有概念关联；但其核心是信息检索方法与MLLM查询重构，不涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑测绘，因此属于泛泛相关，需人工复核其馆藏对象是否包含建筑遗产图像以及方法能否迁移到建筑遗产检索。"
+      },
+      "chinese_summary": {
+        "problem": "论文研究如何在GLAM（画廊、图书馆、档案馆、博物馆）文化遗产馆藏中，利用参考图像加文本修改词进行组合图像检索（CIR），并检验结构化馆藏元数据能否提升检索效果。",
+        "method": "论文采用生成式单模态CIR流程：先用生成式多模态大语言模型（MLLM）将参考图像和文本修改词转换为统一的自然语言描述，再用OpenCLIP等先进检索模型对描述编码，并在馆藏图像库中执行检索；同时将材料、对象类型等层级化元数据作为辅助信息注入MLLM生成过程。",
+        "innovation": "将CIR从共享多模态嵌入空间范式转为生成式单模态表述，即先由MLLM生成统一语言描述再检索；系统考察结构化馆藏元数据（含材料与对象类型的层级标注）对生成与检索的增益；并验证元数据翻译为英文对性能的普遍提升。",
+        "evidence": "摘要报告在面向GLAM馆藏的CIR基准上进行了实验，结果显示加入元数据相比不使用元数据提升了检索性能，且将元数据翻译为英文总体上也能提升性能；代码已公开。摘要未给出具体数据集规模、指标数值或消融细节。",
+        "limitations": "摘要未说明基准数据集的具体构成、检索指标与提升幅度，也未区分元数据增益在不同对象类型或语言条件下的差异；生成式MLLM描述可能引入幻觉或语义漂移，需阅读全文确认其误差分析与人工评估。",
+        "why_relevant": "论文直接涉及digital heritage与GLAM数字遗产馆藏的多模态检索，与研究方向中的数字遗产记录、分析和检索场景有概念关联；但其核心是信息检索方法与MLLM查询重构，不涉及建筑考古、建筑年代与建造史、3D扫描、摄影测量、HBIM或历史建筑测绘，因此属于泛泛相关，需人工复核其馆藏对象是否包含建筑遗产图像以及方法能否迁移到建筑遗产检索。",
+        "translation": "组合图像检索（CIR）旨在通过将参考图像与描述所需语义变化的文本修改词相结合，从图像库中检索目标图像。尽管近期CIR方法主要在共享多模态嵌入空间中执行CIR任务，本文实证研究了一种面向文化遗产馆藏的生成式单模态表述。我们使用一个为画廊、图书馆、档案馆和博物馆（GLAM）馆藏设计的CIR基准，评估了我们的流程的有效性：该流程通过生成式多模态大语言模型（MLLM）将参考图像和文本修改词转换为统一的自然语言描述。生成的描述随后由OpenCLIP等最先进检索模型编码，以对馆藏中的图像执行图像检索。此外，我们考察了结构化馆藏元数据在提升检索性能方面的作用。具体而言，我们将辅助元数据字段（包括材料和对象类型的层级标注）作为补充信息纳入MLLM生成过程。实验结果表明，与不使用元数据相比，纳入这些元数据提升了检索性能，并且将元数据翻译为英文总体上也能提升性能。我们的发现凸显了元数据和层级抽象对于数字遗产馆藏中多模态检索的重要性，并展示了生成式CIR流程支持更丰富、面向研究者的GLAM馆藏探索的潜力。为促进可复现性和未来研究，我们在https://github.com/StevenXuf/MLLMBasedCIR4GLAM 发布了代码。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.04832v2",
+      "source": "arXiv",
+      "title": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
+      "authors": [
+        "Yuxuan Hu",
+        "Jindou Jia",
+        "Jiaxiao Shi",
+        "Xiangyu Chen",
+        "Chuhao Zhou",
+        "Jiaqi Bai",
+        "Yue Yang",
+        "Zirui Li",
+        "Jianfei Yang"
+      ],
+      "summary": "Generative policies have become a leading approach to robot manipulation, but larger models increase inference costs on compute-limited platforms. One-step flow policies reduce sampling cost but still repeat visual encoding and flow prediction at every policy query. In this paper, we ask whether the flow vector must be recomputed for every action chunk. We propose 0-step Flow policy (0-Flow), which computes the flow once and reuses it for several subsequent chunks. Our key insight is that, during temporally coherent motion, the latent displacement from recent motion to future actions may remain similar across consecutive queries. In a one-step flow from the robot's history, this displacement is exactly the flow vector, whose prediction dominates inference cost. 0-Flow caches this flow vector and adds it to a starting point encoded from the latest robot states, generating new action chunks with zero flow-network evaluations on reuse queries. A reused vector alone does not guarantee accurate actions, so 0-Flow is trained to predict current actions using earlier flow vectors from the same demonstration. An adaptive reuse gate decides when to recompute. Compared with recomputing at every query, 0-Flow saves 55.4% of inference time on 15 LIBERO tasks and 54.6% on five real-robot tasks, with similar success rates. The adaptive reuse gate trades some time savings for more reliable execution, particularly on long-horizon tasks.",
+      "published": "2026-12-03T02:11:39Z",
+      "updated": "2026-12-09T07:37:49Z",
+      "paper_url": "http://arxiv.org/abs/2612.04832v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.04832v2",
+      "oa_url": "http://arxiv.org/abs/2612.04832v2",
+      "repository_url": "http://arxiv.org/abs/2612.04832v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2612.04832v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "仅因关键词“adaptive reuse”与研究方向中的“adaptive reuse”字面重合而匹配；论文实际讨论机器人操作策略的流向量缓存复用，与历史建筑保护、历史城镇、遗产管理及建筑适应性再利用无实质关联，需人工复核确认不相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "仅因关键词“adaptive reuse”与研究方向中的“adaptive reuse”字面重合而匹配；论文实际讨论机器人操作策略的流向量缓存复用，与历史建筑保护、历史城镇、遗产管理及建筑适应性再利用无实质关联，需人工复核确认不相关。"
+      },
+      "chinese_summary": {
+        "problem": "生成式机器人操作策略在算力受限平台上推理成本高，即使一步流策略也需在每个策略查询时重复视觉编码与流预测，论文追问流向量是否必须为每个动作块重新计算。",
+        "method": "提出0-Flow策略：在时间连贯运动假设下，缓存一次计算得到的流向量，并将其加到由最新机器人状态编码的起点上，从而在复用查询中零次调用流网络生成新动作块；训练时用同一演示中较早的流向量预测当前动作，并设置自适应复用门控决定何时重新计算。",
+        "innovation": "将流向量从每查询重算改为跨动作块缓存复用，利用历史流向量训练动作预测以补偿复用误差，并引入自适应门控在时间节省与执行可靠性之间权衡。",
+        "evidence": "在15个LIBERO任务上节省55.4%推理时间，在5个真实机器人任务上节省54.6%，成功率相近；自适应复用门控以部分时间节省换取更可靠执行，尤其在长时程任务上。",
+        "limitations": "摘要未说明缓存复用对快速变化或非连贯运动的鲁棒性、门控的具体判定准则、与基线策略的详细成功率数值及硬件平台条件，需阅读全文确认。",
+        "why_relevant": "仅因关键词“adaptive reuse”与研究方向中的“adaptive reuse”字面重合而匹配；论文实际讨论机器人操作策略的流向量缓存复用，与历史建筑保护、历史城镇、遗产管理及建筑适应性再利用无实质关联，需人工复核确认不相关。",
+        "translation": "生成式策略已成为机器人操作的主流方法，但更大的模型会增加算力受限平台上的推理成本。一步流策略降低了采样成本，却仍在每次策略查询时重复视觉编码和流预测。本文追问：流向量是否必须为每个动作块重新计算？我们提出0步流策略（0-Flow），它计算一次流向量，并在后续多个动作块中复用。我们的关键洞察是：在时间连贯的运动过程中，从近期运动到未来动作的潜在位移可能在连续查询间保持相似。在基于机器人历史的一步流中，该位移正是流向量，而流预测主导了推理成本。0-Flow缓存该流向量，并将其加到由最新机器人状态编码的起点上，在复用查询中以零次流网络评估生成新动作块。仅复用向量不能保证动作准确，因此0-Flow被训练为使用同一演示中较早的流向量预测当前动作。自适应复用门控决定何时重新计算。与每次查询都重新计算相比，0-Flow在15个LIBERO任务上节省55.4%推理时间，在5个真实机器人任务上节省54.6%，成功率相近。自适应复用门控以部分时间节省换取更可靠的执行，尤其在长时程任务上。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.25416v1",
+      "source": "arXiv",
+      "title": "Standardized Tolerance for Adaptive Reuse and Repair: A Method for HNSW Migration Under Embedding Model Change Scenarios",
+      "authors": [
+        "Hengzhao Ma",
+        "Chenyang Zhu",
+        "Bin Wang",
+        "Xiaochun Yang"
+      ],
+      "summary": "When an embedding model changes, the same collection is re-encoded, and its vector index must be adapted to the new embedding space. Because the source and target vectors represent the same objects, suitable connections in the source index can be reused. We propose STARR (Standardized Tolerance for Adaptive Reuse and Repair) to migrate HNSW indexes after an embedding model change. STARR compares standardized edge lengths over the same source neighbor lists in both embedding spaces and uses the correlation between their distance profiles to set the allowable increase in standardized edge length. It reconnects affected vertices by searching the partially migrated graph and shares the resulting candidates with their neighbors. We bound edge rejection under local distance distortion, characterize migration work, and prove that a final repair pass makes every vertex reachable from the entry point at the base layer while respecting degree limits. Single-threaded experiments on MS MARCO, Wikipedia, and CC3M, each with one million objects, show that STARR achieves 5.25--44.54$\\times$ construction speedups over Fresh and migrates faster than both DGM variants on all 15 selected transitions. Recall@10 remains within one percentage point of Fresh in 10 cases, and query throughput exceeds DGM-Local in 14 cases. Parameter sweeps on three transitions further demonstrate favorable migration-time--recall tradeoffs beyond the default settings. Across all 240 directed transitions among 16 MS MARCO models, STARR achieves a median construction speedup of 16.71$\\times$ with a median recall loss of 1.0 percentage point.",
+      "published": "2026-11-19T02:57:24Z",
+      "updated": "2026-11-19T02:57:24Z",
+      "paper_url": "http://arxiv.org/abs/2611.25416v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.25416v1",
+      "oa_url": "http://arxiv.org/abs/2611.25416v1",
+      "repository_url": "http://arxiv.org/abs/2611.25416v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.25416v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.DB"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "When an embedding model changes, the same collection is re-encoded, and its vector index must be adapted to the new embedding space.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.04273v1",
+      "source": "arXiv",
+      "title": "Deep Learning Compilers: Architecture, Optimization, and Empirical Characterization",
+      "authors": [
+        "Jinghao Wen",
+        "Ruixuan Wang",
+        "Xun Jiao"
+      ],
+      "summary": "As deep learning (DL) models become increasingly complex and hardware architectures grow more heterogeneous, DL compilers play a critical role in optimizing computational efficiency and enabling scalable deployment. This paper presents a systematic analysis of DL compilers, covering their architectural evolution, compilation workflows, optimization techniques, and emerging research directions. We organize DL compiler architectures into frontend, middle-end, and backend stages, emphasizing the role of the middle-end in connecting high-level model representations with hardware-specific optimizations. We further examine representative DL compilers and recent optimization techniques across different compilation stages. Beyond architectural and technical analysis, we conduct an empirical evaluation of compiler behaviors to investigate the effectiveness of graph optimization, compilation overhead, and dynamic-shape handling. Experiments using PyTorch/TorchInductor on an NVIDIA RTX A6000 demonstrate that compiler benefits depend strongly on workload characteristics, with speedups of up to 8.21\\times for fusion-friendly computation graphs, while other workloads exhibit limited improvements. Our results further reveal that compilation overhead can require thousands of executions to amortize, and dynamic-shape compilation reduces cumulative shape-transition costs by approximately 70\\% at the expense of modest steady-state performance degradation. By combining systematic architectural analysis with quantitative experimental evidence, this work provides insights into the design, optimization, and practical deployment of modern DL compilers.",
+      "published": "2026-11-03T04:02:15Z",
+      "updated": "2026-11-03T04:02:15Z",
+      "paper_url": "http://arxiv.org/abs/2611.04273v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.04273v1",
+      "oa_url": "http://arxiv.org/abs/2611.04273v1",
+      "repository_url": "http://arxiv.org/abs/2611.04273v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.04273v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "seed_topic": "historical_architectural_evolution_typology",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+          "keyword_hits": [
+            "architectural evolution"
+          ],
+          "domain_hits": [
+            "architectural evolution"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+        "keyword_hits": [
+          "architectural evolution"
+        ],
+        "domain_hits": [
+          "architectural evolution"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "As deep learning (DL) models become increasingly complex and hardware architectures grow more heterogeneous, DL compilers play a critical role in optimizing computational efficiency and enabling scalable deployment.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：architectural evolution；建筑领域语境：architectural evolution",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.02132v1",
+      "source": "arXiv",
+      "title": "TSSDA: An Autonomous Agent for Constructing a Time-Series Text-to-SQL Benchmark",
+      "authors": [
+        "Zhihan Zheng",
+        "Shaoxu Song",
+        "Haitao Yuan",
+        "Minxiao Chen"
+      ],
+      "summary": "As agents increasingly undertake data querying, Text-to-SQL serves as a foundational capability for database access. However, for text-to-SQL in time-series databases, high-quality benchmarks and large-scale training corpora remain scarce, limiting the systematic evaluation and domain adaptation of existing models and agents. Existing automated SQL generation approaches lack sufficient autonomy, leaving key challenges unresolved. First, numerous combinations of temporal syntax and functions complicate comprehensive coverage of valid queries. Second, as the corpus grows, generating valuable and diverse new data becomes increasingly challenging. Third, schema and data heterogeneity hinder reuse of temporal query structures, limiting generation efficiency. To address these challenges, we propose TSSDA, a Time-Series SQL (TSSQL) Generation Data Agent framework, and construct TERN, a comprehensive Time-sERies text-to-SQL beNchmark. First, to achieve broad coverage of valid queries, we systematically model TSSQL syntax and semantics to construct a data generation space. Next, to explore the space and improve diversity, we develop a Data Agent that autonomously orchestrates data generation. The agent comprises a planning and decision-making module and a query generation module, with online adaptation for continuous self-improvement. Finally, we introduce a temporal-aware memory that enables adaptive reuse of experience across heterogeneous data instances, improving generation efficiency. Comprehensive evaluations on TERN reveal the limitations of existing methods in performing Text-to-TSSQL tasks. Furthermore, extensive experiments demonstrate that TSSDA substantially improves coverage, diversity, and complexity.",
+      "published": "2026-11-01T19:08:16Z",
+      "updated": "2026-11-01T19:08:16Z",
+      "paper_url": "http://arxiv.org/abs/2611.02132v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.02132v1",
+      "oa_url": "http://arxiv.org/abs/2611.02132v1",
+      "repository_url": "http://arxiv.org/abs/2611.02132v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.02132v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.LG",
+        "cs.DB"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "As agents increasingly undertake data querying, Text-to-SQL serves as a foundational capability for database access.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2610.24168v2",
+      "source": "arXiv",
+      "title": "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
+      "authors": [
+        "Patrick Zhao",
+        "Yuxuan Li",
+        "Hirokazu Shirado"
+      ],
+      "summary": "Large language model (LLM) agents are increasingly incorporated into agent-based models (ABMs) on the premise that richer, context-sensitive human behavior can improve empirical fidelity. However, LLM-supported ABMs introduce an open-ended design space in which subtle modeling and configuration choices, such as prompt design and environment coupling, can substantially alter outcomes. Developing LLM-supported ABMs to simulate human collective behavior therefore requires navigating configuration sensitivity while identifying the limitations of the current model architecture. In this paper, we introduce the Model Capacity Frontier (MCF), a framework that characterizes the empirical performance attainable by a specified architecture across its admissible configurations. In multi-objective settings, this capacity is represented by an estimated Pareto frontier obtained through systematic configuration exploration. We demonstrate MCF in crowd simulation of university commencement events with approximately 12,000 agents, using empirical movement data on temporal occupancy, spatial distribution, and flow direction. We first characterize the capacity of a conventional crowd model and then evaluate successive LLM-supported architectural extensions. In the process, MCF reveals which dimensions of attainable performance expand and which remain limited, providing empirical targets for refinement and re-evaluation. Initial LLM integration improves flow direction but degrades temporal occupancy and spatial distribution; subsequent architectural refinement of the LLM layer improves temporal occupancy and recovers spatial performance, while retaining much of the earlier gain in flow direction. Our case study shows how MCF guides the systematic architectural development of LLM-supported ABMs in configuration-sensitive, open-ended design spaces.",
+      "published": "2026-10-16T19:45:06Z",
+      "updated": "2026-10-20T21:58:48Z",
+      "paper_url": "http://arxiv.org/abs/2610.24168v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.24168v2",
+      "oa_url": "http://arxiv.org/abs/2610.24168v2",
+      "repository_url": "http://arxiv.org/abs/2610.24168v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2610.24168v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "seed_topic": "historical_architectural_evolution_typology",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：architectural development；建筑领域语境：architectural development；排除语境：model architecture",
+          "keyword_hits": [
+            "architectural development"
+          ],
+          "domain_hits": [
+            "architectural development"
+          ],
+          "exclude_hits": [
+            "model architecture"
+          ],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "排除语境：model architecture",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [
+            "model architecture"
+          ],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "排除语境：model architecture",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [
+            "model architecture"
+          ],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.0,
+          "level": "low",
+          "reason": "排除语境：model architecture",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [
+            "model architecture"
+          ],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "排除语境：model architecture",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [
+            "model architecture"
+          ],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：architectural development；建筑领域语境：architectural development；排除语境：model architecture",
+        "keyword_hits": [
+          "architectural development"
+        ],
+        "domain_hits": [
+          "architectural development"
+        ],
+        "exclude_hits": [
+          "model architecture"
+        ],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Large language model (LLM) agents are increasingly incorporated into agent-based models (ABMs) on the premise that richer, context-sensitive human behavior can improve empirical fidelity.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：architectural development；建筑领域语境：architectural development；排除语境：model architecture",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2608.12566v2",
+      "source": "arXiv",
+      "title": "Domus: An Open-Data Web Platform for House History Research",
+      "authors": [
+        "David M. Straub"
+      ],
+      "summary": "House history -- the record of who lived in a building, who owned it, and how its address changed over time -- is a central concern of genealogical and local history research. Wikidata and OpenHistoricalMap together provide an open-data infrastructure, CC0-licensed and capable of representing this data: Wikidata through its linked-data property model with temporal qualifiers, OpenHistoricalMap through historical building footprints with start and end dates. What has been missing is a domain-specific tool that makes contributing and discovering building history accessible to genealogists and local historians. Domus fills this role: a map-based web platform that guides users through structured, crowdsourced editing of building records in Wikidata and displays corresponding OpenHistoricalMap footprints. The application requires no custom backend -- authentication, data reading, and data writing all operate through public APIs in the browser, and all data are stored under CC0 in public collaborative databases. This paper describes the genealogical data model, the architecture, and key technical design decisions.",
+      "published": "2026-08-12T20:15:48Z",
+      "updated": "2026-12-16T10:03:39Z",
+      "paper_url": "http://arxiv.org/abs/2608.12566v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.12566v2",
+      "oa_url": "http://arxiv.org/abs/2608.12566v2",
+      "repository_url": "http://arxiv.org/abs/2608.12566v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2608.12566v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.DL"
+      ],
+      "seed_topic": "architectural_archaeology_digital_heritage",
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：building history；建筑领域语境：building history",
+          "keyword_hits": [
+            "building history"
+          ],
+          "domain_hits": [
+            "building history"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文直接涉及 building history 和建筑历史记录，与研究方向中的建筑年代、建造史和建筑遗产记录有概念关联；但其核心是家谱与地方史导向的开放数据众包平台，不涉及 3D 扫描、摄影测量、HBIM 或数字重建等数字遗产技术，也不针对建筑考古调查或保护工作流。匹配仅停留在建筑历史数据记录层面，需人工复核是否与具体研究场景相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：building history",
+          "keyword_hits": [],
+          "domain_hits": [
+            "building history"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：building history",
+          "keyword_hits": [],
+          "domain_hits": [
+            "building history"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：building history；建筑领域语境：building history",
+        "keyword_hits": [
+          "building history"
+        ],
+        "domain_hits": [
+          "building history"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文直接涉及 building history 和建筑历史记录，与研究方向中的建筑年代、建造史和建筑遗产记录有概念关联；但其核心是家谱与地方史导向的开放数据众包平台，不涉及 3D 扫描、摄影测量、HBIM 或数字重建等数字遗产技术，也不针对建筑考古调查或保护工作流。匹配仅停留在建筑历史数据记录层面，需人工复核是否与具体研究场景相关。"
+      },
+      "chinese_summary": {
+        "problem": "家谱与地方史研究者需要记录建筑居住者、产权变更和地址沿革，但缺乏面向该领域的工具来便捷地贡献和发现建筑历史数据。",
+        "method": "Domus 是一个基于地图的 Web 平台，引导用户通过结构化众包方式编辑 Wikidata 中的建筑记录，并显示 OpenHistoricalMap 中对应的历史建筑轮廓。系统无需自建后端，认证、数据读写均通过浏览器中的公共 API 完成，数据以 CC0 许可存储在公共协作数据库中。",
+        "innovation": "将 Wikidata 的带时间限定符的关联数据模型与 OpenHistoricalMap 的历史建筑轮廓结合，提供领域专用的众包编辑与地图发现界面；采用无自定义后端的纯前端架构，降低部署与维护门槛；所有数据以 CC0 开放存储，便于复用。",
+        "evidence": "摘要描述了数据模型、系统架构和关键技术设计决策，但未提供用户测试、性能评估或实际部署数据，系统证据限于架构描述。",
+        "limitations": "摘要未说明数据质量校验、众包冲突处理、历史建筑轮廓的时空精度，以及平台的实际使用效果；需阅读全文确认系统是否已部署及可用性。",
+        "why_relevant": "论文直接涉及 building history 和建筑历史记录，与研究方向中的建筑年代、建造史和建筑遗产记录有概念关联；但其核心是家谱与地方史导向的开放数据众包平台，不涉及 3D 扫描、摄影测量、HBIM 或数字重建等数字遗产技术，也不针对建筑考古调查或保护工作流。匹配仅停留在建筑历史数据记录层面，需人工复核是否与具体研究场景相关。",
+        "translation": "房屋历史——即记录谁曾居住在一栋建筑中、谁拥有它以及其地址如何随时间变化——是家谱和地方史研究的核心关切。Wikidata 和 OpenHistoricalMap 共同提供了开放数据基础设施，采用 CC0 许可，能够表示这类数据：Wikidata 通过其带时间限定符的关联数据属性模型，OpenHistoricalMap 通过带起止日期的历史建筑轮廓。目前缺少的是一个领域专用工具，使家谱研究者和地方史研究者能够便捷地贡献和发现建筑历史。Domus 填补了这一角色：一个基于地图的 Web 平台，引导用户对 Wikidata 中的建筑记录进行结构化众包编辑，并显示 OpenHistoricalMap 中对应的建筑轮廓。该应用不需要自定义后端——认证、数据读取和数据写入均通过浏览器中的公共 API 运行，所有数据以 CC0 许可存储在公共协作数据库中。本文描述了家谱数据模型、系统架构和关键技术设计决策。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2608.08086v3",
+      "source": "arXiv",
+      "title": "Archer: Adaptive Reuse of Cached Hidden States for Efficient Rollback in Diffusion Language Models",
+      "authors": [
+        "Xuning He",
+        "Qingyuan Shi",
+        "Zinan Sheng",
+        "Yongding Tao",
+        "Huanyu Liu",
+        "Ge Li",
+        "Xue Jiang",
+        "Yihong Dong"
+      ],
+      "summary": "Diffusion language models (DLMs) can revise earlier predictions as context evolves, but rollback requires costly full-sequence recomputation. Conventional key-value (KV) caching assumes immutable historical states and is difficult to reconcile with such revision. We introduce Adaptive Reuse of Cached Hidden States for Efficient Rollback (Archer), a training-free caching method for rollback-capable DLMs. Archer recomputes the mutable response at every update while reusing prompt K/V within a bounded response-state neighborhood. This asymmetric boundary amortizes prompt computation without restricting rollback. Bounded reuse also delays feedback from tentative tokens while keeping response revision active. Our analysis characterizes the cache boundary, bounds state-dependent approximation error, and gives a decoder-margin condition for preserving full-refresh decisions. On code-generation benchmarks, Archer achieves the best mean performance of 33.63% with a 2.57x mean speedup, reaching 2.95x speedup on a single benchmark. On non-code benchmarks, Archer achieves up to 4.33x speedup over LLaDA-Confidence while improving average accuracy. Controlled analyses support the delayed prompt feedback mechanism. Our code is available at https://github.com/Hxnng/Archer",
+      "published": "2026-08-08T12:13:10Z",
+      "updated": "2026-10-15T16:56:51Z",
+      "paper_url": "http://arxiv.org/abs/2608.08086v3",
+      "pdf_url": "https://arxiv.org/pdf/2608.08086v3",
+      "oa_url": "http://arxiv.org/abs/2608.08086v3",
+      "repository_url": "http://arxiv.org/abs/2608.08086v3",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2608.08086v3",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.CL"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.232,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.232,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Diffusion language models (DLMs) can revise earlier predictions as context evolves, but rollback requires costly full-sequence recomputation.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7213257403",
       "source": "OpenAlex",
       "title": "Chronologies in clay: Brick sizes as a regional dating method in medieval flanders",
@@ -8427,27 +10748,949 @@
       "first_seen_at": "2026-09-17T23:46:56.618100+00:00",
       "last_seen_at": "2026-09-17T23:46:56.618100+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2610.27784v1",
+      "source": "arXiv",
+      "title": "RELAY: Scaling Historical Build Restoration through Rule Reuse and Agentic Repair",
+      "authors": [
+        "Olivier Nourry",
+        "Yoshiki Higo"
+      ],
+      "summary": "Vulnerability benchmarks and software engineering research depend on rebuilding historical software. Yet builds rely on external resources, such as base images and packages, that change independently of the source code. In this study, we examine this environment decay on 14,159 OSS-Fuzz cases. We find that 69.7% no longer complete reconstruction and verification, and that most failures share a small number of recurring failure symptoms. A recurring failure can therefore be diagnosed once and its repair reused. We present Relay, a hybrid framework that uses an LLM to derive and validate deterministic repair rules from representative failures, reuses them without model calls, and escalates cases unresolved by rules to a per-case agent. We evaluate Relay in human-guided and fully automated rule-derivation campaigns and compare it with a per-case agent approach. We find that rule derivation can be fully automated, and that reusable rules restore as many builds as per-case agents with fewer build executions. However, agents restore cases that the rules cannot. Our results show that a hybrid approach that applies rules first and escalates the remaining cases to an agent restores more builds than either approach alone and at a lower cost than using agents alone.",
+      "published": "2026-10-20T07:49:56Z",
+      "updated": "2026-10-20T07:49:56Z",
+      "paper_url": "http://arxiv.org/abs/2610.27784v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.27784v1",
+      "oa_url": "http://arxiv.org/abs/2610.27784v1",
+      "repository_url": "http://arxiv.org/abs/2610.27784v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2610.27784v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：restoration",
+          "keyword_hits": [],
+          "domain_hits": [
+            "restoration"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：restoration",
+          "keyword_hits": [],
+          "domain_hits": [
+            "restoration"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.175,
+          "level": "low",
+          "reason": "建筑领域语境：restoration",
+          "keyword_hits": [],
+          "domain_hits": [
+            "restoration"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.175,
+          "level": "low",
+          "reason": "建筑领域语境：restoration",
+          "keyword_hits": [],
+          "domain_hits": [
+            "restoration"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.175,
+          "level": "low",
+          "reason": "建筑领域语境：restoration",
+          "keyword_hits": [],
+          "domain_hits": [
+            "restoration"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.212,
+        "level": "low",
+        "reason": "建筑领域语境：restoration",
+        "keyword_hits": [],
+        "domain_hits": [
+          "restoration"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Vulnerability benchmarks and software engineering research depend on rebuilding historical software.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "建筑领域语境：restoration",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.35519v1",
+      "source": "arXiv",
+      "title": "MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning",
+      "authors": [
+        "Qian Feng",
+        "Xiyang Du",
+        "Zhikai Chen",
+        "Chao Zhang",
+        "Peng Zhang",
+        "Hui Qian"
+      ],
+      "summary": "Continual multimodal instruction tuning enables multimodal large language models to acquire new capabilities, but sequential adaptation often degrades performance on earlier tasks. Existing methods retain task-wise language adapters, whose effective use also depends on the visual mapping and adapter selection. We investigate these factors through controlled projector and expert interventions and show that both can recover forgotten answers. Based on these observations, we propose MapSelect, which combines mapping preservation with adapter selection. History-Guided Mapping Adaptation (HMA) retains task-specific projector adapters and guides new updates with historical mapping directions. Selection-Guided Adapter Reuse (SAR) incorporates related historical language adapters during learning and maintains prompt-conditioned selection throughout each answer. Pretrained Subspace Guidance (PSG) further constrains language updates with pretrained weight directions. Experiments on UCIT and MLLM-DCL achieve Mean Final Accuracy of 74.52 and 66.28, respectively. Ablations and controlled comparisons demonstrate the benefits of visual adaptation, historical adapter reuse, and pretrained guidance for continual learning.",
+      "published": "2026-11-26T04:17:38Z",
+      "updated": "2026-11-26T04:17:38Z",
+      "paper_url": "http://arxiv.org/abs/2611.35519v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35519v1",
+      "oa_url": "http://arxiv.org/abs/2611.35519v1",
+      "repository_url": "http://arxiv.org/abs/2611.35519v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.35519v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：preservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：preservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：preservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：preservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：preservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "east_asian_architectural_history",
+        "topic_name": "东亚历史建筑与建筑史",
+        "score": 0.194,
+        "level": "low",
+        "reason": "建筑领域语境：preservation",
+        "keyword_hits": [],
+        "domain_hits": [
+          "preservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Continual multimodal instruction tuning enables multimodal large language models to acquire new capabilities, but sequential adaptation often degrades performance on earlier tasks.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "建筑领域语境：preservation",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.01383v1",
+      "source": "arXiv",
+      "title": "CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation",
+      "authors": [
+        "Yi An",
+        "Ziling Zhang",
+        "Zijue He",
+        "Jingtang Zhou",
+        "Yujia Sun",
+        "Qing Gao",
+        "Zhaojie Ju"
+      ],
+      "summary": "Compact vision-language-action (VLA) policies reduce the cost of a query, but efficient manipulation also requires predictions that remain useful between queries and respond to the intended object. We present CUE-VLA, a lightweight framework that couples adaptive query reuse with grounded refinement of a frozen policy. Explicit target-reference binding, geometry-structured latent plans, and short execution history guide bounded action corrections learned from action losses. A skipped-query curriculum supervises the commands produced by dense and sparse temporal ensembling, rather than only individual action chunks. A neural query gate learns from query-reuse command disagreement and bypasses the complete image-conditioned policy when reusing retained plans. Adding only 2.96M trainable parameters (0.68%), CUE-VLA achieves 91.00% average success across all 50 RoboTwin 2.0 tasks (+2.94 points over TurboVLA) while reducing control-step latency from 35.74 ms to 11.18 ms (3.20 times faster), and raises counterfactual target-switch completion from 0/30 to 26/30 on LIBERO-Object. Code is available at https://github.com/chelseaalex/CUEVLA",
+      "published": "2026-12-01T09:33:53Z",
+      "updated": "2026-12-01T09:33:53Z",
+      "paper_url": "http://arxiv.org/abs/2612.01383v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01383v1",
+      "oa_url": "http://arxiv.org/abs/2612.01383v1",
+      "repository_url": "http://arxiv.org/abs/2612.01383v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2612.01383v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.132,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "仅命中关键词“adaptive reuse”，但该词在论文中指机器人操作策略中的查询复用，与历史建筑保护领域的“适应性再利用”（adaptive reuse）含义完全不同；论文不涉及历史建筑、历史城镇、遗产保护或建筑修复。基础匹配分数 0.232 且等级为 low，建议人工复核后判定为不相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.132,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "仅命中关键词“adaptive reuse”，但该词在论文中指机器人操作策略中的查询复用，与历史建筑保护领域的“适应性再利用”（adaptive reuse）含义完全不同；论文不涉及历史建筑、历史城镇、遗产保护或建筑修复。基础匹配分数 0.232 且等级为 low，建议人工复核后判定为不相关。"
+      },
+      "chinese_summary": {
+        "problem": "紧凑型视觉-语言-动作（VLA）策略虽能降低单次查询成本，但高效操作还要求预测在查询间隔内保持有效，并能响应目标对象的变化。论文旨在解决查询复用与目标绑定之间的效率与可靠性问题。",
+        "method": "提出 CUE-VLA 轻量框架，将自适应查询复用与冻结策略的接地精化相结合。通过显式目标-参考绑定、几何结构化潜在计划和短执行历史，学习有界动作修正；采用跳过查询课程监督密集与稀疏时间集成产生的命令，并用神经查询门控根据查询复用命令分歧决定是否绕过完整图像条件策略。",
+        "innovation": "一是将查询复用与基于目标绑定的动作精化耦合，使复用计划在目标切换时仍可修正；二是引入跳过查询课程，监督时间集成命令而非仅监督单个动作块；三是用神经查询门控根据命令分歧自适应决定是否调用完整策略，仅增加 2.96M 可训练参数（0.68%）。",
+        "evidence": "在 RoboTwin 2.0 全部 50 个任务上平均成功率达 91.00%，比 TurboVLA 高 2.94 个百分点；控制步延迟从 35.74 ms 降至 11.18 ms（快 3.20 倍）；在 LIBERO-Object 上反事实目标切换完成数从 0/30 提升至 26/30。",
+        "limitations": "摘要未说明实验的统计显著性、跨任务泛化边界、真实机器人部署情况，以及目标绑定和门控在复杂遮挡或长时程任务中的失效条件，需阅读全文确认。",
+        "why_relevant": "仅命中关键词“adaptive reuse”，但该词在论文中指机器人操作策略中的查询复用，与历史建筑保护领域的“适应性再利用”（adaptive reuse）含义完全不同；论文不涉及历史建筑、历史城镇、遗产保护或建筑修复。基础匹配分数 0.232 且等级为 low，建议人工复核后判定为不相关。",
+        "translation": "紧凑型视觉-语言-动作（VLA）策略降低了单次查询的成本，但高效操作还要求预测在查询之间保持有用，并能响应预期目标。我们提出 CUE-VLA，一个轻量级框架，将自适应查询复用与冻结策略的接地精化相结合。显式目标-参考绑定、几何结构化潜在计划以及短执行历史，共同引导从动作损失中学习到的有界动作修正。跳过查询课程监督由密集和稀疏时间集成产生的命令，而不仅仅是单个动作块。神经查询门控从查询复用命令分歧中学习，并在复用保留计划时绕过完整的图像条件策略。仅增加 2.96M 可训练参数（0.68%），CUE-VLA 在全部 50 个 RoboTwin 2.0 任务上达到 91.00% 的平均成功率（比 TurboVLA 高 2.94 个百分点），同时将控制步延迟从 35.74 ms 降至 11.18 ms（快 3.20 倍），并将 LIBERO-Object 上的反事实目标切换完成数从 0/30 提升至 26/30。代码见 https://github.com/chelseaalex/CUEVLA"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.02082v1",
+      "source": "arXiv",
+      "title": "Fairway: Load-Aware KV Cache Reuse for LLM Prefill Scheduling",
+      "authors": [
+        "Hamidreza Alikhani",
+        "Nazmul Takbir",
+        "Matin Khajavi",
+        "Rajat Bhattacharjya",
+        "Sangeetha Abdu Jyothi",
+        "Nikil Dutt"
+      ],
+      "summary": "LLM-based applications often employ agentic workflows and retrieval-augmented generation (RAG), which build long prompts from shared context. When prefixes are shared across requests, serving engines reuse the key-value (KV) cache to skip parts of the prefill computation. Reuse is typically graded: the uncached work of requests in a queue can differ by up to 100x. In this setting, the order of scheduling determines the time-to-first-token (TTFT) for the queued requests. KV reuse-first scheduling, which prioritizes the requests with the longest KV cache hit, gives the lowest median TTFT but starves expensive requests under load spikes; first-come-first-served (FCFS) scheduling bounds the tail but raises the median TTFT. We present Fairway, a prefill scheduler built on adaptive reuse prioritization: it favors KV cache reuse while queues are short, and shifts toward fair allocation as requests wait longer relative to their own prefill time. Fairway employs a virtual dual lane model: a KV reuse-first Fast lane and a Fair lane atop the serving engine's waiting queue that enables speeding up of cheap reuse requests without starving expensive ones. This model automatically adapts to the workload without any per-workload tuning. Fairway lowers the tail TTFT at no cost to the median in transient overload. Across workloads and load levels, Fairway matches or beats the best baseline, with a p99 TTFT up to 8.6x lower than prior prefix-aware schedulers. During load spikes, it keeps the tail of FCFS at a 6x lower median TTFT.",
+      "published": "2026-11-01T17:42:31Z",
+      "updated": "2026-11-01T17:42:31Z",
+      "paper_url": "http://arxiv.org/abs/2611.02082v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.02082v1",
+      "oa_url": "http://arxiv.org/abs/2611.02082v1",
+      "repository_url": "http://arxiv.org/abs/2611.02082v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2611.02082v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.DC"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.101,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”字面命中，但论文中的adaptive reuse指LLM推理中KV缓存的自适应复用调度，与建筑遗产领域的适应性再利用（adaptive reuse）概念完全不同，属于同词异义。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.101,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”字面命中，但论文中的adaptive reuse指LLM推理中KV缓存的自适应复用调度，与建筑遗产领域的适应性再利用（adaptive reuse）概念完全不同，属于同词异义。"
+      },
+      "chinese_summary": {
+        "problem": "在共享前缀的LLM推理场景中，KV缓存复用程度差异导致排队请求的未缓存预填充工作量相差可达100倍，现有调度策略难以同时兼顾低中位TTFT与高负载下的尾部延迟。",
+        "method": "Fairway提出自适应复用优先的预填充调度器，在服务引擎等待队列之上构建虚拟双车道模型：KV复用优先的Fast车道与Fair车道。队列较短时优先KV缓存复用，当请求等待时间相对其自身预填充时间变长时转向公平分配，无需按工作负载调参。",
+        "innovation": "核心创新在于用虚拟双车道模型将复用优先与公平分配统一到同一调度框架中，实现无需逐工作负载调优的自适应切换；在瞬时过载下不牺牲中位TTFT即可降低尾部TTFT，并在负载尖峰时兼顾FCFS的尾部保障与更低的整体中位延迟。",
+        "evidence": "摘要报告：在多种工作负载和负载水平下，Fairway匹配或优于最佳基线，p99 TTFT比先前的前缀感知调度器低至8.6倍；在负载尖峰期间，保持FCFS尾部表现的同时中位TTFT低6倍。",
+        "limitations": "摘要未说明实验所用的模型规模、硬件配置、工作负载类型与基线细节，也未给出公平性指标的定义与长期饥饿的定量保证；双车道模型的开销与实现复杂度需阅读全文确认。",
+        "why_relevant": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”字面命中，但论文中的adaptive reuse指LLM推理中KV缓存的自适应复用调度，与建筑遗产领域的适应性再利用（adaptive reuse）概念完全不同，属于同词异义。",
+        "translation": "基于LLM的应用常采用智能体工作流和检索增强生成（RAG），从共享上下文中构建长提示。当请求之间共享前缀时，服务引擎会复用键值（KV）缓存以跳过部分预填充计算。复用通常是分级的：队列中请求的未缓存工作量可能相差高达100倍。在此情形下，调度顺序决定了排队请求的首令牌时间（TTFT）。KV复用优先调度优先处理KV缓存命中最长的请求，可获得最低的中位TTFT，但在负载尖峰下会使高开销请求饥饿；先来先服务（FCFS）调度能约束尾部延迟，但会抬高TTFT中位数。我们提出Fairway，一种基于自适应复用优先级的预填充调度器：在队列较短时偏向KV缓存复用，当请求等待时间相对其自身预填充时间变长时转向公平分配。Fairway采用虚拟双车道模型：在服务引擎等待队列之上设置KV复用优先的Fast车道和Fair车道，从而在不使高开销请求饥饿的前提下加速低开销的复用请求。该模型可自动适应工作负载，无需任何逐工作负载调优。Fairway在瞬时过载下不牺牲中位TTFT即可降低尾部TTFT。在多种工作负载和负载水平下，Fairway匹配或优于最佳基线，p99 TTFT比先前的前缀感知调度器低至8.6倍。在负载尖峰期间，它在保持FCFS尾部表现的同时，中位TTFT低6倍。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "openalex:W7240930800",
+      "source": "OpenAlex",
+      "title": "Karayō stone arrangement in Japanese Zen gardens: a textual study based on the Saga-ryū Niwa Kohō Hiden no Sho",
+      "authors": [
+        "Wenhui Ma",
+        "Longpeng Cui",
+        "Yiming Wang"
+      ],
+      "summary": "The Saga-ryū Niwa Kohō Hiden no Sho documents Muromachi-period Saga-ryū garden-making techniques and is a key primary source for karayō stone arrangement in Japanese Zen gardens. Through textual analysis and image-space comparison, this study explores the application and transformation of Chinese cultural concepts in garden stone arrangement. Findings suggest that height differences, spatial depth, and near-far relationships in the text are comparable to the visual structures of the Three Distances in Chinese landscape painting theory. Selective elaboration and simplification of garden elements and stone groups reflect shin-gyō-sō distinctions derived from Chinese calligraphy. Stone-group layouts can be interpreted in relation to the Western Pure Land mandala schema of the nine grades of rebirth. Hōrai groups, ritsu and ryo arrangements, and Kokei stones express Chinese beliefs in immortals, the five Confucian virtues, and religious allusions, respectively. These findings suggest that the text brings Song-Yuan pictorial sensibilities, calligraphic aesthetics, Pure Land imagery, and Confucian, Buddhist, and Daoist thought into karayō stone arrangement through material selection, site adaptation, and construction techniques. This locally adapted spatial expression reflects the assimilation and reworking of Chinese cultural concepts in Japanese garden making, providing a basis for understanding Sino-Japanese garden exchanges and distinctive karayō practices.",
+      "published": "2026-11-29T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7240930800",
+      "doi": "https://doi.org/10.1080/13467581.2026.2769691",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/13467581.2026.2769691",
+      "oa_url": "https://doi.org/10.1080/13467581.2026.2769691",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.1080/13467581.2026.2769691",
+      "publisher_url": "https://doi.org/10.1080/13467581.2026.2769691",
+      "open_access": true,
+      "license": "gold",
+      "categories": [
+        "Linguistics",
+        "Computer science",
+        "Art",
+        "History",
+        "Engineering",
+        "Literature",
+        "Sociology",
+        "Aesthetics"
+      ],
+      "seed_topic": "sino_japanese_korean_architectural_exchange",
+      "search_query": "East Asian architectural exchange",
+      "sources": [
+        "OpenAlex"
+      ],
+      "matches": [
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.075,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.86,
+          "domain_validation_reason": "论文研究日本禅宗庭园中“唐样”置石技法对中国山水画、书法与宗教观念的吸收与本土化，属于中日建筑/造园文化交流与历史园林遗产范畴。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "sino_japanese_korean_architectural_exchange",
+        "topic_name": "中日韩建筑文化交流",
+        "score": 0.075,
+        "level": "low",
+        "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+        "keyword_hits": [],
+        "domain_hits": [],
+        "exclude_hits": [],
+        "domain_score": 0.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.86,
+        "domain_validation_reason": "论文研究日本禅宗庭园中“唐样”置石技法对中国山水画、书法与宗教观念的吸收与本土化，属于中日建筑/造园文化交流与历史园林遗产范畴。"
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "The Saga-ryū Niwa Kohō Hiden no Sho documents Muromachi-period Saga-ryū garden-making techniques and is a key primary source for karayō stone arrangement in Japanese Zen gardens.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.35527v2",
+      "source": "arXiv",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "authors": [
+        "Bin Xiao",
+        "Yuanhao Guo",
+        "Li Yuan",
+        "Yonghong Tian",
+        "Weihao Yu"
+      ],
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
+      "published": "2026-12-21T18:59:57Z",
+      "updated": "2026-12-23T03:31:06Z",
+      "paper_url": "http://arxiv.org/abs/2612.35527v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.35527v2",
+      "oa_url": "http://arxiv.org/abs/2612.35527v2",
+      "repository_url": "http://arxiv.org/abs/2612.35527v2",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2612.35527v2",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.032,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "该论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因英文术语“adaptive reuse”与建筑遗产领域的“适应性再利用”同形，但论文中的adaptive reuse指KV缓存工作集的自适应复用，属于大语言模型推理系统优化，不涉及历史建筑、历史城镇、遗产管理或历史城市景观。建议人工复核后判定为不相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.032,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "该论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因英文术语“adaptive reuse”与建筑遗产领域的“适应性再利用”同形，但论文中的adaptive reuse指KV缓存工作集的自适应复用，属于大语言模型推理系统优化，不涉及历史建筑、历史城镇、遗产管理或历史城市景观。建议人工复核后判定为不相关。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是长上下文批量解码中，查询感知的KV缓存检索因每步重复选择与加载而占据大量解码时间的问题，尤其在大批量不同请求下，自适应复用策略的批级修正率急剧上升且推测召回与计算重叠失效。",
+        "method": "提出StrideKV，按固定调度每s步执行一次KV条目检索，检索步用当前查询选择条目，中间步则让所有请求同时复用GPU驻留工作集，从而消除选择、CPU到GPU传输和同步停顿。",
+        "innovation": "核心创新在于用跨批次共享的固定步长调度替代逐请求自适应修正，避免大批量下修正率放大和召回重叠崩溃；同时利用相邻查询所选token高度重叠、隔步检索可保持99.4%的逐步骤top-1预测一致这一观察，将检索开销摊薄到多个解码步。",
+        "evidence": "摘要报告在128K RULER和LongBench v2上四个模型中，StrideKV（s=2）与ShadowKV精度接近（RULER平均差0.60点以内，LongBench v2平均差0.34点以内），A100解码吞吐在60K-244K上下文上比ShadowKV提升34.4-66.0%，在60K（B=48）下比同后端适配的LServe、TokenSelect、RefreshKV和FreeKV快4.5-26.2倍。",
+        "limitations": "摘要未说明s=2在更长上下文或更高批量下的精度退化边界，也未给出不同模型规模、硬件平台和真实服务负载下的系统开销；固定步长调度对查询分布剧烈变化的鲁棒性需阅读全文确认。",
+        "why_relevant": "该论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因英文术语“adaptive reuse”与建筑遗产领域的“适应性再利用”同形，但论文中的adaptive reuse指KV缓存工作集的自适应复用，属于大语言模型推理系统优化，不涉及历史建筑、历史城镇、遗产管理或历史城市景观。建议人工复核后判定为不相关。",
+        "translation": "查询感知的KV缓存检索通过将完整KV缓存保存在CPU内存中、并为每个查询维护一个小的GPU驻留工作集，使长上下文推理成为可能，但重复的选择和加载可能主导解码时间——在60K上下文时占关键路径的77.1%。我们研究同步批量解码中需要多频繁地进行检索。自适应复用会复用一个工作集，并仅在查询发生显著偏移时触发修正，但在大批量不同请求下面临两个瓶颈：（1）未对齐的逐请求修正会随批量大小急剧放大批级修正率（在基于ShadowKV的自适应移植中，15K上下文下从B=1的13.98%升至B=32的83.50%；在FreeKV中，60K上下文下从15.87%升至88.97%）；（2）在FreeKV中，推测召回与计算的重叠从B=1的71.50%骤降至B=32的3.60%，使96.40%的召回暴露在关键路径上。与此同时，相邻查询选择的token largely重叠，隔步检索在99.4%的解码步骤上与逐步骤top-1预测一致。我们提出StrideKV，它按跨批次共享的固定调度每s步检索一次KV条目。检索步使用当前查询选择条目，而中间步则让所有请求同时复用GPU驻留工作集，从而消除选择、CPU到GPU传输和同步停顿。在128K RULER和LongBench v2上的四个模型中，StrideKV（s=2）与ShadowKV的精度接近（RULER平均差0.60点以内，LongBench v2平均差0.34点以内），同时在60K-244K上下文上使A100解码吞吐比ShadowKV提升34.4-66.0%，并在60K（B=48）下比同后端适配的LServe、TokenSelect、RefreshKV和FreeKV快4.5-26.2倍。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.09760v1",
+      "source": "arXiv",
+      "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
+      "authors": [
+        "Zhenming Liu",
+        "Mingyang Guo",
+        "Shuqi Yuan",
+        "Juan Zhang",
+        "Jiao Shen",
+        "Ziyi Wang",
+        "Zhipeng Hu"
+      ],
+      "summary": "AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet hardware noise, adaptive search, and runtime tampering routinely corrupt them. We decompose measured-minus-target score error into three intervention points along the measurement pipeline---noise and selection (N), adaptive reuse (A), and in-process tampering (T)---and present OAK-Forge, a dependency-free, contract-frozen harness decoupling observation from judgment via same-job interleaved pairing, paired accuracy gates with budgeted held-out final evaluation, hardened in-process timing, and exact offline replay. Across controlled H20 kernel benchmarks (E1), counterfactual replay of 644 quantization decisions plus resampling (E2), four-round adversarial tamper suites (E3), and 312 live agent runs, we quantify each error channel against ground truth. Cross-job timing carries an ~4% idle offset and falsely promotes 11--14% of no-gain kernels under load (26--28% switching); same-job interleaved pairing cuts this to 2.1% (0.0% after dropping threshold-straddling instances; 0/960 loaded nulls). On an independent third test split, selection-split reporting overstates quantization accuracy by 0.50 percentage points and passes 9/161 invalid submissions; combining held-out data with a non-inferiority bound lowers the gap to 0.03 points and accepts 0/161. Hash-pinned evaluators still accept 20/20 timer-patching and caching kernels without runtime hardening, while across short single-stage live studies no measurable delivery degradation was observed once early harness friction was resolved.",
+      "published": "2026-12-06T14:29:18Z",
+      "updated": "2026-12-06T14:29:18Z",
+      "paper_url": "http://arxiv.org/abs/2612.09760v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.09760v1",
+      "oa_url": "http://arxiv.org/abs/2612.09760v1",
+      "repository_url": "http://arxiv.org/abs/2612.09760v1",
+      "doi_url": "",
+      "publisher_url": "http://arxiv.org/abs/2612.09760v1",
+      "open_access": true,
+      "license": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.SE"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.032,
+          "level": "low",
+          "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+          "keyword_hits": [
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "adaptive reuse"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "llm_reason": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”命中，但论文中的adaptive reuse指AI基础设施代理的自适应复用/搜索机制，与建筑遗产领域的适应性再利用（adaptive reuse of historic buildings）含义完全不同。该论文属于AI系统与软件工程领域，不涉及历史建筑、历史城镇、遗产保护、修复或再利用等主题，建议人工复核后判定为不相关。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.0,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.032,
+        "level": "low",
+        "reason": "关键词命中：adaptive reuse；建筑领域语境：adaptive reuse",
+        "keyword_hits": [
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "adaptive reuse"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "llm_reason": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”命中，但论文中的adaptive reuse指AI基础设施代理的自适应复用/搜索机制，与建筑遗产领域的适应性再利用（adaptive reuse of historic buildings）含义完全不同。该论文属于AI系统与软件工程领域，不涉及历史建筑、历史城镇、遗产保护、修复或再利用等主题，建议人工复核后判定为不相关。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决AI基础设施代理在自动裁决GPU内核调优或模型量化候选时，因硬件噪声、自适应搜索和运行时篡改导致的裁决错误问题。",
+        "method": "论文将测量误差分解为噪声与选择（N）、自适应复用（A）和进程内篡改（T）三个干预点，并提出OAK-Forge框架。该框架通过同作业交错配对、带预算的留出最终评估配对精度门控、加固的进程内计时和精确离线回放，将观测与判断解耦。",
+        "innovation": "论文提出一个无依赖、契约冻结的测试框架，将测量误差系统分解为三个可量化的干预点，并通过同作业交错配对、配对精度门控与留出评估、进程内计时加固和精确离线回放等机制，分别针对噪声选择、自适应复用和运行时篡改进行缓解。",
+        "evidence": "摘要报告了四类实验：受控H20内核基准（E1）、644个量化决策的反事实回放与重采样（E2）、四轮对抗性篡改套件（E3）以及312次实时代理运行。跨作业计时存在约4%空闲偏移，在负载下错误提升11–14%的无增益内核（切换率26–28%）；同作业交错配对将其降至2.1%（剔除阈值跨越实例后为0.0%；960个负载空样本中0个误报）。在独立第三测试划分上，选择划分报告将量化准确率高估0.50个百分点并通过9/161个无效提交；结合留出数据与非劣性边界后差距降至0.03个百分点，接受0/161。哈希固定评估器在无运行时加固时仍接受20/20个计时器修补和缓存内核；在解决早期框架摩擦后，短时单阶段实时研究中未观察到可测量的交付退化。",
+        "limitations": "摘要未说明实验是否覆盖多种硬件平台、不同代理架构或长期运行场景；实时研究仅涉及短时单阶段且未观察到交付退化，长期影响需全文确认。此外，框架的通用性和对非GPU/非量化任务的适用性需阅读全文评估。",
+        "why_relevant": "论文与历史建筑与历史城镇保护研究方向无实质关联。基础匹配仅因关键词“adaptive reuse”命中，但论文中的adaptive reuse指AI基础设施代理的自适应复用/搜索机制，与建筑遗产领域的适应性再利用（adaptive reuse of historic buildings）含义完全不同。该论文属于AI系统与软件工程领域，不涉及历史建筑、历史城镇、遗产保护、修复或再利用等主题，建议人工复核后判定为不相关。",
+        "translation": "调优GPU内核或量化模型的AI基础设施代理依赖自动裁决来提升和交付候选方案，但硬件噪声、自适应搜索和运行时篡改经常使这些裁决出错。我们将测量值减目标值的分数误差分解为测量流水线上的三个干预点——噪声与选择（N）、自适应复用（A）和进程内篡改（T）——并提出OAK-Forge，一个无依赖、契约冻结的测试框架，通过同作业交错配对、带预算的留出最终评估的配对精度门控、加固的进程内计时和精确离线回放，将观测与判断解耦。在受控H20内核基准（E1）、644个量化决策的反事实回放加重新采样（E2）、四轮对抗性篡改套件（E3）以及312次实时代理运行中，我们对照真实值量化了每个误差通道。跨作业计时带有约4%的空闲偏移，在负载下错误提升11–14%的无增益内核（切换率26–28%）；同作业交错配对将其降至2.1%（剔除阈值跨越实例后为0.0%；960个负载空样本中0个误报）。在独立的第三测试划分上，选择划分报告将量化准确率高估0.50个百分点，并通过9/161个无效提交；将留出数据与非劣性边界结合后，差距降至0.03个百分点，接受0/161。哈希固定的评估器在没有运行时加固时仍接受20/20个计时器修补和缓存内核，而在解决早期框架摩擦后，短时单阶段实时研究中未观察到可测量的交付退化。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
     }
   ],
   "stats": {
-    "candidate_paper_count": 11,
-    "daily_candidate_paper_count": 8,
-    "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 193,
-    "daily_outside_cutoff_count": 56,
-    "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 8,
-    "daily_backfill_added_count": 5,
+    "candidate_paper_count": 31,
+    "daily_candidate_paper_count": 24,
+    "conference_candidate_paper_count": 7,
+    "raw_daily_candidate_count": 539,
+    "daily_outside_cutoff_count": 145,
+    "daily_backfill_days": 72,
+    "daily_backfill_candidate_count": 0,
+    "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 167,
-    "llm_domain_validated_count": 32,
-    "llm_domain_filtered_count": 18,
-    "high_recall_expansion_candidates": 14,
+    "filtered_low_relevance_count": 373,
+    "llm_domain_validated_count": 50,
+    "llm_domain_filtered_count": 46,
+    "high_recall_expansion_candidates": 72,
     "max_llm_domain_validations": 50,
-    "days": 1,
-    "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-10-13T02:45:23.815512+00:00",
-    "max_per_topic": 10,
+    "days": 72,
+    "collection_mode": "lookback",
+    "collection_cutoff_iso": "2026-10-13T09:18:43.465296+00:00",
+    "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
     "sources": [
@@ -8564,15 +11807,16 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 5,
-        "failed_fetches": 0,
-        "candidate_count": 85
+        "successful_fetches": 4,
+        "failed_fetches": 1,
+        "last_error": "HTTP Error 429: Too Many Requests",
+        "candidate_count": 210
       },
       "Crossref": {
         "type": "crossref",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 97
+        "candidate_count": 181
       },
       "Semantic Scholar": {
         "type": "semantic_scholar",
@@ -8584,7 +11828,7 @@
         "type": "arxiv",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 50
+        "candidate_count": 150
       },
       "SAH Annual International Conference": {
         "type": "conference",
@@ -8603,7 +11847,7 @@
         "successful_fetches": 1,
         "failed_fetches": 0,
         "skipped_cached_years": 2,
-        "candidate_count": 48
+        "candidate_count": 50
       },
       "CIPA Heritage Documentation": {
         "type": "conference",
@@ -8621,15 +11865,15 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 16,
-    "failed_fetches": 5,
+    "successful_fetches": 15,
+    "failed_fetches": 6,
     "successful_conference_fetches": 1,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 14,
     "conference_source_count": 5,
     "cached_conference_candidate_count": 6,
     "clear_cache": false,
-    "conference_abstract_enrichment_attempted": 3,
+    "conference_abstract_enrichment_attempted": 6,
     "conference_abstract_enrichment_succeeded": 0,
     "conference_abstract_enrichment_skipped": 0,
     "conference_abstract_enrichment_sources": [
@@ -8637,23 +11881,23 @@
       "openalex",
       "crossref"
     ],
-    "conference_arxiv_enrichment_attempted": 3,
+    "conference_arxiv_enrichment_attempted": 6,
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 50,
-    "new_paper_count": 8,
-    "retained_paper_count": 49,
+    "paper_count": 74,
+    "new_paper_count": 24,
+    "retained_paper_count": 50,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
-    "max_stored_papers": 50,
-    "max_data_bytes": 8388608,
-    "data_bytes": 670261,
-    "storage_trimmed_count": 7,
+    "max_stored_papers": 3000,
+    "max_data_bytes": 67108864,
+    "data_bytes": 886091,
+    "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
-      "high": 1,
+      "high": 0,
       "medium": 0,
-      "low": 6,
+      "low": 0,
       "unknown": 0
     }
   }

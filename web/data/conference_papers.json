@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 14 Oct 2026 00:42:50 +0000",
-  "generated_at_iso": "2026-10-14T00:42:50.168431+00:00",
+  "generated_at": "Thu, 24 Dec 2026 09:18:43 +0000",
+  "generated_at_iso": "2026-12-24T09:18:43.465296+00:00",
   "config_source": "issue",
   "data_kind": "conference",
   "topics": [
@@ -6910,12 +6910,9 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.85,
-          "domain_validation_reason": "研究对象为苗族传统木构建筑，聚焦其保护与建造的参数化规则，属于传统建筑与建筑遗产保护范畴。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "sino_japanese_korean_architectural_exchange",
@@ -6929,7 +6926,7 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -6945,7 +6942,7 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -6961,7 +6958,7 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -6977,7 +6974,7 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         }
@@ -6994,12 +6991,9 @@
           "vernacular"
         ],
         "exclude_hits": [],
-        "domain_score": 1,
+        "domain_score": 1.0,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.85,
-        "domain_validation_reason": "研究对象为苗族传统木构建筑，聚焦其保护与建造的参数化规则，属于传统建筑与建筑遗产保护范畴。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -7011,7 +7005,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2026-10-14T00:42:50.168431+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -7066,12 +7060,9 @@
             "vernacular"
           ],
           "exclude_hits": [],
-          "domain_score": 1,
+          "domain_score": 1.0,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.8,
-          "domain_validation_reason": "论文涉及生土建筑与乡土建筑，属于传统建筑与建筑遗产相关领域。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "architectural_archaeology_digital_heritage",
@@ -7146,12 +7137,9 @@
           "vernacular"
         ],
         "exclude_hits": [],
-        "domain_score": 1,
+        "domain_score": 1.0,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.8,
-        "domain_validation_reason": "论文涉及生土建筑与乡土建筑，属于传统建筑与建筑遗产相关领域。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -7163,8 +7151,8 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T07:55:19.035544+00:00",
-      "last_seen_at": "2026-09-01T23:38:10.349790+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex-conference:icomos:2026:W7203485801",
@@ -8420,10 +8408,7 @@
           "exclude_hits": [],
           "domain_score": 0.5,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.85,
-          "domain_validation_reason": "标题明确以建筑史（architectural history）为研究对象，并以帕拉第奥建筑为案例，属于建筑史与建筑遗产数字化研究范畴。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "architectural_archaeology_digital_heritage",
@@ -8434,7 +8419,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8447,7 +8432,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8460,7 +8445,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8473,7 +8458,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         }
@@ -8493,10 +8478,7 @@
         "exclude_hits": [],
         "domain_score": 0.5,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.85,
-        "domain_validation_reason": "标题明确以建筑史（architectural history）为研究对象，并以帕拉第奥建筑为案例，属于建筑史与建筑遗产数字化研究范畴。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -8508,7 +8490,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2026-10-14T00:42:50.168431+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8565,10 +8547,7 @@
           "exclude_hits": [],
           "domain_score": 0.5,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.75,
-          "domain_validation_reason": "标题与分类明确涉及数字遗产教育及建筑课程中的遗产教学，属于建筑遗产与数字遗产范畴。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "east_asian_architectural_history",
@@ -8579,7 +8558,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8592,7 +8571,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8605,7 +8584,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
@@ -8618,7 +8597,7 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         }
@@ -8638,10 +8617,7 @@
         "exclude_hits": [],
         "domain_score": 0.5,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.75,
-        "domain_validation_reason": "标题与分类明确涉及数字遗产教育及建筑课程中的遗产教学，属于建筑遗产与数字遗产范畴。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -8653,8 +8629,8 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T22:14:10.949398+00:00",
-      "last_seen_at": "2026-10-05T00:17:20.026405+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex-conference:aas:2025:W7117143504",
@@ -8861,10 +8837,7 @@
           "exclude_hits": [],
           "domain_score": 0.5,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.85,
-          "domain_validation_reason": "研究对象为中国门屋的木构节点与转角斗拱，属于传统建筑与建筑考古范畴，并采用数字重建与参数化设计方法，契合建筑考古与数字遗产方向。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "east_asian_architectural_history",
@@ -8875,46 +8848,46 @@
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
         {
           "topic_id": "sino_japanese_korean_architectural_exchange",
           "topic_name": "中日韩建筑文化交流",
-          "score": 0,
+          "score": 0.0,
           "level": "low",
           "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
         {
           "topic_id": "historical_architectural_evolution_typology",
           "topic_name": "历史建筑演变与类型学",
-          "score": 0,
+          "score": 0.0,
           "level": "low",
           "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         },
         {
           "topic_id": "historic_building_conservation_settlements",
           "topic_name": "历史建筑与历史城镇保护",
-          "score": 0,
+          "score": 0.0,
           "level": "low",
           "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
           "keyword_hits": [],
           "domain_hits": [],
           "exclude_hits": [],
-          "domain_score": 0,
+          "domain_score": 0.0,
           "domain_gate_enabled": true,
           "retrieval_method": ""
         }
@@ -8932,10 +8905,7 @@
         "exclude_hits": [],
         "domain_score": 0.5,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.85,
-        "domain_validation_reason": "研究对象为中国门屋的木构节点与转角斗拱，属于传统建筑与建筑考古范畴，并采用数字重建与参数化设计方法，契合建筑考古与数字遗产方向。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -8947,7 +8917,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T22:14:10.949398+00:00",
-      "last_seen_at": "2026-10-14T00:42:50.168431+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -9153,10 +9123,7 @@
           "exclude_hits": [],
           "domain_score": 0.5,
           "domain_gate_enabled": true,
-          "retrieval_method": "",
-          "domain_validation": "relevant",
-          "domain_validation_confidence": 0.75,
-          "domain_validation_reason": "研究对象为乡土建筑的可拆卸窗户，属传统建筑形式与生物气候性能的历史建筑研究范畴。"
+          "retrieval_method": ""
         },
         {
           "topic_id": "sino_japanese_korean_architectural_exchange",
@@ -9232,10 +9199,7 @@
         "exclude_hits": [],
         "domain_score": 0.5,
         "domain_gate_enabled": true,
-        "retrieval_method": "",
-        "domain_validation": "relevant",
-        "domain_validation_confidence": 0.75,
-        "domain_validation_reason": "研究对象为乡土建筑的可拆卸窗户，属传统建筑形式与生物气候性能的历史建筑研究范畴。"
+        "retrieval_method": ""
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -9247,8 +9211,8 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T22:14:10.949398+00:00",
-      "last_seen_at": "2026-10-13T02:45:23.815512+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex-conference:cipa:2026:W7170641074",
@@ -11415,27 +11379,157 @@
       "first_seen_at": "2026-08-25T04:27:28.810510+00:00",
       "last_seen_at": "2026-08-25T04:27:28.810510+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "openalex-conference:aas:2024:W4405774096",
+      "source": "OpenAlex · Association for Asian Studies Annual Conference",
+      "source_type": "conference",
+      "title": "‘Made in India’: Heritage Diplomacy and the Infrastructure of Buddhist Memory",
+      "authors": [
+        "David Geary"
+      ],
+      "summary": "In recent decades, Buddhist sacred sites in India have become entangled in various soft power initiatives that have important religious and geopolitical implications in the early twenty-first century. Drawing on the concept of heritage diplomacy, this paper examines the geopolitics of Buddhism in contemporary India and how the infrastructure of Buddhist memory is central to development processes and civilisational discourses around Asia as an interlinked historical and geographic formation. In particular, it will examine different spheres of heritage influence in the Indian subcontinent and how they figure into state ideological interests and existing regional diplomatic ties, which includes building trade networks, financial aid and other strategic alliances designed to strengthen India’s image and standing in the region.",
+      "published": "2024-12-25T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://doi.org/10.22439/cjas.v42i1.7332",
+      "pdf_url": "https://rauli.cbs.dk/index.php/cjas/article/download/7332/7596",
+      "categories": [
+        "Association for Asian Studies Annual Conference",
+        "East Asian studies",
+        "2024",
+        "Buddhism",
+        "Diplomacy",
+        "Political science",
+        "Geography",
+        "Archaeology",
+        "Law",
+        "Politics"
+      ],
+      "venue": "The Copenhagen Journal of Asian Studies",
+      "conference": {
+        "id": "aas",
+        "name": "Association for Asian Studies Annual Conference",
+        "group": "East Asian studies",
+        "year": 2024,
+        "provider": "openalex",
+        "openalex_id": "https://openalex.org/W4405774096",
+        "doi": "https://doi.org/10.22439/cjas.v42i1.7332",
+        "container_title": "The Copenhagen Journal of Asian Studies"
+      },
+      "search_query": "Association for Asian Studies annual conference China Japan Korea architecture cultural exchange",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.075,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.075,
+        "level": "low",
+        "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+        "keyword_hits": [],
+        "domain_hits": [],
+        "exclude_hits": [],
+        "domain_score": 0.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": ""
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "In recent decades, Buddhist sacred sites in India have become entangled in various soft power initiatives that have important religious and geopolitical implications in the early twenty-first century.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+        "translation": "未调用模型；当前仅提供基础摘要信息，无法生成完整中文翻译。"
+      },
+      "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
+      "retained_from_previous_run": false
     }
   ],
   "stats": {
-    "candidate_paper_count": 11,
-    "daily_candidate_paper_count": 8,
-    "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 193,
-    "daily_outside_cutoff_count": 56,
-    "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 8,
-    "daily_backfill_added_count": 5,
+    "candidate_paper_count": 31,
+    "daily_candidate_paper_count": 24,
+    "conference_candidate_paper_count": 7,
+    "raw_daily_candidate_count": 539,
+    "daily_outside_cutoff_count": 145,
+    "daily_backfill_days": 72,
+    "daily_backfill_candidate_count": 0,
+    "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 167,
-    "llm_domain_validated_count": 32,
-    "llm_domain_filtered_count": 18,
-    "high_recall_expansion_candidates": 14,
+    "filtered_low_relevance_count": 373,
+    "llm_domain_validated_count": 50,
+    "llm_domain_filtered_count": 46,
+    "high_recall_expansion_candidates": 72,
     "max_llm_domain_validations": 50,
-    "days": 1,
-    "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-10-13T02:45:23.815512+00:00",
-    "max_per_topic": 10,
+    "days": 72,
+    "collection_mode": "lookback",
+    "collection_cutoff_iso": "2026-10-13T09:18:43.465296+00:00",
+    "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
     "sources": [
@@ -11552,15 +11646,16 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 5,
-        "failed_fetches": 0,
-        "candidate_count": 85
+        "successful_fetches": 4,
+        "failed_fetches": 1,
+        "last_error": "HTTP Error 429: Too Many Requests",
+        "candidate_count": 210
       },
       "Crossref": {
         "type": "crossref",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 97
+        "candidate_count": 181
       },
       "Semantic Scholar": {
         "type": "semantic_scholar",
@@ -11572,7 +11667,7 @@
         "type": "arxiv",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 50
+        "candidate_count": 150
       },
       "SAH Annual International Conference": {
         "type": "conference",
@@ -11591,7 +11686,7 @@
         "successful_fetches": 1,
         "failed_fetches": 0,
         "skipped_cached_years": 2,
-        "candidate_count": 48
+        "candidate_count": 50
       },
       "CIPA Heritage Documentation": {
         "type": "conference",
@@ -11609,15 +11704,15 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 16,
-    "failed_fetches": 5,
+    "successful_fetches": 15,
+    "failed_fetches": 6,
     "successful_conference_fetches": 1,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 14,
     "conference_source_count": 5,
     "cached_conference_candidate_count": 6,
     "clear_cache": false,
-    "conference_abstract_enrichment_attempted": 3,
+    "conference_abstract_enrichment_attempted": 6,
     "conference_abstract_enrichment_succeeded": 0,
     "conference_abstract_enrichment_skipped": 0,
     "conference_abstract_enrichment_sources": [
@@ -11625,18 +11720,18 @@
       "openalex",
       "crossref"
     ],
-    "conference_arxiv_enrichment_attempted": 3,
+    "conference_arxiv_enrichment_attempted": 6,
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 72,
-    "new_paper_count": 3,
-    "retained_paper_count": 69,
-    "retained_recent_low_count": 3,
+    "paper_count": 73,
+    "new_paper_count": 7,
+    "retained_paper_count": 66,
+    "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
-    "max_stored_papers": 300,
-    "max_data_bytes": 8388608,
-    "data_bytes": 592575,
+    "max_stored_papers": 1000,
+    "max_data_bytes": 67108864,
+    "data_bytes": 594959,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
