@@ -1,6 +1,6 @@
 # Paper Daily
 
-每天自动追踪 arXiv 新论文，按你的研究方向打分，并生成中文论文摘要。项目使用 GitHub Actions 自动抓取论文，用 GitHub Pages 展示网页。默认页面分成“每日新论文”和“顶会精品”两个集合，互不挤占存储上限。
+项目每天按建筑史与遗产保护研究方向检索论文，生成中文摘要，经 GitHub Pages 发布。每日论文和会议论文分别保存。
 
 ## 你需要配置什么
 
@@ -55,27 +55,19 @@ https://你的用户名.github.io/你的仓库名/
 https://Futuresxy.github.io/paper-daily/
 ```
 
-## 手动清空论文缓存
+## 更新、补抓与恢复
 
-如果之前已经积累了很多低质量或缺少摘要的论文，可以手动清缓存重新跑一次：
+在 [Paper Daily](https://github.com/xinling7777777/paper-daily/actions/workflows/paper-daily.yml) 选择 **Run workflow**，分支选 `main`。`lookback_days` 默认为 7 天。超过 14 天时，OpenAlex 和 Crossref 会分段查询。回看天数限定检索范围，实际入库数量还受来源限流、相关性筛选和单次新增上限影响。
 
-1. 打开仓库的 `Actions`。
-2. 进入左侧的 `Paper Daily` workflow。
-3. 点击右侧 `Run workflow`。
-4. 把 `clear_cache` 填成 `true`。
-5. 点击绿色的 `Run workflow` 按钮。
+每次采集先读取 `main` 的两份 JSON。校验通过后，工作流将它们一起提交到 `web/data/`，再发布网页。每份文件达到篇数或体积上限时会裁剪，历史版本可从 Git 提交中找回。自动部署由 Paper Daily 负责，请勿用手动 Jekyll 任务替代。
 
-这会让本次运行忽略 `web/data/papers.json` 和 `web/data/conference_papers.json` 里的历史论文，重新按当前 Issue 配置抓取。每日新论文默认最多新增和保留 50 篇，顶会精品单独保留，避免两类内容互相挤掉。
-
-## 数据保存方式
-
-GitHub Actions 运行后不会再把 `web/data/*.json` commit 回 `main` 分支。最新论文数据会随 GitHub Pages artifact 发布到网页，同时保存一份到 GitHub Actions cache，下一次运行会先恢复这份缓存再增量更新。
-
-这样可以避免自动更新产生提交、减少 rebase 冲突，也不会让论文数据反复改写仓库历史。注意：Actions cache 属于 GitHub 云端缓存，不适合作为永久数据库；如果你手动清理 Actions cache，下一次运行会从仓库现有数据重新初始化。
+- 数据源全部失败、研究配置无法读取或校验未通过时，旧版网站会保留。部分来源报错时，查看运行记录的警告和 JSON 里的 `stats.source_stats`。
+- 遇到停更时，先打开 [Actions](https://github.com/xinling7777777/paper-daily/actions) 查看 Fork 提示和最后运行时间，再检查 Paper Daily 的启用状态。重新启用后手动回看缺失天数，按需增加一天交叠。
+- 恢复历史记录时，在 [数据目录](https://github.com/xinling7777777/paper-daily/tree/main/web/data) 的提交历史中选择同一版本的两个文件。先核对差异，再恢复并手动运行。仅修改数据或 Markdown 文件不会自动触发采集。
 
 ## 第 3 步：配置研究方向
 
-推荐用 Issue 配置，后续修改最方便。
+本仓库读取仓库所有者创建、保持开启的 [Research Interests](https://github.com/xinling7777777/paper-daily/issues/1) 配置。更新研究方向时，编辑原 Issue 即可。以下创建步骤供首次配置参考。
 
 1. 打开仓库的 `Issues`。
 2. 点击 `New issue`。
@@ -110,12 +102,12 @@ GitHub Actions 运行后不会再把 `web/data/*.json` commit 回 `main` 分支�
 
 ### 配置论文来源
 
-默认只启用 arXiv 和你关心的会议源：
+当前每日论文源包括 OpenAlex、Crossref、Semantic Scholar 和 arXiv。下面保留原项目的配置示例。
 
 - `arxiv`：arXiv API，适合预印本。
 - DBLP 会议题录：ISCA、MICRO、HPCA、ASPLOS、MLSys、EuroSys。
 
-Issue JSON 里的默认 `sources` 只需要保留 arXiv：
+仅使用 arXiv 的最小配置示例
 
 ```json
 {
@@ -134,20 +126,20 @@ Issue JSON 里的默认 `sources` 只需要保留 arXiv：
 - `google_scholar_serpapi`：通过 SerpApi 的 Google Scholar API 搜索，需要 `SERPAPI_API_KEY`。
 - `feed`：RSS/Atom，自定义期刊、实验室主页或代理服务。
 
-### 默认会议论文源
+### 会议论文来源
 
-仓库默认还会从 DBLP 拉取体系结构和机器学习系统方向的会议题录，不需要登录 ACM、IEEE 或 USENIX：
+本仓库按研究方向配置的会议源检索。以下为上游项目的 DBLP 示例。
 
 - 体系结构：ISCA、MICRO、HPCA、ASPLOS
 - 机器学习系统和系统：MLSys、EuroSys
 
 默认只抓本年和去年两个会议年。会议论文通常一年更新一次，DBLP 录入也可能比官网发布时间晚一些，所以默认会覆盖最近两届。
 
-如果当前缓存里已经有某个会议某一年的论文，后续运行会直接复用缓存，不会重复请求这一年的 DBLP 题录；超过当前年份窗口的旧会议缓存会被清理。
+已归档的会议论文跨年保留。采集程序会复用已有的会议年份数据。
 
 会议源会先从 DBLP 获取题录、作者、DBLP 链接以及可用的 DOI/出版社链接。对筛选后的会议论文，系统会再按标题依次查询 arXiv、OpenAlex 和 Crossref；如果标题能可靠匹配且来源提供摘要，就回填摘要、PDF 链接和分类，再进入中文分析流程。没有找到摘要的会议论文不会默认让模型凭标题猜创新点。Semantic Scholar 默认不再参与自动搜索，避免频繁 429；如确实需要，可显式开启。
 
-网页里“每日新论文”读取 `web/data/papers.json`，主要服务 arXiv 每日更新；“顶会精品”读取 `web/data/conference_papers.json`，专门保存 ISCA、MICRO、HPCA、ASPLOS、MLSys、EuroSys 这类高质量会议论文。两个文件独立裁剪，顶会论文不会占用每日论文的 50 篇额度。
+网页从 `web/data/papers.json` 读取每日论文，从 `web/data/conference_papers.json` 读取会议论文。两个文件独立计算上限。
 
 如果你想在 Issue 里继续追加自己的会议，可以在 JSON 里加 `conference_sources.additional_venues`，默认会议不会被覆盖：
 
@@ -358,11 +350,12 @@ Google Scholar 没有稳定官方公开 API，不建议直接爬网页。直接�
 | `CUSTOM_FEED_HEADERS` | `{"X-API-Key":"..."}` | 自定义 feed/API 代理需要额外 HTTP headers 时使用，建议配置为 Secret |
 | `CUSTOM_FEED_BEARER_TOKEN` | `...` | 自定义 feed/API 代理需要 Bearer Token 时使用，建议配置为 Secret |
 | `MAX_NEW_PAPERS` | `50` | 每次运行最多新增展示的论文数，避免每天论文过多 |
-| `MAX_STORED_PAPERS` | `50` | 网页数据文件最多保留的论文总数 |
+| `MAX_STORED_PAPERS` | `3000` | 每日论文保留上限 |
 | `MAX_NEW_CONFERENCE_PAPERS` | `50` | 每次运行最多新增进入顶会精品库的会议论文数 |
-| `MAX_STORED_CONFERENCE_PAPERS` | `300` | 顶会精品库最多保留的论文总数，独立于每日论文 |
+| `MAX_STORED_CONFERENCE_PAPERS` | `1000` | 会议论文保留上限 |
 | `MAX_SUMMARIES` | `20` | 每次最多调用模型生成中文摘要的论文数 |
-| `CLEAR_PAPER_CACHE` | `false` | 设为 `true` 时忽略历史缓存，重新生成论文列表 |
+| `MAX_DATA_BYTES` | `67108864` | 单个数据文件上限 64 MiB |
+| `MAX_PER_TOPIC` | `30` | 每个研究方向的检索参数。不同数据源的分次查询、合并和去重会影响实际返回数量 |
 | `MIN_PAPER_SCORE` | `0.08` | 有摘要论文的最低相关性分数 |
 | `MIN_TITLE_ONLY_SCORE` | `0.18` | 只有标题、缺少摘要论文的最低相关性分数 |
 | `MIN_CONFERENCE_SCORE` | `0.18` | 会议题录没有关键词命中时的最低相关性分数 |
@@ -457,7 +450,7 @@ https://你的用户名.github.io/你的仓库名/
 
 项目默认每天北京时间 06:00 自动运行一次。
 
-第一次手动运行会初始化最近几天的论文；之后每天定时运行会进入增量模式，只拉取上次成功运行后新增的论文，不会每天把所有历史相关论文重新拉一遍。
+定时采集从上一次成功生成数据的时间开始，新增过少时会检索近期候选论文。GitHub 可能延后启动。
 
 网页里可以查看：
 
