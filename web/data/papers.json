@@ -1,6 +1,6 @@
 {
-  "generated_at": "Thu, 24 Dec 2026 09:18:43 +0000",
-  "generated_at_iso": "2026-12-24T09:18:43.465296+00:00",
+  "generated_at": "Fri, 25 Dec 2026 05:02:43 +0000",
+  "generated_at_iso": "2026-12-25T05:02:43.346744+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -1814,6 +1814,180 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7225035528",
+      "source": "OpenAlex",
+      "title": "Adaptive Reuse Potential of Heritage Buildings in Hassan Fathy’s New Qourna Village",
+      "authors": [
+        "Elhussieny Mahmoud Youssef",
+        "Ashraf Mohamed Abdelrahman Moanes",
+        "Abdelrahman Hamed Ahmed"
+      ],
+      "summary": "Architectural heritage conservation requires approaches that safeguard historical and cultural significance while supporting appropriate continuity of use. This study examines the conservation status and adaptive reuse potential of three public buildings in Hassan Fathy’s New Qourna Village, Luxor, Egypt: the mosque, the Khan, and the open-air theater. It explores how heritage significance, physical condition, existing function, and functional flexibility inform appropriate conservation and reuse strategies. The study adopts a qualitative, descriptive, historical, and analytical approach. Fieldwork comprised two visits involving direct observation, photographic documentation, and recording selected architectural elements. Observations were compared with Hassan Fathy’s architectural plans and available documentary records, supplemented by his published writings, academic studies, and conservation documentation. A brief, informal conversation with a restoration specialist provided contextual information about the Khan and was not treated as a separate interview dataset. The buildings were assessed across five dimensions: heritage authenticity, structural readiness, functional flexibility, economic potential, and institutional management. The findings indicate that each building requires a differentiated approach. The mosque primarily represents conservation and functional continuity because it retains its religious function. The Khan offers potential for partial adaptive reuse through compatible commercial, craft, exhibition, and visitor-oriented activities, although their financial viability and operational arrangements remain unverified. The open-air theater offers potential for adaptive activation through performances and community events compatible with its original cultural function and conservation requirements. Restoration status alone does not determine reuse suitability; physical condition, functional characteristics, management arrangements, and economic feasibility must also be considered. The study contributes a comparative framework for building-level assessment linking heritage significance and physical condition with functional, economic, and institutional considerations. It recommends site-specific feasibility assessments, coordinated management, community participation, and measurable monitoring indicators to guide future interventions.",
+      "published": "2027-06-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7225035528",
+      "doi": "https://doi.org/10.21608/ijthm.2027.536202",
+      "pdf_url": "",
+      "oa_url": "https://doi.org/10.21608/ijthm.2027.536202",
+      "repository_url": "https://doaj.org/article/de6c94061ed049c4910a551816189c00",
+      "doi_url": "https://doi.org/10.21608/ijthm.2027.536202",
+      "publisher_url": "https://doi.org/10.21608/ijthm.2027.536202",
+      "open_access": true,
+      "license": "gold",
+      "categories": [
+        "Reuse",
+        "Architectural engineering",
+        "Engineering",
+        "Computer science",
+        "Business",
+        "Environmental planning",
+        "Key (lock)",
+        "Government (linguistics)"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "architectural conservation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.54,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation、adaptive reuse；建筑领域语境：heritage conservation、adaptive reuse、restoration、conservation",
+          "keyword_hits": [
+            "heritage conservation",
+            "adaptive reuse"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "adaptive reuse",
+            "restoration",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.97,
+          "domain_validation_reason": "论文研究哈桑·法赛新古尔纳村遗产建筑的保存状况与适应性再利用潜力，属于历史建筑保护与再利用范畴。",
+          "llm_reason": "论文直接命中研究方向关键词 heritage conservation 与 adaptive reuse，研究对象为历史建筑（哈桑·法西设计的遗产建筑群）的保护状态评估与适应性再利用策略，涉及 restoration、conservation、遗产管理、功能延续与社区参与等历史建筑保护核心议题；其五维度评估框架对历史建筑与历史城镇保护中的再利用决策具有方法参考价值。但论文聚焦单体建筑层面的评估，未涉及历史城镇、历史街区或传统聚落的整体保护与历史城市景观，故匹配度为中等，建议人工复核其方法框架是否适用于你的具体保护对象。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.501,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：restoration、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "restoration",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.482,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：restoration、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "restoration",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：architectural heritage、restoration、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "architectural heritage",
+            "restoration",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：restoration、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "restoration",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.54,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation、adaptive reuse；建筑领域语境：heritage conservation、adaptive reuse、restoration、conservation",
+        "keyword_hits": [
+          "heritage conservation",
+          "adaptive reuse"
+        ],
+        "domain_hits": [
+          "heritage conservation",
+          "adaptive reuse",
+          "restoration",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.97,
+        "domain_validation_reason": "论文研究哈桑·法赛新古尔纳村遗产建筑的保存状况与适应性再利用潜力，属于历史建筑保护与再利用范畴。",
+        "llm_reason": "论文直接命中研究方向关键词 heritage conservation 与 adaptive reuse，研究对象为历史建筑（哈桑·法西设计的遗产建筑群）的保护状态评估与适应性再利用策略，涉及 restoration、conservation、遗产管理、功能延续与社区参与等历史建筑保护核心议题；其五维度评估框架对历史建筑与历史城镇保护中的再利用决策具有方法参考价值。但论文聚焦单体建筑层面的评估，未涉及历史城镇、历史街区或传统聚落的整体保护与历史城市景观，故匹配度为中等，建议人工复核其方法框架是否适用于你的具体保护对象。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：在保护历史与文化价值的同时，如何为埃及卢克索哈桑·法西新古尔纳村的三座公共建筑（清真寺、汗馆、露天剧场）确定合适的保护与适应性再利用策略，并判断修复状态之外哪些因素决定再利用的可行性。",
+        "method": "采用定性、描述性、历史与分析相结合的方法：通过两次实地考察进行直接观察、照片记录和选定建筑构件记录，并将观察结果与哈桑·法西的建筑图纸、文献记录、其出版著作、学术研究和保护档案进行比对；另与一位修复专家进行简短非正式交谈以获取汗馆的背景信息。研究从遗产真实性、结构就绪度、功能灵活性、经济潜力和机构管理五个维度对三座建筑进行评估。",
+        "innovation": "提出一个建筑层面的比较评估框架，将遗产意义与物理状况同功能、经济和制度因素联系起来，而非仅以修复状态判断再利用适宜性；并针对同一村落内三座不同功能建筑给出差异化策略（清真寺以保护与功能延续为主，汗馆可部分适应性再利用，露天剧场可适应性活化），强调需结合场地可行性评估、协调管理、社区参与和可测量监测指标。",
+        "evidence": "摘要报告了两次实地考察的直接观察、照片记录和建筑构件记录，以及与哈桑·法西图纸、文献记录、出版著作、学术研究和保护档案的比对；五维度评估得出三座建筑需差异化处理的结论。但摘要未提供量化数据、样本规模、评估打分细则或经济可行性验证结果，汗馆的商业与运营可行性明确标注为未核实。",
+        "limitations": "摘要未说明五维度评估的具体指标、评分方法或权重，也未提供结构检测、经济测算或运营方案的实证数据；与修复专家的交谈为非正式且未作为独立访谈数据集，证据强度有限；结论基于单一村落三座建筑，外推性需阅读全文确认；汗馆的经济可行性与运营安排尚未验证。",
+        "why_relevant": "论文直接命中研究方向关键词 heritage conservation 与 adaptive reuse，研究对象为历史建筑（哈桑·法西设计的遗产建筑群）的保护状态评估与适应性再利用策略，涉及 restoration、conservation、遗产管理、功能延续与社区参与等历史建筑保护核心议题；其五维度评估框架对历史建筑与历史城镇保护中的再利用决策具有方法参考价值。但论文聚焦单体建筑层面的评估，未涉及历史城镇、历史街区或传统聚落的整体保护与历史城市景观，故匹配度为中等，建议人工复核其方法框架是否适用于你的具体保护对象。",
+        "translation": "建筑遗产保护需要既能维护历史与文化意义、又能支持适当使用延续的方法。本研究考察埃及卢克索哈桑·法西新古尔纳村三座公共建筑——清真寺、汗馆和露天剧场——的保护状况与适应性再利用潜力，探讨遗产意义、物理状况、现有功能和功能灵活性如何影响适当的保护与再利用策略。研究采用定性、描述性、历史与分析相结合的方法。实地工作包括两次考察，进行直接观察、照片记录并记录选定建筑构件。观察结果与哈桑·法西的建筑图纸及可获得的文献记录进行比对，并以他出版的著作、学术研究和保护档案作为补充。与一位修复专家的简短非正式交谈提供了关于汗馆的背景信息，但未作为独立的访谈数据集处理。研究从五个维度评估这些建筑：遗产真实性、结构就绪度、功能灵活性、经济潜力和机构管理。研究结果表明，每座建筑都需要差异化的处理方式。清真寺主要代表保护与功能延续，因为它保留了宗教功能。汗馆具有通过兼容的商业、手工艺、展览和面向游客的活动进行部分适应性再利用的潜力，但其财务可行性和运营安排仍未得到验证。露天剧场具有通过与其原有文化功能和保护要求相兼容的演出和社区活动进行适应性活化的潜力。仅凭修复状态并不能决定再利用的适宜性；还必须考虑物理状况、功能特征、管理安排和经济可行性。本研究贡献了一个建筑层面的比较评估框架，将遗产意义和物理状况与功能、经济和制度方面的考虑联系起来。研究建议开展针对具体场地的可行性评估、协调管理、社区参与以及可测量的监测指标，以指导未来的干预。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7214775572",
       "source": "OpenAlex",
       "title": "Perceived Restorativeness, Sense of Place, Place Satisfaction and Place Identity in Adaptively Reused Historic Buildings: A Mixed-Methods Study of the Bedriye Madrasa",
@@ -3189,7 +3363,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7214299284",
@@ -4678,6 +4852,184 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7254179812",
+      "source": "OpenAlex",
+      "title": "Occupancy and Control Patterns in Karo Traditional Houses: Evidence from Dokan Village for Heritage Conservation",
+      "authors": [
+        "Syafrizal Amri",
+        "Yophie Septiady",
+        "Sally Septania Napitupulu"
+      ],
+      "summary": "The continued existence of a vernacular building does not necessarily indicate continued occupancy or clearly assigned responsibility for its maintenance. This study examines the occupancy, ownership control, and observed physical condition of five surviving Karo traditional houses in Dokan Village, Karo Regency, Indonesia, as an initial evidence base for the conservation of architectural Heritage. A descriptive qualitative case study employed building inventories, non-participant observations, field photography, document reviews, and unstructured interviews during three site visits conducted between 21 October and 7 December 2026. Each house was assessed based on building type, resident households, occupied jabu (domestic units), relationships between heirs and occupants, and physical condition categories recorded in field inventory sheets. The findings indicate that three houses remain occupied by ten households, while two are vacant. All three occupied houses were classified as having light damage, whereas both vacant houses exhibited heavy damage. Heir information was identifiable for four buildings, while the fifth was associated with a clan without a confirmed individual heir. Rental occupancy was documented in two occupied houses, although the total number of tenant households could not be reliably established. The observed relationship between occupancy and physical condition is descriptive and does not establish causation or structural safety. Based on these findings, the study proposes a conservation-screening approach that integrates continued occupancy, management responsibility, and the physical condition of traditional buildings. This approach highlights the importance of identifying responsible stakeholders and maintaining viable residential functions as complementary considerations in heritage conservation. Further technical condition assessments and verification of ownership and tenure records are necessary to support evidence-based conservation planning and sustainable preservation of Karo architectural heritage",
+      "published": "2027-01-02T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7254179812",
+      "doi": "https://doi.org/10.52088/ijesty.v7i1.2172",
+      "pdf_url": "",
+      "oa_url": "https://doi.org/10.52088/ijesty.v7i1.2172",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.52088/ijesty.v7i1.2172",
+      "publisher_url": "https://doi.org/10.52088/ijesty.v7i1.2172",
+      "open_access": true,
+      "license": "diamond",
+      "categories": [
+        "Occupancy",
+        "Geography",
+        "Clan",
+        "Renting",
+        "Control (management)",
+        "Vernacular",
+        "Socioeconomics",
+        "Land tenure"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "heritage conservation",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.482,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：preservation、conservation、vernacular、traditional buildings",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular",
+            "traditional buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.9,
+          "domain_validation_reason": "研究对象为印尼卡罗族传统民居的居住使用、权属控制与保存状况，属于传统建筑与建筑遗产保护范畴。",
+          "llm_reason": "论文直接匹配关键词heritage conservation，并涉及vernacular、traditional buildings、historic buildings等语境，聚焦传统民居的存续、居住功能延续与保护管理责任，与研究方向中历史建筑演变、延续及遗产保护维度相关。但论文核心是占用与维护责任的保护筛查，而非建筑形态、空间组织或类型学的历史演化分析，因此属于中等相关，需人工复核其类型学与形态演变内容是否充分。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：architectural heritage、preservation、conservation、vernacular、traditional buildings",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "architectural heritage",
+            "preservation",
+            "conservation",
+            "vernacular",
+            "traditional buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、preservation、conservation、vernacular、traditional buildings",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "preservation",
+            "conservation",
+            "vernacular",
+            "traditional buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：preservation、conservation、vernacular、traditional buildings",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular",
+            "traditional buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.445,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：preservation、conservation、vernacular、traditional buildings",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular",
+            "traditional buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.482,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation；建筑领域语境：preservation、conservation、vernacular、traditional buildings",
+        "keyword_hits": [
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "preservation",
+          "conservation",
+          "vernacular",
+          "traditional buildings"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.9,
+        "domain_validation_reason": "研究对象为印尼卡罗族传统民居的居住使用、权属控制与保存状况，属于传统建筑与建筑遗产保护范畴。",
+        "llm_reason": "论文直接匹配关键词heritage conservation，并涉及vernacular、traditional buildings、historic buildings等语境，聚焦传统民居的存续、居住功能延续与保护管理责任，与研究方向中历史建筑演变、延续及遗产保护维度相关。但论文核心是占用与维护责任的保护筛查，而非建筑形态、空间组织或类型学的历史演化分析，因此属于中等相关，需人工复核其类型学与形态演变内容是否充分。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：传统民居建筑的物质存续并不等于其仍被居住或维护责任明确，因此需要考察卡洛（Karo）传统房屋的居住占用、所有权控制与物理状况之间的关系，为建筑遗产保护提供初步证据基础。",
+        "method": "采用描述性定性案例研究，对印度尼西亚卡罗县多坎村五座现存卡洛传统房屋进行建筑清单记录、非参与式观察、现场摄影、文献审查和非结构化访谈，共进行三次实地访问（摘要标注为2026年10月21日至12月7日）。每座房屋按建筑类型、住户家庭数、已占用的jabu（家庭单元）、继承人与居住者关系以及现场清单记录的物理状况类别进行评估。",
+        "innovation": "提出一种保护筛查方法，将持续居住占用、管理责任与物理状况整合为互补考量，强调识别责任相关方和维持可行居住功能对遗产保护的重要性；同时以五座传统房屋的实证数据揭示占用状态与损坏程度之间的描述性关联。",
+        "evidence": "摘要报告：三座房屋仍被十户家庭占用，两座空置；三座占用房屋均被归类为轻度损坏，两座空置房屋均表现为重度损坏；四座建筑可识别继承人信息，第五座仅关联到某个氏族而无确认的个人继承人；两座占用房屋记录了租赁占用，但租户家庭总数无法可靠确定。摘要明确说明占用与物理状况的关系是描述性的，不建立因果关系或结构安全性结论。",
+        "limitations": "样本仅五座房屋且为单村案例，结论外推性有限；摘要标注的实地访问日期为2026年，需核实是否为笔误；租户家庭总数无法可靠确定；占用与损坏的关联未建立因果或结构安全结论；所有权与权属记录需进一步核实，技术状况评估尚需补充。",
+        "why_relevant": "论文直接匹配关键词heritage conservation，并涉及vernacular、traditional buildings、historic buildings等语境，聚焦传统民居的存续、居住功能延续与保护管理责任，与研究方向中历史建筑演变、延续及遗产保护维度相关。但论文核心是占用与维护责任的保护筛查，而非建筑形态、空间组织或类型学的历史演化分析，因此属于中等相关，需人工复核其类型学与形态演变内容是否充分。",
+        "translation": "乡土建筑的持续存在并不必然表明其仍被居住，或维护责任已被明确分配。本研究考察印度尼西亚卡罗县多坎村五座现存卡洛传统房屋的居住占用、所有权控制与观察到的物理状况，作为建筑遗产保护的初步证据基础。研究采用描述性定性案例研究，在2026年10月21日至12月7日期间进行的三次实地访问中，运用建筑清单、非参与式观察、现场摄影、文献审查和非结构化访谈。每座房屋依据建筑类型、住户家庭数、已占用的jabu（家庭单元）、继承人与居住者之间的关系，以及现场清单表中记录的物理状况类别进行评估。研究结果表明，三座房屋仍由十户家庭占用，两座空置。三座占用房屋均被归类为轻度损坏，而两座空置房屋均表现为重度损坏。四座建筑可识别继承人信息，第五座则关联到某个氏族但无确认的个人继承人。两座占用房屋记录了租赁占用，但租户家庭总数无法可靠确定。观察到的占用与物理状况之间的关系是描述性的，并不建立因果关系或结构安全性结论。基于这些发现，本研究提出一种保护筛查方法，将持续居住占用、管理责任与传统建筑的物理状况整合起来。该方法强调，识别责任相关方和维持可行的居住功能是遗产保护中互补的考量。仍需进一步的技术状况评估以及所有权和权属记录的核实，以支持基于证据的保护规划和卡洛建筑遗产的可持续保存。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7214763897",
       "source": "OpenAlex",
       "title": "An AIGC-Driven Methodological Framework for Authenticity-Oriented Digital Reconstruction of Historic Buildings: A Case Study of Xiangxian Hall in Lanxi, Zhejiang",
@@ -5330,6 +5682,162 @@
       "first_seen_at": "2026-09-26T00:13:56.432106+00:00",
       "last_seen_at": "2026-09-26T00:13:56.432106+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "openalex:W7237014966",
+      "source": "OpenAlex",
+      "title": "The Chemical Matrix of Architectural Conservation: Molecular Mechanisms, Materials Incompatibility, and Advanced Intervention Strategies",
+      "authors": [
+        "Tamás Kovács",
+        "Olga Korolenko"
+      ],
+      "summary": "The preservation of architectural heritage has evolved from an empirical, craft-based practice into a rigorous scientific discipline grounded in fundamental and applied chemistry. Historic structures represent complex, dynamic physicochemical systems in continuous equilibrium or disequilibrium with their ambient environments. This review provides a comprehensive analysis of the chemical mechanisms governing the degradation of traditional building materials, focusing on the sulfation of carbonate rocks, subflorescence-driven salt weathering in porous silicates, and the structural pathology induced by the historical misuse of Portland cement in lime-mortar systems. Furthermore, we evaluate modern targeted chemical interventions, including sol-gel organosilicon consolidants, fluorinated polymer networks, chelate-mediated cleaning regimes, and surface hydrophobization. Finally, we discuss contemporary diagnostic paradigms, incorporating X-ray diffraction (XRD), Fourier-transform infrared spectroscopy (FTIR), and scanning electron microscopy coupled with energydispersive X-ray spectroscopy (SEM-EDX), alongside emerging frontiers in alcohol-dispersed nanolime formulations and bacterial biomineralization. Shifting the conservation paradigm from universal applications to site-specific, molecularly tailored interventions is essential for mitigating risks and ensuring the long-term preservation of global cultural heritage.",
+      "published": "2026-12-31T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7237014966",
+      "doi": "https://doi.org/10.61440/oajps.2026.v3.57",
+      "pdf_url": "https://doi.org/10.61440/oajps.2026.v3.57",
+      "oa_url": "https://doi.org/10.61440/oajps.2026.v3.57",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.61440/oajps.2026.v3.57",
+      "publisher_url": "https://doi.org/10.61440/oajps.2026.v3.57",
+      "open_access": true,
+      "license": "gold",
+      "categories": [
+        "Disequilibrium",
+        "Flexibility (engineering)",
+        "Cultural heritage",
+        "Nanotechnology",
+        "Organosilicon",
+        "Intervention (counseling)",
+        "Conservation",
+        "Computer science"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.481,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.86,
+          "domain_validation_reason": "论文研究历史建筑遗产保护中的材料劣化机制与化学干预策略，属于历史建筑保护与遗产保护范畴。",
+          "llm_reason": "论文匹配研究方向中的“historic buildings”“built heritage”“heritage conservation”关键词，聚焦历史建筑材料的化学劣化机制与保护干预，属于建筑遗产保护的技术层面。但研究方向的核心是历史建筑演变与类型学（形态、空间组织、功能变化、建造体系的历史演化），而本文侧重材料化学与保护工程，不涉及建筑形态演变或类型学分析，因此匹配度仅为中等，需人工复核其与类型学研究的关联性。"
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.464,
+          "level": "medium",
+          "reason": "关键词命中：architectural conservation；建筑领域语境：architectural conservation、preservation、conservation",
+          "keyword_hits": [
+            "architectural conservation"
+          ],
+          "domain_hits": [
+            "architectural conservation",
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：traditional building、architectural heritage、preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "traditional building",
+            "architectural heritage",
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.481,
+        "level": "medium",
+        "reason": "建筑领域语境：preservation、conservation",
+        "keyword_hits": [],
+        "domain_hits": [
+          "preservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.86,
+        "domain_validation_reason": "论文研究历史建筑遗产保护中的材料劣化机制与化学干预策略，属于历史建筑保护与遗产保护范畴。",
+        "llm_reason": "论文匹配研究方向中的“historic buildings”“built heritage”“heritage conservation”关键词，聚焦历史建筑材料的化学劣化机制与保护干预，属于建筑遗产保护的技术层面。但研究方向的核心是历史建筑演变与类型学（形态、空间组织、功能变化、建造体系的历史演化），而本文侧重材料化学与保护工程，不涉及建筑形态演变或类型学分析，因此匹配度仅为中等，需人工复核其与类型学研究的关联性。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的核心问题是：历史建筑遗产保护长期依赖经验性工艺，缺乏对传统建筑材料劣化化学机制的深入理解，导致保护干预缺乏针对性；同时，历史上波特兰水泥在石灰砂浆体系中的误用引发了结构性病害，需要从分子层面识别劣化机理并制定精准干预策略。",
+        "method": "论文采用综述性分析方法，系统梳理了碳酸盐岩硫酸盐化、多孔硅酸盐中盐风化（subflorescence驱动）以及波特兰水泥误用导致的结构病理等化学劣化机制；评估了溶胶-凝胶有机硅加固剂、含氟聚合物网络、螯合剂清洗和表面疏水化等靶向化学干预手段；并整合了XRD、FTIR、SEM-EDX等诊断技术，以及醇分散纳米石灰和细菌生物矿化等新兴前沿方向。",
+        "innovation": "论文的创新在于将建筑遗产保护从“通用型应用”范式转向“位点特异性、分子定制化”干预范式，强调针对具体材料体系和劣化机理设计化学干预方案；同时系统整合了传统诊断手段（XRD、FTIR、SEM-EDX）与新兴纳米材料（醇分散纳米石灰）及生物矿化技术，构建了从劣化机理识别到精准干预的完整化学分析框架。",
+        "evidence": "摘要为综述性论文，未报告原始实验数据或系统性能测试结果；其证据主要体现为对已有化学劣化机制（硫酸盐化、盐风化、水泥误用病理）和干预技术（有机硅加固、含氟聚合物、螯合清洗、疏水化、纳米石灰、生物矿化）的文献综合与诊断技术（XRD、FTIR、SEM-EDX）的方法学梳理。具体实验验证和定量效果需阅读全文确认。",
+        "limitations": "作为综述，摘要未提供具体案例的定量实验数据或干预效果对比；纳米石灰和细菌生物矿化等新兴技术的实际应用成熟度和长期耐久性需阅读全文确认；论文聚焦化学机制与材料干预，对建筑形态演变、类型学发展等历史建筑研究核心议题涉及有限。",
+        "why_relevant": "论文匹配研究方向中的“historic buildings”“built heritage”“heritage conservation”关键词，聚焦历史建筑材料的化学劣化机制与保护干预，属于建筑遗产保护的技术层面。但研究方向的核心是历史建筑演变与类型学（形态、空间组织、功能变化、建造体系的历史演化），而本文侧重材料化学与保护工程，不涉及建筑形态演变或类型学分析，因此匹配度仅为中等，需人工复核其与类型学研究的关联性。",
+        "translation": "建筑遗产的保护已从经验性的工艺实践演变为一门以基础化学和应用化学为根基的严谨科学学科。历史建筑代表着复杂的、动态的物理化学系统，与其所处环境持续处于平衡或非平衡状态。本综述全面分析了支配传统建筑材料劣化的化学机制，重点关注碳酸盐岩的硫酸盐化、多孔硅酸盐中由盐结晶（subflorescence）驱动的盐风化，以及历史上波特兰水泥在石灰砂浆体系中的误用所引发的结构病理。此外，我们评估了现代靶向化学干预手段，包括溶胶-凝胶有机硅加固剂、含氟聚合物网络、螯合剂介导的清洗方案以及表面疏水化处理。最后，我们讨论了当代诊断范式，涵盖X射线衍射（XRD）、傅里叶变换红外光谱（FTIR）以及扫描电子显微镜联用能量色散X射线光谱（SEM-EDX），并展望了醇分散纳米石灰配方和细菌生物矿化等新兴前沿方向。将保护范式从通用型应用转向位点特异性、分子定制化的干预，对于降低风险并确保全球文化遗产的长期保存至关重要。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex:W7215037562",
@@ -6271,6 +6779,334 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7225099965",
+      "source": "OpenAlex",
+      "title": "\"We Can’t Die Here by this Wall\": Public buildings between heritage and urban development in Miranda do Douro, Portugal",
+      "authors": [
+        "Catarina Ruivo Pereira",
+        "Ivonne Herrera-Pineda"
+      ],
+      "summary": "This article examines how the mid-twentieth-century conflict between heritage and urban development shaped the current urban landscape of Miranda do Douro, Portugal. It traces the production of the historic centre through the histories of three essential public buildings: the fire station, municipal market, and primary school. The research draws upon primary sources from local and central archives, construction records, and meetings' minutes, complemented by oral testimonies collected locallyincluding the voices from people of different generations, professions, socioeconomic backgrounds, and diverse connections to the city. By setting official accounts in dialogue with personal narratives, the study contrasts institutional understandings of heritage with lived experiences, revealing how heritage operates as a historical process embedded in everyday life and central to urban development. The findings show that central authorities, prioritizing a conservation strategy aimed at tourism, invoked heritage laws to paralyze the construction of public buildings within the walled town. The consequent relocation of these buildings created a new urban centrality outside the historic area, which became the dominant space of residence and collective life. The displacement of these collective facilities from the historic core has weakened the social fabric of the old center, now oriented towards tourism. Paradoxically, heritage conservation policies have accelerated the decline in the maintenance of historical buildings and produced a loss of vitality in this area.",
+      "published": "2027-07-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7225099965",
+      "doi": "https://doi.org/10.15847/cct.44160",
+      "pdf_url": "https://doi.org/10.15847/cct.44160",
+      "oa_url": "https://doi.org/10.15847/cct.44160",
+      "repository_url": "https://revistas.rcaap.pt/cct/article/view/44160",
+      "doi_url": "https://doi.org/10.15847/cct.44160",
+      "publisher_url": "https://doi.org/10.15847/cct.44160",
+      "open_access": true,
+      "license": "diamond",
+      "categories": [
+        "Urban planning",
+        "Political science",
+        "Placemaking",
+        "Geography",
+        "Government (linguistics)",
+        "History",
+        "Urban history",
+        "Environmental planning"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "matches": [
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.445,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.93,
+          "domain_validation_reason": "论文研究葡萄牙历史城镇中遗产保护政策与城市发展冲突，涉及历史中心、历史建筑保护与遗产管理，属于历史城镇与建筑遗产保护范畴。",
+          "llm_reason": "论文直接匹配研究方向中的 heritage conservation、historic towns、historic districts、built heritage 等关键词，聚焦历史城镇历史中心内公共建筑的遗产保护与城市发展冲突，涉及遗产管理、历史城市景观变迁及保护政策对历史建筑维护与社区活力的影响，与“历史建筑与历史城镇保护”方向高度契合；但论文侧重城市史与政治科学视角的遗产政策分析，而非建筑修复技术或再利用设计，需人工复核其方法细节与案例可迁移性。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.307,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historic_building_conservation_settlements",
+        "topic_name": "历史建筑与历史城镇保护",
+        "score": 0.445,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+        "keyword_hits": [
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "heritage conservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.93,
+        "domain_validation_reason": "论文研究葡萄牙历史城镇中遗产保护政策与城市发展冲突，涉及历史中心、历史建筑保护与遗产管理，属于历史城镇与建筑遗产保护范畴。",
+        "llm_reason": "论文直接匹配研究方向中的 heritage conservation、historic towns、historic districts、built heritage 等关键词，聚焦历史城镇历史中心内公共建筑的遗产保护与城市发展冲突，涉及遗产管理、历史城市景观变迁及保护政策对历史建筑维护与社区活力的影响，与“历史建筑与历史城镇保护”方向高度契合；但论文侧重城市史与政治科学视角的遗产政策分析，而非建筑修复技术或再利用设计，需人工复核其方法细节与案例可迁移性。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的核心问题是：20世纪中叶葡萄牙米兰达-杜罗（Miranda do Douro）遗产保护与城市发展之间的冲突如何塑造了当前的城市景观，尤其是公共建筑（消防站、市政市场、小学）在城墙内历史中心与城外新区之间的迁移如何改变了历史中心的社会结构与活力。",
+        "method": "研究采用档案研究与口述史相结合的方法：从地方和中央档案馆、施工记录、会议纪要中提取一手资料，并在当地收集不同代际、职业、社会经济背景及与城市有不同联系的人的口述证词；通过将官方叙述与个人叙事并置对话，对比制度性遗产理解与日常生活经验。",
+        "innovation": "相对已有工作，本文的创新在于：将遗产保护视为嵌入日常生活的历史过程而非静态制度安排，通过公共建筑迁移这一具体线索揭示遗产政策与城市发展之间的张力；同时以官方档案与多群体口述证词的对话方法，呈现制度性遗产认知与居民生活经验之间的落差，并指出遗产保护政策可能 paradoxically 加速历史建筑维护衰退与区域活力丧失。",
+        "evidence": "摘要中可核验的证据包括：基于地方与中央档案馆、施工记录、会议纪要的一手资料，以及涵盖不同代际、职业、社会经济背景和城市联系的多群体口述证词；研究发现中央当局以旅游为导向的遗产保护策略援引遗产法阻止城墙内公共建筑建设，导致公共建筑外迁并形成历史区外的新城市中心，进而削弱老城社会结构。摘要未提供具体样本量、档案数量或量化指标。",
+        "limitations": "摘要未说明口述证词的样本规模、选取标准与代表性，也未交代档案资料的具体范围与时间跨度；研究为单一城市案例，结论向其他历史城镇的可推广性需阅读全文确认；摘要未提供量化证据或对比案例，政策因果关系的强度需结合全文方法部分评估。",
+        "why_relevant": "论文直接匹配研究方向中的 heritage conservation、historic towns、historic districts、built heritage 等关键词，聚焦历史城镇历史中心内公共建筑的遗产保护与城市发展冲突，涉及遗产管理、历史城市景观变迁及保护政策对历史建筑维护与社区活力的影响，与“历史建筑与历史城镇保护”方向高度契合；但论文侧重城市史与政治科学视角的遗产政策分析，而非建筑修复技术或再利用设计，需人工复核其方法细节与案例可迁移性。",
+        "translation": "本文考察20世纪中叶遗产保护与城市发展之间的冲突如何塑造了葡萄牙米兰达-杜罗当前的城市景观。研究通过三座关键公共建筑——消防站、市政市场和小学——的历史，追溯历史中心的形成过程。研究依据地方与中央档案馆的一手资料、施工记录和会议纪要，并辅以在当地收集的口述证词，其中包括来自不同代际、职业、社会经济背景以及与城市有不同联系的人的声音。通过将官方叙述与个人叙事并置对话，本研究对比了制度层面对遗产的理解与生活经验，揭示遗产如何作为一种嵌入日常生活、且对城市发展至关重要的历史过程而运作。研究发现，中央当局优先采取以旅游为导向的保护策略，援引遗产法阻止在城墙内城镇建设公共建筑。这些建筑的随之外迁在历史区域之外形成了新的城市中心，并成为居住与集体生活的主导空间。集体设施从历史核心区的迁出削弱了老城的社会结构，而老城如今转向旅游导向。矛盾的是，遗产保护政策加速了历史建筑维护的衰退，并导致该区域活力的丧失。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "openalex:W7223461378",
+      "source": "OpenAlex",
+      "title": "Whose Heritage? Wessen Erbe? Le patrimoine de qui? Il patrimonio di chi? - Proceedings of the International and Interdisciplinary Conference “A future for whose past?”, organised by ETH Zurich, EPFL, Netzwerk Kulturerbe Schweiz and ICOMOS Suisse",
+      "authors": [
+        "Silke Langenberg",
+        "Nicola Braghieri",
+        "Florence Graezer Bideau",
+        "Sebastian Steiner",
+        "Sabine Nemec-Piguet",
+        "Rune Frandsen",
+        "Andrea Schaer",
+        "Anne Fabritius"
+      ],
+      "summary": "WHOSE HERITAGE?49 contributions focus on the cultural heritage of minorities, marginalised groups, and people without a lobby. How can heritage conservation respond to the challenges of increasingly diverse societies? Marking the 50th anniversary of the 1975 European Architectural Heritage Year, the volume critically revisits and expands upon its guiding motto, “A future for our past”. Particular attention is given to architectural heritage and the role of intangible values for the built environment.WESSEN ERBE?In 49 wissenschaftlichen Beiträgen geht es um das baukulturelle Erbe von Minderheiten, Randgruppen und Menschen ohne Lobby. Wie kann und muss sich Denkmalpflege im Kontext einer zunehmend diversen Gesellschaft ausrichten? Ausgehend vom 50. Jubiläum des Europäischen Denkmalschutzjahres 1975 wird dessen Leitmotiv «A future for our past» kritisch weitergedacht. Im Zentrum stehen Baudenkmäler und die Bedeutung immaterieller Werte für den gebauten Bestand.LE PATRIMOINE DE QUI ?Les 49 contributions scientifiques de cette publication sont consacrées au patrimoine bâti des minorités, des groupes marginalisés et sans voix. Comment la conservation du patrimoine peut-elle et doit-elle s’orienter dans le contexte d’une société de plus en plus diversifiée ? Cinquante ans après l’Année européenne du patrimoine culturel architectural de 1975, le thème directeur « A future for our past » est réinterprété de manière critique. L’accent est mis sur les monuments historiques et l’importance des valeurs immatérielles pour le patrimoine bâti.IL PATRIMONIO DI CHI?I 49 contributi si occupano della cultura edilizia di minoranze, gruppi emarginati e persone senza una lobby alle spalle, domandandosi come può e deve orientarsi la tutela dei beni culturali nel contesto di una società sempre più diversificata. Prendendo spunto dal 50° anniversario dell’Anno europeo del patrimonio architettonico del 1975, il volume ne riconsidera in chiave critica il motto guida, “A future for our past”, e pone al centro dell’attenzione i monumenti architettonici e l’importanza che i valori immateriali rivestono per il patrimonio edilizio.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7223461378",
+      "doi": "https://doi.org/10.24894/978-3-7965-5693-7",
+      "pdf_url": "https://infoscience.epfl.ch/bitstreams/f9ea9cf8-a2f5-429a-8a49-0a1ac7c2d949/download",
+      "oa_url": "https://infoscience.epfl.ch/handle/20.500.14299/270733",
+      "repository_url": "https://infoscience.epfl.ch/handle/20.500.14299/270733",
+      "doi_url": "https://doi.org/10.24894/978-3-7965-5693-7",
+      "publisher_url": "https://doi.org/10.24894/978-3-7965-5693-7",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Cultural heritage",
+        "Outreach",
+        "Humanities",
+        "Political science",
+        "Cultural heritage management",
+        "Sociology",
+        "History",
+        "George (robot)"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "matches": [
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.445,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：architectural heritage、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "architectural heritage",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.82,
+          "domain_validation_reason": "该会议论文集聚焦建筑遗产保护、历史建筑（Baudenkmäler/monuments historiques）及建成环境中的非物质价值，属于建筑遗产与历史建筑保护范畴。",
+          "llm_reason": "论文直接涉及建筑遗产（architectural heritage）与遗产保护（heritage conservation），并讨论非物质价值对建成环境的意义，与研究方向中的historic buildings、built heritage、heritage conservation关键词匹配。但其核心是欧洲语境下的遗产保护社会包容性议题，并非东亚历史建筑的形式、类型或比较建筑史研究；若论文集包含东亚案例则相关性会提高，目前需人工复核具体篇目。"
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.445,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：heritage conservation、conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.289,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.27,
+          "level": "low",
+          "reason": "关键词命中：heritage conservation；建筑领域语境：conservation",
+          "keyword_hits": [
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "east_asian_architectural_history",
+        "topic_name": "东亚历史建筑与建筑史",
+        "score": 0.445,
+        "level": "medium",
+        "reason": "关键词命中：heritage conservation；建筑领域语境：architectural heritage、conservation",
+        "keyword_hits": [
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "architectural heritage",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.82,
+        "domain_validation_reason": "该会议论文集聚焦建筑遗产保护、历史建筑（Baudenkmäler/monuments historiques）及建成环境中的非物质价值，属于建筑遗产与历史建筑保护范畴。",
+        "llm_reason": "论文直接涉及建筑遗产（architectural heritage）与遗产保护（heritage conservation），并讨论非物质价值对建成环境的意义，与研究方向中的historic buildings、built heritage、heritage conservation关键词匹配。但其核心是欧洲语境下的遗产保护社会包容性议题，并非东亚历史建筑的形式、类型或比较建筑史研究；若论文集包含东亚案例则相关性会提高，目前需人工复核具体篇目。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：在日益多元化的社会中，遗产保护如何回应少数群体、边缘群体和缺乏话语权人群的建筑文化遗产诉求，并重新审视1975年欧洲建筑遗产年“为我们的过去创造未来”这一口号的包容性局限。",
+        "method": "该成果为国际跨学科会议论文集，收录49篇学术贡献，围绕少数群体与边缘群体的建筑文化遗产展开讨论。方法上以批判性重读1975年欧洲建筑遗产年的指导理念为框架，聚焦建筑遗产与非物质价值对建成环境的意义，通过多学科视角反思遗产保护的社会导向。",
+        "innovation": "相对既有遗产保护话语，该论文集将关注点从主流建筑遗产转向少数群体、边缘群体和无游说能力人群的建筑文化；以1975年欧洲建筑遗产年50周年为契机，批判性扩展“为我们的过去创造未来”的口号；并突出非物质价值在建筑遗产保护中的核心作用。",
+        "evidence": "摘要仅说明论文集包含49篇学术贡献及其主题框架，未提供具体案例、实验数据或系统评估证据；证据以会议论文集的议题设置和批判性框架为主，具体论证需阅读全文确认。",
+        "limitations": "摘要未说明49篇贡献的具体地域覆盖、案例选择标准及是否涉及东亚建筑遗产；论文集的跨学科性质可能导致建筑史分析深度不一；与东亚历史建筑的具体关联需阅读全文核实。",
+        "why_relevant": "论文直接涉及建筑遗产（architectural heritage）与遗产保护（heritage conservation），并讨论非物质价值对建成环境的意义，与研究方向中的historic buildings、built heritage、heritage conservation关键词匹配。但其核心是欧洲语境下的遗产保护社会包容性议题，并非东亚历史建筑的形式、类型或比较建筑史研究；若论文集包含东亚案例则相关性会提高，目前需人工复核具体篇目。",
+        "translation": "谁的遗产？本论文集收录49篇贡献，聚焦少数群体、边缘群体和缺乏话语权人群的文化遗产。遗产保护如何回应日益多元化的社会所带来的挑战？值此1975年欧洲建筑遗产年50周年之际，本卷批判性地重新审视并扩展其指导口号“为我们的过去创造未来”。特别关注建筑遗产以及非物质价值对建成环境的作用。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.29071v1",
       "source": "arXiv",
       "title": "Projecting Beauty: Transferring Image Aesthetic Analysis onto 3D Heritage and Urban Scenes",
@@ -6416,7 +7252,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7221094832",
@@ -7958,6 +8794,164 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7134021667",
+      "source": "OpenAlex",
+      "title": "Safeguarding Orkney’s vernacular buildings in a climate crisis. [Case study]",
+      "authors": [
+        "Raju Subedi",
+        "Quazi Mahtab Zaman"
+      ],
+      "summary": "This case study discusses the impacts of climate change on Scotland's vernacular architectural heritage, examining both the physical degradation of these structures and the cultural transformation, making it challenging to create wider community attention. Using Orkney as an example, we will explore the inadequacies of existing conservation frameworks. We propose adaptive, community-based strategies that merge traditional practices with contemporary climate resilience science and argue for a paradigm shift, from static preservation to dynamic resilience, in how we value, protect, and sustain vernacular heritage in a warming world.",
+      "published": "2026-12-31T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7134021667",
+      "doi": "",
+      "pdf_url": "",
+      "oa_url": "https://rgu-repository.worktribe.com/file/3283460/1/SUBEDI%202026%20Safeguarding%20Orkneys%20vernacular",
+      "repository_url": "https://rgu-repository.worktribe.com/file/3283460/1/SUBEDI%202026%20Safeguarding%20Orkneys%20vernacular",
+      "doi_url": "",
+      "publisher_url": "https://rgu-repository.worktribe.com/file/3283460/1/SUBEDI%202026%20Safeguarding%20Orkneys%20vernacular",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Vernacular",
+        "Vernacular architecture",
+        "Safeguarding",
+        "Climate change",
+        "Merge (version control)",
+        "Cultural heritage",
+        "Architectural engineering",
+        "Environmental resource management"
+      ],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "historic building conservation",
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.412,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation、vernacular",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.93,
+          "domain_validation_reason": "该文研究苏格兰奥克尼乡土建筑遗产在气候变化下的保护与适应性策略，涉及传统建筑形式、遗产保护与社区实践，属于历史建筑与建筑遗产范畴。",
+          "llm_reason": "论文直接涉及乡土建筑遗产（vernacular architectural heritage）在气候变化下的物理退化与文化转型，匹配研究方向中的 historic buildings、built heritage、heritage conservation 等关键词，并触及建筑形式与建造体系在环境压力下的延续与转型问题。但论文重心在保护策略与气候韧性，而非建筑形态演变或类型学分析本身，与 architectural typology、architectural morphology 等核心关键词的匹配度有限，属于保护语境下的间接相关，建议人工复核其是否包含类型学或形态演变的实质讨论。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：architectural heritage、preservation、conservation、vernacular",
+          "keyword_hits": [],
+          "domain_hits": [
+            "architectural heritage",
+            "preservation",
+            "conservation",
+            "vernacular"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation、vernacular",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation、vernacular",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.425,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation、vernacular",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation",
+            "vernacular"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.412,
+        "level": "medium",
+        "reason": "建筑领域语境：preservation、conservation、vernacular",
+        "keyword_hits": [],
+        "domain_hits": [
+          "preservation",
+          "conservation",
+          "vernacular"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.93,
+        "domain_validation_reason": "该文研究苏格兰奥克尼乡土建筑遗产在气候变化下的保护与适应性策略，涉及传统建筑形式、遗产保护与社区实践，属于历史建筑与建筑遗产范畴。",
+        "llm_reason": "论文直接涉及乡土建筑遗产（vernacular architectural heritage）在气候变化下的物理退化与文化转型，匹配研究方向中的 historic buildings、built heritage、heritage conservation 等关键词，并触及建筑形式与建造体系在环境压力下的延续与转型问题。但论文重心在保护策略与气候韧性，而非建筑形态演变或类型学分析本身，与 architectural typology、architectural morphology 等核心关键词的匹配度有限，属于保护语境下的间接相关，建议人工复核其是否包含类型学或形态演变的实质讨论。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是气候变化对苏格兰奥克尼群岛乡土建筑遗产造成的物理退化与文化转型双重冲击，以及现有保护框架在应对这些变化时的不足。",
+        "method": "采用案例研究法，以奥克尼为具体对象，分析气候变化对乡土建筑遗产的物理与文化影响，并审视现有保护框架的缺陷。在此基础上，提出将传统实践与当代气候韧性科学相结合的适应性、社区驱动策略。",
+        "innovation": "论文提出从静态保存转向动态韧性的范式转变，主张在价值认知、保护和延续乡土遗产的方式上进行根本调整；同时强调将传统建造实践与当代气候韧性科学融合，并以社区为基础制定适应性策略。",
+        "evidence": "摘要仅说明以奥克尼为案例讨论气候变化影响与保护框架不足，并提出策略主张；未提供具体实验数据、量化评估或系统实施结果，证据以案例论述和理论主张为主，需阅读全文确认。",
+        "limitations": "摘要未说明案例研究的具体方法、数据来源、社区参与程度及策略的可操作性；单一案例（奥克尼）的结论能否推广至其他乡土建筑遗产地区需进一步验证；'动态韧性'范式转变的具体实施路径和评估标准在摘要中不明确。",
+        "why_relevant": "论文直接涉及乡土建筑遗产（vernacular architectural heritage）在气候变化下的物理退化与文化转型，匹配研究方向中的 historic buildings、built heritage、heritage conservation 等关键词，并触及建筑形式与建造体系在环境压力下的延续与转型问题。但论文重心在保护策略与气候韧性，而非建筑形态演变或类型学分析本身，与 architectural typology、architectural morphology 等核心关键词的匹配度有限，属于保护语境下的间接相关，建议人工复核其是否包含类型学或形态演变的实质讨论。",
+        "translation": "本案例研究讨论气候变化对苏格兰乡土建筑遗产的影响，考察这些结构的物理退化与文化转型，以及由此带来的难以引起更广泛社区关注的问题。我们以奥克尼为例，探讨现有保护框架的不足。我们提出适应性的、以社区为基础的策略，将传统实践与当代气候韧性科学相结合，并主张在变暖的世界中，我们对乡土遗产的价值认知、保护和延续方式应从静态保存转向动态韧性，实现范式转变。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7214178284",
       "source": "OpenAlex",
       "title": "Heritage Assessment and Environmental Impact Assessment at Jubilee House, Fore Street, Pensilva, Cornwall",
@@ -8745,7 +9739,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7222582435",
@@ -8884,7 +9878,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.38800v1",
@@ -9010,7 +10004,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7221846130",
@@ -9154,7 +10148,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.04998v1",
@@ -9294,7 +10288,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.28459v2",
@@ -9428,7 +10422,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7240930167",
@@ -9572,7 +10566,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.24609v1",
@@ -9700,7 +10694,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.04832v2",
@@ -9833,7 +10827,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.25416v1",
@@ -9959,7 +10953,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.04273v1",
@@ -10085,7 +11079,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.02132v1",
@@ -10212,7 +11206,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.24168v2",
@@ -10351,7 +11345,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2608.12566v2",
@@ -10480,7 +11474,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2608.08086v3",
@@ -10610,7 +11604,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7213257403",
@@ -10750,6 +11744,135 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "crossref:10.1504/ijart.2028.10078680",
+      "source": "Crossref",
+      "title": "A Study on the Accessibility Analysis and Optimization Strategies for Public Facilities of Shanghai's Architectural Heritage",
+      "authors": [
+        "Lu Chen",
+        "Xueqing Zhang"
+      ],
+      "summary": "",
+      "published": "2028-01-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://doi.org/10.1504/ijart.2028.10078680",
+      "doi": "10.1504/ijart.2028.10078680",
+      "pdf_url": "",
+      "oa_url": "",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.1504/ijart.2028.10078680",
+      "publisher_url": "https://doi.org/10.1504/ijart.2028.10078680",
+      "open_access": false,
+      "license": "",
+      "categories": [],
+      "seed_topic": "historic_building_conservation_settlements",
+      "search_query": "architectural conservation",
+      "sources": [
+        "Crossref"
+      ],
+      "matches": [
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.212,
+          "level": "low",
+          "reason": "建筑领域语境：architectural heritage",
+          "keyword_hits": [],
+          "domain_hits": [
+            "architectural heritage"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.93,
+          "domain_validation_reason": "研究对象为上海建筑遗产的公共设施可达性与优化，属于建筑遗产保护与利用范畴。"
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "east_asian_architectural_history",
+        "topic_name": "东亚历史建筑与建筑史",
+        "score": 0.212,
+        "level": "low",
+        "reason": "建筑领域语境：architectural heritage",
+        "keyword_hits": [],
+        "domain_hits": [
+          "architectural heritage"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.93,
+        "domain_validation_reason": "研究对象为上海建筑遗产的公共设施可达性与优化，属于建筑遗产保护与利用范畴。"
+      },
+      "chinese_summary": {
+        "problem": "来源没有提供足够摘要，当前不调用模型做标题猜测。",
+        "method": "请打开论文链接查看方法细节。",
+        "innovation": "标题信息不足，无法可靠提取创新点。",
+        "evidence": "证据不足，需要阅读全文核验。",
+        "limitations": "缺少摘要会降低自动相关性和中文总结质量。",
+        "why_relevant": "建筑领域语境：architectural heritage",
+        "translation": "摘要不可用，无法提供可靠中文翻译。"
+      },
+      "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2610.27784v1",
       "source": "arXiv",
       "title": "RELAY: Scaling Historical Build Restoration through Rule Reuse and Agentic Repair",
@@ -10876,7 +11999,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.35519v1",
@@ -11009,7 +12132,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.01383v1",
@@ -11140,7 +12263,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.02082v1",
@@ -11270,7 +12393,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7240930800",
@@ -11405,7 +12528,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.35527v2",
@@ -11536,7 +12659,7 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.09760v1",
@@ -11669,27 +12792,27 @@
       },
       "first_seen_at": "2026-12-24T09:18:43.465296+00:00",
       "last_seen_at": "2026-12-24T09:18:43.465296+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     }
   ],
   "stats": {
-    "candidate_paper_count": 31,
-    "daily_candidate_paper_count": 24,
-    "conference_candidate_paper_count": 7,
-    "raw_daily_candidate_count": 539,
-    "daily_outside_cutoff_count": 145,
-    "daily_backfill_days": 72,
+    "candidate_paper_count": 10,
+    "daily_candidate_paper_count": 7,
+    "conference_candidate_paper_count": 3,
+    "raw_daily_candidate_count": 190,
+    "daily_outside_cutoff_count": 18,
+    "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 373,
-    "llm_domain_validated_count": 50,
-    "llm_domain_filtered_count": 46,
-    "high_recall_expansion_candidates": 72,
+    "filtered_low_relevance_count": 145,
+    "llm_domain_validated_count": 33,
+    "llm_domain_filtered_count": 23,
+    "high_recall_expansion_candidates": 18,
     "max_llm_domain_validations": 50,
-    "days": 72,
+    "days": 1,
     "collection_mode": "lookback",
-    "collection_cutoff_iso": "2026-10-13T09:18:43.465296+00:00",
+    "collection_cutoff_iso": "2026-12-24T05:02:43.346744+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -11807,16 +12930,16 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 4,
-        "failed_fetches": 1,
+        "successful_fetches": 1,
+        "failed_fetches": 4,
         "last_error": "HTTP Error 429: Too Many Requests",
-        "candidate_count": 210
+        "candidate_count": 56
       },
       "Crossref": {
         "type": "crossref",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 181
+        "candidate_count": 169
       },
       "Semantic Scholar": {
         "type": "semantic_scholar",
@@ -11826,9 +12949,9 @@
       },
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 5,
-        "failed_fetches": 0,
-        "candidate_count": 150
+        "successful_fetches": 0,
+        "failed_fetches": 5,
+        "last_error": "HTTP Error 429: Unknown Error"
       },
       "SAH Annual International Conference": {
         "type": "conference",
@@ -11844,10 +12967,9 @@
       },
       "Association for Asian Studies Annual Conference": {
         "type": "conference",
-        "successful_fetches": 1,
+        "successful_fetches": 0,
         "failed_fetches": 0,
-        "skipped_cached_years": 2,
-        "candidate_count": 50
+        "skipped_cached_years": 3
       },
       "CIPA Heritage Documentation": {
         "type": "conference",
@@ -11865,15 +12987,15 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 15,
-    "failed_fetches": 6,
-    "successful_conference_fetches": 1,
+    "successful_fetches": 6,
+    "failed_fetches": 14,
+    "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
-    "skipped_cached_conference_years": 14,
+    "skipped_cached_conference_years": 15,
     "conference_source_count": 5,
     "cached_conference_candidate_count": 6,
     "clear_cache": false,
-    "conference_abstract_enrichment_attempted": 6,
+    "conference_abstract_enrichment_attempted": 3,
     "conference_abstract_enrichment_succeeded": 0,
     "conference_abstract_enrichment_skipped": 0,
     "conference_abstract_enrichment_sources": [
@@ -11881,18 +13003,18 @@
       "openalex",
       "crossref"
     ],
-    "conference_arxiv_enrichment_attempted": 6,
+    "conference_arxiv_enrichment_attempted": 3,
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 74,
-    "new_paper_count": 24,
-    "retained_paper_count": 50,
+    "paper_count": 81,
+    "new_paper_count": 7,
+    "retained_paper_count": 74,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 886091,
+    "data_bytes": 965151,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
