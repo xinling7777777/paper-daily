@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 25 Dec 2026 05:02:43 +0000",
-  "generated_at_iso": "2026-12-25T05:02:43.346744+00:00",
+  "generated_at": "Sat, 26 Dec 2026 02:28:57 +0000",
+  "generated_at_iso": "2026-12-26T02:28:57.191383+00:00",
   "config_source": "issue",
   "data_kind": "conference",
   "topics": [
@@ -6915,7 +6915,7 @@
           "retrieval_method": "",
           "domain_validation": "relevant",
           "domain_validation_confidence": 0.82,
-          "domain_validation_reason": "论文研究苗族木构传统建筑的参数化规则与保护、建造，属于传统建筑与建筑遗产保护范畴。"
+          "domain_validation_reason": "论文研究苗族木构传统建筑的参数化规则用于保护与建造，属于传统建筑与建筑遗产保护范畴。"
         },
         {
           "topic_id": "sino_japanese_korean_architectural_exchange",
@@ -6999,7 +6999,7 @@
         "retrieval_method": "",
         "domain_validation": "relevant",
         "domain_validation_confidence": 0.82,
-        "domain_validation_reason": "论文研究苗族木构传统建筑的参数化规则与保护、建造，属于传统建筑与建筑遗产保护范畴。"
+        "domain_validation_reason": "论文研究苗族木构传统建筑的参数化规则用于保护与建造，属于传统建筑与建筑遗产保护范畴。"
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -7011,7 +7011,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-26T02:28:57.191383+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8417,7 +8417,7 @@
           "retrieval_method": "",
           "domain_validation": "relevant",
           "domain_validation_confidence": 0.82,
-          "domain_validation_reason": "论文以知识图谱方法研究帕拉第奥建筑史，研究对象明确为建筑史与历史建筑，属于建筑史与遗产数字化范畴。"
+          "domain_validation_reason": "论文以帕拉第奥建筑为案例构建建筑史知识图谱，研究对象明确为建筑史与历史建筑，属于建筑史与遗产数字化范畴。"
         },
         {
           "topic_id": "architectural_archaeology_digital_heritage",
@@ -8490,7 +8490,7 @@
         "retrieval_method": "",
         "domain_validation": "relevant",
         "domain_validation_confidence": 0.82,
-        "domain_validation_reason": "论文以知识图谱方法研究帕拉第奥建筑史，研究对象明确为建筑史与历史建筑，属于建筑史与遗产数字化范畴。"
+        "domain_validation_reason": "论文以帕拉第奥建筑为案例构建建筑史知识图谱，研究对象明确为建筑史与历史建筑，属于建筑史与遗产数字化范畴。"
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -8502,7 +8502,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-26T02:28:57.191383+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8851,7 +8851,7 @@
           "domain_gate_enabled": true,
           "retrieval_method": "",
           "domain_validation": "relevant",
-          "domain_validation_confidence": 0.86,
+          "domain_validation_confidence": 0.82,
           "domain_validation_reason": "研究对象为中国门屋的木构榫卯与转角斗拱，涉及历史建筑构件的数字重建与参数化设计，属于建筑遗产数字化记录与重建范畴。"
         },
         {
@@ -8922,7 +8922,7 @@
         "domain_gate_enabled": true,
         "retrieval_method": "",
         "domain_validation": "relevant",
-        "domain_validation_confidence": 0.86,
+        "domain_validation_confidence": 0.82,
         "domain_validation_reason": "研究对象为中国门屋的木构榫卯与转角斗拱，涉及历史建筑构件的数字重建与参数化设计，属于建筑遗产数字化记录与重建范畴。"
       },
       "chinese_summary": {
@@ -8935,7 +8935,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T22:14:10.949398+00:00",
-      "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
+      "last_seen_at": "2026-12-26T02:28:57.191383+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -11530,23 +11530,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 10,
-    "daily_candidate_paper_count": 7,
+    "candidate_paper_count": 4,
+    "daily_candidate_paper_count": 1,
     "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 190,
-    "daily_outside_cutoff_count": 18,
+    "raw_daily_candidate_count": 553,
+    "daily_outside_cutoff_count": 172,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 145,
-    "llm_domain_validated_count": 33,
-    "llm_domain_filtered_count": 23,
-    "high_recall_expansion_candidates": 18,
+    "filtered_low_relevance_count": 317,
+    "llm_domain_validated_count": 45,
+    "llm_domain_filtered_count": 41,
+    "high_recall_expansion_candidates": 77,
     "max_llm_domain_validations": 50,
     "days": 1,
-    "collection_mode": "lookback",
-    "collection_cutoff_iso": "2026-12-24T05:02:43.346744+00:00",
+    "collection_mode": "incremental",
+    "collection_cutoff_iso": "2026-12-25T05:02:43.346744+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -11664,10 +11664,9 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 1,
-        "failed_fetches": 4,
-        "last_error": "HTTP Error 429: Too Many Requests",
-        "candidate_count": 56
+        "successful_fetches": 5,
+        "failed_fetches": 0,
+        "candidate_count": 318
       },
       "Crossref": {
         "type": "crossref",
@@ -11683,9 +11682,9 @@
       },
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 0,
-        "failed_fetches": 5,
-        "last_error": "HTTP Error 429: Unknown Error"
+        "successful_fetches": 5,
+        "failed_fetches": 0,
+        "candidate_count": 150
       },
       "SAH Annual International Conference": {
         "type": "conference",
@@ -11721,8 +11720,8 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 6,
-    "failed_fetches": 14,
+    "successful_fetches": 15,
+    "failed_fetches": 5,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 15,
@@ -11748,7 +11747,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 1000,
     "max_data_bytes": 67108864,
-    "data_bytes": 596605,
+    "data_bytes": 596551,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,

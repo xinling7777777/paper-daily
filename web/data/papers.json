@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 25 Dec 2026 05:02:43 +0000",
-  "generated_at_iso": "2026-12-25T05:02:43.346744+00:00",
+  "generated_at": "Sat, 26 Dec 2026 02:28:57 +0000",
+  "generated_at_iso": "2026-12-26T02:28:57.191383+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -1985,7 +1985,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7214775572",
@@ -5027,7 +5027,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7214763897",
@@ -5837,7 +5837,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7215037562",
@@ -6938,7 +6938,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7223461378",
@@ -7104,7 +7104,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.29071v1",
@@ -7420,6 +7420,159 @@
       "first_seen_at": "2026-10-11T00:33:49.525788+00:00",
       "last_seen_at": "2026-10-11T00:33:49.525788+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "openalex:W7254292192",
+      "source": "OpenAlex",
+      "title": "A Scientific Study on the Characterization of an Archaeological Wooden Main Entrance Door of Al-Fath Royal Mosque in Abdin, Cairo,",
+      "authors": [
+        "Ilham Nuraldin",
+        "Nesrin M.N. El Hadidi",
+        "S. Darwish",
+        "Abu Elfotoh Abdelmonam"
+      ],
+      "summary": "In historical and archaeological Islamic buildings, wooden doors are considered an important component that reflects aesthetic and functional aspects. This research presents detailed scientific documentation and an investigation of an Ottoman wooden door at the main entrance of Al-Fath Mosquein Cairo, Egypt. The wooden door has metal hinges, metallic ornamental units (partial losses), residues of multi-layer coatings, and a conventional double-sided panel system (frame-and-panel) for the wooden structure. This research aims to present documentation procedures, examinations, and analyses to investigate the morphological, structural, and chemical changes caused by natural environmental exposure for an archaeological wooden door according to the principles of conservation science. The study starts with an accurate recording that includes a metric survey, high-resolution digital imaging, and orthographical documentation to enable accurate identification of structural and morphological features. Assessment was performed using visual inspection, a digital microscope, a scanning electron microscope coupled with energy-dispersive X-ray spectroscopy (SEM-EDX), colorimetric measurements, Fourier transform infrared spectroscopy (FTIR), and X-ray diffraction (XRD). The results showed that the wooden door had significantly deteriorated due to prolonged environmental exposure and presented guidelines for conservation and long-term preservation.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7254292192",
+      "doi": "https://doi.org/10.21608/jarch.2027.547592",
+      "pdf_url": "",
+      "oa_url": "https://doi.org/10.21608/jarch.2027.547592",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.21608/jarch.2027.547592",
+      "publisher_url": "https://doi.org/10.21608/jarch.2027.547592",
+      "open_access": true,
+      "license": "gold",
+      "categories": [
+        "Documentation",
+        "Archaeology",
+        "Engineering",
+        "Visual arts",
+        "Characterization (materials science)",
+        "Natural (archaeology)",
+        "Excavation",
+        "Art"
+      ],
+      "seed_topic": "architectural_archaeology_digital_heritage",
+      "search_query": "building archaeology",
+      "matches": [
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.444,
+          "level": "medium",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.93,
+          "domain_validation_reason": "研究对象为开罗历史清真寺的奥斯曼时期考古木门，涉及度量测绘、高分辨率数字成像与正射记录等遗产记录及保护分析，属于建筑考古与数字遗产范畴。",
+          "llm_reason": "论文直接涉及历史建筑木构件的建筑考古记录、高分辨率数字成像与正射文档，以及建筑遗产保护中的材料劣化分析，匹配“historic building survey”“digital heritage”“built heritage”“heritage conservation”等关键词；但其重点在材料表征而非HBIM、3D扫描或建筑年代与建造史，因此属于中等相关，需人工复核其数字记录部分是否达到你研究所需的深度。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.406,
+          "level": "low",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.387,
+          "level": "low",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.387,
+          "level": "low",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.387,
+          "level": "low",
+          "reason": "建筑领域语境：preservation、conservation",
+          "keyword_hits": [],
+          "domain_hits": [
+            "preservation",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "architectural_archaeology_digital_heritage",
+        "topic_name": "建筑考古与数字遗产",
+        "score": 0.444,
+        "level": "medium",
+        "reason": "建筑领域语境：preservation、conservation",
+        "keyword_hits": [],
+        "domain_hits": [
+          "preservation",
+          "conservation"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.93,
+        "domain_validation_reason": "研究对象为开罗历史清真寺的奥斯曼时期考古木门，涉及度量测绘、高分辨率数字成像与正射记录等遗产记录及保护分析，属于建筑考古与数字遗产范畴。",
+        "llm_reason": "论文直接涉及历史建筑木构件的建筑考古记录、高分辨率数字成像与正射文档，以及建筑遗产保护中的材料劣化分析，匹配“historic building survey”“digital heritage”“built heritage”“heritage conservation”等关键词；但其重点在材料表征而非HBIM、3D扫描或建筑年代与建造史，因此属于中等相关，需人工复核其数字记录部分是否达到你研究所需的深度。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是对开罗阿卜丁区Al-Fath皇家清真寺主入口的奥斯曼时期考古木门进行科学记录与劣化表征，明确其形态、结构和化学变化，并据此提出保护与长期保存建议。",
+        "method": "研究先进行公制测绘、高分辨率数字成像和正射影像记录，以准确识别结构与形态特征；随后通过目视检查、数码显微镜、扫描电镜联用能谱（SEM-EDX）、色度测量、傅里叶变换红外光谱（FTIR）和X射线衍射（XRD）进行材料与劣化分析。",
+        "innovation": "论文将建筑考古记录与多手段材料表征结合，针对特定奥斯曼木门形成从形态记录到化学分析的完整调查流程；其贡献在于提供该木门的详细科学文档和劣化证据，而非提出新的通用方法或数字重建系统。",
+        "evidence": "摘要明确列出测绘、高分辨率数字成像、正射记录以及目视检查、数码显微镜、SEM-EDX、色度测量、FTIR和XRD等分析手段，并报告木门因长期环境暴露而显著劣化，同时给出保护与长期保存指南；但摘要未提供具体定量结果或对比实验数据。",
+        "limitations": "摘要未说明样本数量、具体劣化产物、定量指标、保护指南的详细内容，也未涉及HBIM、三维重建或建筑年代学分析；需要阅读全文确认记录精度、分析深度和结论的普适性。",
+        "why_relevant": "论文直接涉及历史建筑木构件的建筑考古记录、高分辨率数字成像与正射文档，以及建筑遗产保护中的材料劣化分析，匹配“historic building survey”“digital heritage”“built heritage”“heritage conservation”等关键词；但其重点在材料表征而非HBIM、3D扫描或建筑年代与建造史，因此属于中等相关，需人工复核其数字记录部分是否达到你研究所需的深度。",
+        "translation": "在历史与考古伊斯兰建筑中，木门被认为是体现美学与功能方面的重要构件。本研究对埃及开罗Al-Fath清真寺主入口的一扇奥斯曼木门进行了详细的科学记录与调查。该木门带有金属铰链、金属装饰单元（部分缺失）、多层涂层残留物，以及用于木结构的常规双面镶板系统（框架-镶板）。本研究旨在依据保护科学原则，呈现记录程序、检查和分析，以调查考古木门因自然环境暴露而引起的形态、结构和化学变化。研究首先进行精确记录，包括公制测绘、高分辨率数字成像和正射文档，以便准确识别结构与形态特征。评估通过目视检查、数码显微镜、扫描电子显微镜联用能量色散X射线光谱（SEM-EDX）、色度测量、傅里叶变换红外光谱（FTIR）和X射线衍射（XRD）进行。结果表明，该木门因长期环境暴露而显著劣化，并提出了保护与长期保存的指南。"
+      },
+      "first_seen_at": "2026-12-26T02:28:57.191383+00:00",
+      "last_seen_at": "2026-12-26T02:28:57.191383+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex:W7221144901",
@@ -8949,7 +9102,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7214178284",
@@ -11870,7 +12023,7 @@
       },
       "first_seen_at": "2026-12-25T05:02:43.346744+00:00",
       "last_seen_at": "2026-12-25T05:02:43.346744+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.27784v1",
@@ -12796,23 +12949,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 10,
-    "daily_candidate_paper_count": 7,
+    "candidate_paper_count": 4,
+    "daily_candidate_paper_count": 1,
     "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 190,
-    "daily_outside_cutoff_count": 18,
+    "raw_daily_candidate_count": 553,
+    "daily_outside_cutoff_count": 172,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 145,
-    "llm_domain_validated_count": 33,
-    "llm_domain_filtered_count": 23,
-    "high_recall_expansion_candidates": 18,
+    "filtered_low_relevance_count": 317,
+    "llm_domain_validated_count": 45,
+    "llm_domain_filtered_count": 41,
+    "high_recall_expansion_candidates": 77,
     "max_llm_domain_validations": 50,
     "days": 1,
-    "collection_mode": "lookback",
-    "collection_cutoff_iso": "2026-12-24T05:02:43.346744+00:00",
+    "collection_mode": "incremental",
+    "collection_cutoff_iso": "2026-12-25T05:02:43.346744+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -12930,10 +13083,9 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 1,
-        "failed_fetches": 4,
-        "last_error": "HTTP Error 429: Too Many Requests",
-        "candidate_count": 56
+        "successful_fetches": 5,
+        "failed_fetches": 0,
+        "candidate_count": 318
       },
       "Crossref": {
         "type": "crossref",
@@ -12949,9 +13101,9 @@
       },
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 0,
-        "failed_fetches": 5,
-        "last_error": "HTTP Error 429: Unknown Error"
+        "successful_fetches": 5,
+        "failed_fetches": 0,
+        "candidate_count": 150
       },
       "SAH Annual International Conference": {
         "type": "conference",
@@ -12987,8 +13139,8 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 6,
-    "failed_fetches": 14,
+    "successful_fetches": 15,
+    "failed_fetches": 5,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 15,
@@ -13007,14 +13159,14 @@
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 81,
-    "new_paper_count": 7,
-    "retained_paper_count": 74,
+    "paper_count": 82,
+    "new_paper_count": 1,
+    "retained_paper_count": 81,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 965151,
+    "data_bytes": 975718,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
