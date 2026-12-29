@@ -1,6 +1,6 @@
 {
-  "generated_at": "Mon, 28 Dec 2026 02:16:17 +0000",
-  "generated_at_iso": "2026-12-28T02:16:17.258213+00:00",
+  "generated_at": "Tue, 29 Dec 2026 04:18:09 +0000",
+  "generated_at_iso": "2026-12-29T04:18:09.275832+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -10578,6 +10578,153 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7253951808",
+      "source": "OpenAlex",
+      "title": "From Maritime Cult to Local Religion: The Transmission and Localization of Mazu Worship in Qing Liaoning",
+      "authors": [
+        "Zhiyi Wang",
+        "Haiping Lv",
+        "华玉冰"
+      ],
+      "summary": "During the Qing dynasty, Mazu worship spread from China’s southeastern coast to Liaoning through maritime trade, migration, and naval activity. Drawing on local gazetteers, inscriptions, historical maps, and fieldwork materials, this article examines the agents of transmission, institutional settings, and changing functions of Tianhou temples. It identifies three settings in which the worship became established: coastal-defense strongholds, merchant guild halls, and existing local temples. In these settings, Mazu’s protective functions expanded from maritime navigation to river transport, flood protection, and local public worship, while temple spaces and architectural forms incorporated regional traditions. The article argues that localization resulted from interactions among state recognition, mobile social groups, commercial and military networks, and local society. The Liaoning case thus shows how a transregional religious tradition acquired a stable local presence through adaptation to established social organizations, transport networks, and ritual spaces.",
+      "published": "2026-12-22T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7253951808",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11416381/v1",
+      "pdf_url": "https://www.researchsquare.com/article/rs-11416381/v1.pdf?c=1797993752000",
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-11416381/v1",
+      "repository_url": "https://doi.org/10.21203/rs.3.rs-11416381/v1",
+      "doi_url": "https://doi.org/10.21203/rs.3.rs-11416381/v1",
+      "publisher_url": "https://doi.org/10.21203/rs.3.rs-11416381/v1",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Worship",
+        "State (computer science)",
+        "Cult",
+        "Flood myth",
+        "Social relationship",
+        "History",
+        "Guild",
+        "Archaeology"
+      ],
+      "seed_topic": "sino_japanese_korean_architectural_exchange",
+      "search_query": "Sino-Japanese architectural exchange",
+      "matches": [
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.25,
+          "level": "low",
+          "reason": "建筑领域语境：temple",
+          "keyword_hits": [],
+          "domain_hits": [
+            "temple"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.78,
+          "domain_validation_reason": "论文考察清代辽宁妈祖信仰传播与本土化，涉及天后宫寺庙空间与建筑形式对区域传统的吸收，属于宗教建筑传播与本土化研究，契合中日韩建筑文化交流方向。",
+          "llm_reason": "论文涉及宗教建筑（天后宫/妈祖庙）在跨区域传播中的空间与建筑形式适应，匹配“architectural adaptation”“architectural transmission”“cultural exchange”“historic buildings”等关键词，并涉及中国东南沿海与辽宁之间的建筑知识传播与本土化。但论文核心是宗教传播与地方社会互动，建筑形式分析在摘要中仅简要提及，并非以中日韩建筑交流或建筑技术传播为主线，因此匹配度较低，需人工复核其建筑交流内容是否足够具体。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.231,
+          "level": "low",
+          "reason": "建筑领域语境：temple",
+          "keyword_hits": [],
+          "domain_hits": [
+            "temple"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：temple",
+          "keyword_hits": [],
+          "domain_hits": [
+            "temple"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：temple",
+          "keyword_hits": [],
+          "domain_hits": [
+            "temple"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.194,
+          "level": "low",
+          "reason": "建筑领域语境：temple",
+          "keyword_hits": [],
+          "domain_hits": [
+            "temple"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "sino_japanese_korean_architectural_exchange",
+        "topic_name": "中日韩建筑文化交流",
+        "score": 0.25,
+        "level": "low",
+        "reason": "建筑领域语境：temple",
+        "keyword_hits": [],
+        "domain_hits": [
+          "temple"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.78,
+        "domain_validation_reason": "论文考察清代辽宁妈祖信仰传播与本土化，涉及天后宫寺庙空间与建筑形式对区域传统的吸收，属于宗教建筑传播与本土化研究，契合中日韩建筑文化交流方向。",
+        "llm_reason": "论文涉及宗教建筑（天后宫/妈祖庙）在跨区域传播中的空间与建筑形式适应，匹配“architectural adaptation”“architectural transmission”“cultural exchange”“historic buildings”等关键词，并涉及中国东南沿海与辽宁之间的建筑知识传播与本土化。但论文核心是宗教传播与地方社会互动，建筑形式分析在摘要中仅简要提及，并非以中日韩建筑交流或建筑技术传播为主线，因此匹配度较低，需人工复核其建筑交流内容是否足够具体。"
+      },
+      "backfilled_from_recent_arxiv": true,
+      "chinese_summary": {
+        "problem": "论文要解决的是：清代妈祖信仰如何从中国东南沿海传播到辽宁，并在当地获得稳定存在，即跨区域宗教传统如何通过适应既有社会组织、交通网络和仪式空间而实现本土化。",
+        "method": "论文以地方志、碑刻、历史地图和田野调查材料为基础，考察妈祖信仰传播的推动者、制度环境以及天后宫功能的变化。作者识别出妈祖信仰得以确立的三类场所：海防要塞、商人会馆和既有地方寺庙，并分析其保护功能从航海扩展至河运、防洪和地方公共祭祀的过程。",
+        "innovation": "论文将妈祖信仰在辽宁的本土化解释为国家认可、流动社会群体、商业与军事网络以及地方社会之间互动的结果，并具体指出信仰通过嵌入既有社会组织、交通网络和仪式空间而获得地方稳定性；同时关注寺庙空间与建筑形式对区域传统的吸收。",
+        "evidence": "摘要所述证据包括地方志、碑刻、历史地图和田野调查材料，以及由此归纳的三类信仰确立场所和功能扩展路径；摘要未提供具体案例数量、田野调查规模或量化数据，需阅读全文确认证据细节。",
+        "limitations": "摘要未说明田野调查的具体范围、碑刻与地方志的样本量及分析方法，也未展开建筑形式吸收区域传统的具体案例；建筑交流层面的证据强度需阅读全文确认。",
+        "why_relevant": "论文涉及宗教建筑（天后宫/妈祖庙）在跨区域传播中的空间与建筑形式适应，匹配“architectural adaptation”“architectural transmission”“cultural exchange”“historic buildings”等关键词，并涉及中国东南沿海与辽宁之间的建筑知识传播与本土化。但论文核心是宗教传播与地方社会互动，建筑形式分析在摘要中仅简要提及，并非以中日韩建筑交流或建筑技术传播为主线，因此匹配度较低，需人工复核其建筑交流内容是否足够具体。",
+        "translation": "清代，妈祖信仰通过海上贸易、移民和海军活动从中国东南沿海传播到辽宁。本文利用地方志、碑刻、历史地图和田野调查材料，考察传播的推动者、制度环境以及天后宫功能的变化。文章识别出妈祖信仰得以确立的三类场所：海防要塞、商人会馆和既有地方寺庙。在这些场所中，妈祖的保护功能从航海扩展至河运、防洪和地方公共祭祀，同时寺庙空间与建筑形式吸收了区域传统。文章认为，本土化是国家认可、流动社会群体、商业与军事网络以及地方社会之间互动的结果。辽宁案例由此表明，一种跨区域宗教传统如何通过适应既有社会组织、交通网络和仪式空间而获得稳定的地方存在。"
+      },
+      "first_seen_at": "2026-12-29T04:18:09.275832+00:00",
+      "last_seen_at": "2026-12-29T04:18:09.275832+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7240930167",
       "source": "OpenAlex",
       "title": "How Stable Is a Building-Priority List? A Stress Test of Register-Based Survey Scoring in Central Trondheim",
@@ -12949,23 +13096,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 3,
-    "daily_candidate_paper_count": 0,
+    "candidate_paper_count": 4,
+    "daily_candidate_paper_count": 1,
     "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 554,
-    "daily_outside_cutoff_count": 172,
+    "raw_daily_candidate_count": 417,
+    "daily_outside_cutoff_count": 150,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 0,
-    "daily_backfill_added_count": 0,
+    "daily_backfill_candidate_count": 1,
+    "daily_backfill_added_count": 1,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 317,
-    "llm_domain_validated_count": 45,
-    "llm_domain_filtered_count": 42,
-    "high_recall_expansion_candidates": 76,
+    "filtered_low_relevance_count": 220,
+    "llm_domain_validated_count": 30,
+    "llm_domain_filtered_count": 26,
+    "high_recall_expansion_candidates": 23,
     "max_llm_domain_validations": 50,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-27T01:44:59.156015+00:00",
+    "collection_cutoff_iso": "2026-12-28T02:16:17.258213+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -13083,9 +13230,10 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 5,
-        "failed_fetches": 0,
-        "candidate_count": 319
+        "successful_fetches": 2,
+        "failed_fetches": 3,
+        "last_error": "HTTP Error 429: Too Many Requests",
+        "candidate_count": 130
       },
       "Crossref": {
         "type": "crossref",
@@ -13139,8 +13287,8 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 15,
-    "failed_fetches": 5,
+    "successful_fetches": 12,
+    "failed_fetches": 8,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 15,
@@ -13159,14 +13307,14 @@
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 82,
-    "new_paper_count": 0,
+    "paper_count": 83,
+    "new_paper_count": 1,
     "retained_paper_count": 82,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 975717,
+    "data_bytes": 985949,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
