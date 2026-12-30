@@ -1,6 +1,6 @@
 {
-  "generated_at": "Tue, 29 Dec 2026 04:18:09 +0000",
-  "generated_at_iso": "2026-12-29T04:18:09.275832+00:00",
+  "generated_at": "Wed, 30 Dec 2026 02:52:06 +0000",
+  "generated_at_iso": "2026-12-30T02:52:06.817706+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -10722,7 +10722,7 @@
       },
       "first_seen_at": "2026-12-29T04:18:09.275832+00:00",
       "last_seen_at": "2026-12-29T04:18:09.275832+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "openalex:W7240930167",
@@ -13096,23 +13096,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 4,
-    "daily_candidate_paper_count": 1,
-    "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 417,
-    "daily_outside_cutoff_count": 150,
+    "candidate_paper_count": 2,
+    "daily_candidate_paper_count": 0,
+    "conference_candidate_paper_count": 2,
+    "raw_daily_candidate_count": 554,
+    "daily_outside_cutoff_count": 173,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 1,
-    "daily_backfill_added_count": 1,
+    "daily_backfill_candidate_count": 0,
+    "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 220,
-    "llm_domain_validated_count": 30,
-    "llm_domain_filtered_count": 26,
-    "high_recall_expansion_candidates": 23,
+    "filtered_low_relevance_count": 315,
+    "llm_domain_validated_count": 45,
+    "llm_domain_filtered_count": 43,
+    "high_recall_expansion_candidates": 76,
     "max_llm_domain_validations": 50,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-28T02:16:17.258213+00:00",
+    "collection_cutoff_iso": "2026-12-29T04:18:09.275832+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -13230,16 +13230,15 @@
     "source_stats": {
       "OpenAlex": {
         "type": "openalex",
-        "successful_fetches": 2,
-        "failed_fetches": 3,
-        "last_error": "HTTP Error 429: Too Many Requests",
-        "candidate_count": 130
+        "successful_fetches": 5,
+        "failed_fetches": 0,
+        "candidate_count": 319
       },
       "Crossref": {
         "type": "crossref",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 169
+        "candidate_count": 168
       },
       "Semantic Scholar": {
         "type": "semantic_scholar",
@@ -13287,15 +13286,15 @@
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 12,
-    "failed_fetches": 8,
+    "successful_fetches": 15,
+    "failed_fetches": 5,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 15,
     "conference_source_count": 5,
     "cached_conference_candidate_count": 6,
     "clear_cache": false,
-    "conference_abstract_enrichment_attempted": 3,
+    "conference_abstract_enrichment_attempted": 2,
     "conference_abstract_enrichment_succeeded": 0,
     "conference_abstract_enrichment_skipped": 0,
     "conference_abstract_enrichment_sources": [
@@ -13303,18 +13302,18 @@
       "openalex",
       "crossref"
     ],
-    "conference_arxiv_enrichment_attempted": 3,
+    "conference_arxiv_enrichment_attempted": 2,
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
     "paper_count": 83,
-    "new_paper_count": 1,
-    "retained_paper_count": 82,
+    "new_paper_count": 0,
+    "retained_paper_count": 83,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 985949,
+    "data_bytes": 985889,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
