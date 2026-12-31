@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 30 Dec 2026 02:52:06 +0000",
-  "generated_at_iso": "2026-12-30T02:52:06.817706+00:00",
+  "generated_at": "Thu, 31 Dec 2026 02:52:20 +0000",
+  "generated_at_iso": "2026-12-31T02:52:20.740719+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -1633,6 +1633,185 @@
       "first_seen_at": "2026-09-26T23:59:33.442907+00:00",
       "last_seen_at": "2026-09-26T23:59:33.442907+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "openalex:W7242406188",
+      "source": "OpenAlex",
+      "title": "Tracing of modern architectural styles characteristics of Kulangsu Island in Xiamen based on deep learning",
+      "authors": [
+        "Jiahao Zhang",
+        "Jiaqi Xu",
+        "王束寒",
+        "邱昊辰"
+      ],
+      "summary": "The study of mixed-style characteristics in modern architecture is of great significance for cultural heritage conservation. This paper constructs MixedarchStyleNet, a computational analysis tool tailored for mixed-style architectural heritage. It uses a graph convolutional network (GCN) to identify stylistic elements in building facades and employs a prototype attention mechanism for analysis. The model was applied to the modern architecture of Kulangsu Island in Xiamen, achieving high-precision identification of stylistic elements in the island’s historic buildings. From the perspectives of spatial distribution and functional typology, this study quantitatively analyzes the historical and cultural context and evolutionary patterns underlying the architecture, providing quantitative support, visual interpretation, and analytical assistance for architectural history research. It also offers new analytical perspectives and technical means for studying the cross‑border dissemination of architectural cultures.",
+      "published": "2026-12-30T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7242406188",
+      "doi": "https://doi.org/10.1038/s40494-026-03187-y",
+      "pdf_url": "https://www.nature.com/articles/s40494-026-03187-y_reference.pdf",
+      "oa_url": "https://doi.org/10.1038/s40494-026-03187-y",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.1038/s40494-026-03187-y",
+      "publisher_url": "https://doi.org/10.1038/s40494-026-03187-y",
+      "open_access": true,
+      "license": "hybrid",
+      "categories": [
+        "Architecture",
+        "Tracing",
+        "Context (archaeology)",
+        "Identification (biology)",
+        "Cultural heritage",
+        "Deep learning",
+        "Computer science",
+        "Artificial intelligence"
+      ],
+      "seed_topic": "sino_japanese_korean_architectural_exchange",
+      "search_query": "Sino-Japanese architectural exchange",
+      "matches": [
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.541,
+          "level": "medium",
+          "reason": "关键词命中：architectural history、historic buildings、heritage conservation；建筑领域语境：architectural history、architectural heritage、conservation、historic buildings",
+          "keyword_hits": [
+            "architectural history",
+            "historic buildings",
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "architectural history",
+            "architectural heritage",
+            "conservation",
+            "historic buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.95,
+          "domain_validation_reason": "研究对象为厦门鼓浪屿近代历史建筑与建筑遗产的风格特征及建筑史分析，深度学习仅为方法工具，属于历史建筑与建筑遗产研究。",
+          "llm_reason": "论文直接涉及中国近代历史建筑（鼓浪屿）的建筑史研究，命中architectural history、historic buildings、heritage conservation等关键词，且其定量分析空间分布与功能类型的方法可为东亚历史建筑的类型、地域特征与比较建筑史研究提供技术参考；但论文核心是深度学习风格识别工具，并非东亚建筑史本体研究，且案例限于鼓浪屿一地，与日本、韩国建筑及比较建筑史的关联需人工复核。"
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.54,
+          "level": "medium",
+          "reason": "关键词命中：historic buildings、heritage conservation；建筑领域语境：conservation、historic buildings",
+          "keyword_hits": [
+            "historic buildings",
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation",
+            "historic buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.521,
+          "level": "medium",
+          "reason": "关键词命中：historic buildings、heritage conservation；建筑领域语境：conservation、historic buildings",
+          "keyword_hits": [
+            "historic buildings",
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation",
+            "historic buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.502,
+          "level": "medium",
+          "reason": "关键词命中：historic buildings、heritage conservation；建筑领域语境：conservation、historic buildings",
+          "keyword_hits": [
+            "historic buildings",
+            "heritage conservation"
+          ],
+          "domain_hits": [
+            "conservation",
+            "historic buildings"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.502,
+          "level": "medium",
+          "reason": "关键词命中：heritage conservation、historic buildings；建筑领域语境：heritage conservation、historic buildings、conservation",
+          "keyword_hits": [
+            "heritage conservation",
+            "historic buildings"
+          ],
+          "domain_hits": [
+            "heritage conservation",
+            "historic buildings",
+            "conservation"
+          ],
+          "exclude_hits": [],
+          "domain_score": 1.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "east_asian_architectural_history",
+        "topic_name": "东亚历史建筑与建筑史",
+        "score": 0.541,
+        "level": "medium",
+        "reason": "关键词命中：architectural history、historic buildings、heritage conservation；建筑领域语境：architectural history、architectural heritage、conservation、historic buildings",
+        "keyword_hits": [
+          "architectural history",
+          "historic buildings",
+          "heritage conservation"
+        ],
+        "domain_hits": [
+          "architectural history",
+          "architectural heritage",
+          "conservation",
+          "historic buildings"
+        ],
+        "exclude_hits": [],
+        "domain_score": 1.0,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.95,
+        "domain_validation_reason": "研究对象为厦门鼓浪屿近代历史建筑与建筑遗产的风格特征及建筑史分析，深度学习仅为方法工具，属于历史建筑与建筑遗产研究。",
+        "llm_reason": "论文直接涉及中国近代历史建筑（鼓浪屿）的建筑史研究，命中architectural history、historic buildings、heritage conservation等关键词，且其定量分析空间分布与功能类型的方法可为东亚历史建筑的类型、地域特征与比较建筑史研究提供技术参考；但论文核心是深度学习风格识别工具，并非东亚建筑史本体研究，且案例限于鼓浪屿一地，与日本、韩国建筑及比较建筑史的关联需人工复核。"
+      },
+      "backfilled_from_recent_arxiv": true,
+      "chinese_summary": {
+        "problem": "论文旨在解决近代建筑中混合风格特征难以定量识别与分析的问题，以服务于文化遗产保护，并具体应用于厦门鼓浪屿近代历史建筑。",
+        "method": "构建名为MixedarchStyleNet的计算分析工具，利用图卷积网络（GCN）识别建筑立面的风格元素，并采用原型注意力机制进行分析；随后将该模型应用于鼓浪屿近代建筑，从空间分布和功能类型两个视角对风格元素进行定量分析。",
+        "innovation": "针对混合风格建筑遗产提出专门的计算分析工具，将图卷积网络与原型注意力机制结合用于立面风格元素识别；在鼓浪屿案例中实现高精度风格元素识别，并从空间分布与功能类型角度定量揭示建筑背后的历史文化语境与演化模式，为建筑史研究提供定量支持与可视化解读。",
+        "evidence": "摘要声称模型在鼓浪屿历史建筑上实现了风格元素的高精度识别，并据此开展了空间分布与功能类型的定量分析；但摘要未提供具体精度数值、数据集规模、对比基线或消融实验等可核验细节，证据强度需阅读全文确认。",
+        "limitations": "摘要未说明模型精度指标、训练数据来源与规模、风格类别体系、跨建筑类型或跨地域的泛化能力；原型注意力机制的具体作用与可解释性、空间分布与功能类型分析的具体方法及结论也需阅读全文确认。",
+        "why_relevant": "论文直接涉及中国近代历史建筑（鼓浪屿）的建筑史研究，命中architectural history、historic buildings、heritage conservation等关键词，且其定量分析空间分布与功能类型的方法可为东亚历史建筑的类型、地域特征与比较建筑史研究提供技术参考；但论文核心是深度学习风格识别工具，并非东亚建筑史本体研究，且案例限于鼓浪屿一地，与日本、韩国建筑及比较建筑史的关联需人工复核。",
+        "translation": "近代建筑中混合风格特征的研究对文化遗产保护具有重要意义。本文构建了MixedarchStyleNet，一种面向混合风格建筑遗产的计算分析工具。它使用图卷积网络（GCN）识别建筑立面的风格元素，并采用原型注意力机制进行分析。该模型被应用于厦门鼓浪屿的近代建筑，实现了对岛上历史建筑风格元素的高精度识别。本研究从空间分布和功能类型两个视角，定量分析了建筑背后的历史文化语境与演化模式，为建筑史研究提供定量支持、可视化解读和分析辅助，也为研究建筑文化的跨境传播提供了新的分析视角和技术手段。"
+      },
+      "first_seen_at": "2026-12-31T02:52:20.740719+00:00",
+      "last_seen_at": "2026-12-31T02:52:20.740719+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "openalex:W7128542163",
@@ -10034,6 +10213,150 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7221362482",
+      "source": "OpenAlex",
+      "title": "Mediating Soviet architecture in China, 1930s–1940s: translation, intermediation, and knowledge circulation",
+      "authors": [
+        "Xuerui Wang",
+        "Xiangning Li"
+      ],
+      "summary": "The paper examines the introduction and representation of Soviet architecture in Chinese mass media and professional journals during the 1930s and 1940s. It analyzes how Soviet experiences in urban construction and architectural theory were translated, interpreted, and integrated into China’s architectural knowledge system, from a period of relative easing in Sino-Soviet diplomatic relations to the years of the War of Resistance Against Japan. Through a close reading and comparative analysis of texts and images, it traces their translingual pathways of dissemination, revealing that a substantial portion of these materials was not translated directly from Russian sources but mediated through Japanese-language publications. This finding highlights the extent to which Japanese architectural discourse functioned as a key intermediary in the circulation of Soviet architectural knowledge to China. It further reveals differences in the motivations behind their introduction and sheds light on Chinese architects’ selective reception and reinterpretation. The paper shifts the timeline of Sino-Soviet architectural exchange back to the Republican Era prior to 1949 and characterizes these early exchanges as fragmented and internationally mediated, supplementing and revising existing narratives centered on the policy of “Comprehensive Learning from the Soviet Union” after the founding of the People’s Republic of China in the 1950s. It highlights the role of horizontal knowledge circulation between non-Western contexts in the construction of modern architectural history and offers new historical insights into the origins and composition of modern Chinese architectural ideology.",
+      "published": "2026-12-30T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7221362482",
+      "doi": "https://doi.org/10.1057/s41599-026-09368-1",
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09368-1_reference.pdf",
+      "oa_url": "https://doi.org/10.1057/s41599-026-09368-1",
+      "repository_url": "",
+      "doi_url": "https://doi.org/10.1057/s41599-026-09368-1",
+      "publisher_url": "https://doi.org/10.1057/s41599-026-09368-1",
+      "open_access": true,
+      "license": "gold",
+      "categories": [
+        "Architecture",
+        "Circulation (fluid dynamics)",
+        "Political science",
+        "Computer science",
+        "Engineering",
+        "Engineering ethics",
+        "Business",
+        "Knowledge management"
+      ],
+      "seed_topic": "sino_japanese_korean_architectural_exchange",
+      "search_query": "Sino-Japanese architectural exchange",
+      "matches": [
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.307,
+          "level": "low",
+          "reason": "关键词命中：architectural history；建筑领域语境：architectural history",
+          "keyword_hits": [
+            "architectural history"
+          ],
+          "domain_hits": [
+            "architectural history"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.95,
+          "domain_validation_reason": "论文研究1930—1940年代苏联建筑知识经日本中介传入中国的建筑史与知识传播，属于中国近现代建筑史及东亚建筑交流史范畴。",
+          "llm_reason": "论文直接命中“architectural history”关键词，且研究对象是中国近代建筑知识体系与建筑史书写，涉及中国建筑、日本建筑话语作为中介以及比较建筑史视角，与东亚建筑史和比较建筑史研究高度契合。但论文聚焦1930—1940年代苏联建筑在中国的译介与知识流通，属于中国近代建筑史与跨国知识传播研究，并非对历史建筑本体、建筑形式、类型或地域特征的分析，也不涉及日本、韩国传统建筑或遗产保护，因此与您研究方向的核心议题（历史建筑形式、类型、地域特征及比较建筑史）仅为间接相关，需人工复核其与您具体课题的贴合度。"
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.269,
+          "level": "low",
+          "reason": "建筑领域语境：architectural exchange",
+          "keyword_hits": [],
+          "domain_hits": [
+            "architectural exchange"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.019,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "east_asian_architectural_history",
+        "topic_name": "东亚历史建筑与建筑史",
+        "score": 0.307,
+        "level": "low",
+        "reason": "关键词命中：architectural history；建筑领域语境：architectural history",
+        "keyword_hits": [
+          "architectural history"
+        ],
+        "domain_hits": [
+          "architectural history"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.95,
+        "domain_validation_reason": "论文研究1930—1940年代苏联建筑知识经日本中介传入中国的建筑史与知识传播，属于中国近现代建筑史及东亚建筑交流史范畴。",
+        "llm_reason": "论文直接命中“architectural history”关键词，且研究对象是中国近代建筑知识体系与建筑史书写，涉及中国建筑、日本建筑话语作为中介以及比较建筑史视角，与东亚建筑史和比较建筑史研究高度契合。但论文聚焦1930—1940年代苏联建筑在中国的译介与知识流通，属于中国近代建筑史与跨国知识传播研究，并非对历史建筑本体、建筑形式、类型或地域特征的分析，也不涉及日本、韩国传统建筑或遗产保护，因此与您研究方向的核心议题（历史建筑形式、类型、地域特征及比较建筑史）仅为间接相关，需人工复核其与您具体课题的贴合度。"
+      },
+      "backfilled_from_recent_arxiv": true,
+      "chinese_summary": {
+        "problem": "论文要解决的是1930—1940年代苏联建筑经验如何经由大众媒体与专业期刊进入中国建筑知识体系，以及这些材料是否直接译自俄文、经由何种中介传播的问题。",
+        "method": "对1930—1940年代中国大众媒体和专业期刊中的文本与图像进行细读与比较分析，追踪其跨语言传播路径，并比较不同引入动机与中国建筑师的接受和再解释方式。",
+        "innovation": "论文将中苏建筑交流的时间线前推至1949年前的民国时期，揭示大量苏联建筑材料并非直接译自俄文而是经由日文出版物中介，并据此修正以1950年代“全面学习苏联”为中心的既有叙事，强调非西方语境之间横向知识流动在现代建筑史建构中的作用。",
+        "evidence": "摘要明确报告的核心证据是：对文本与图像的细读和比较分析发现，相当一部分苏联建筑材料并非直接译自俄文，而是经由日文出版物中介；摘要还指出材料引入动机存在差异，中国建筑师存在选择性接受与再解释。具体案例、样本量和统计比例需阅读全文确认。",
+        "limitations": "摘要未说明所考察期刊与文本的具体范围、样本规模、日文中介的具体出版物与译介链条，也未给出“相当一部分”的量化依据；对“选择性接受与再解释”的论证强度需阅读全文确认。",
+        "why_relevant": "论文直接命中“architectural history”关键词，且研究对象是中国近代建筑知识体系与建筑史书写，涉及中国建筑、日本建筑话语作为中介以及比较建筑史视角，与东亚建筑史和比较建筑史研究高度契合。但论文聚焦1930—1940年代苏联建筑在中国的译介与知识流通，属于中国近代建筑史与跨国知识传播研究，并非对历史建筑本体、建筑形式、类型或地域特征的分析，也不涉及日本、韩国传统建筑或遗产保护，因此与您研究方向的核心议题（历史建筑形式、类型、地域特征及比较建筑史）仅为间接相关，需人工复核其与您具体课题的贴合度。",
+        "translation": "本文考察1930年代至1940年代苏联建筑在中国大众媒体和专业期刊中的引入与呈现。文章分析了苏联在城市建设和建筑理论方面的经验如何被翻译、解释并融入中国的建筑知识体系，时间跨度从中苏外交关系相对缓和的时期到抗日战争年代。通过对文本和图像的细读与比较分析，本文追踪了这些材料的跨语言传播路径，揭示出其中相当一部分材料并非直接译自俄文来源，而是经由日文出版物中介。这一发现凸显了日本建筑话语在苏联建筑知识向中国流通中所发挥的关键中介作用。文章进一步揭示了这些材料引入背后动机的差异，并阐明了中国建筑师的选择性接受与再解释。本文将中苏建筑交流的时间线前推至1949年之前的民国时期，并将这些早期交流概括为碎片化的、经由国际中介的交流，从而补充和修正了以1950年代中华人民共和国成立后“全面学习苏联”政策为中心的既有叙事。文章强调了非西方语境之间横向知识流动在现代建筑史建构中的作用，并为现代中国建筑意识形态的起源与构成提供了新的历史洞见。"
+      },
+      "first_seen_at": "2026-12-31T02:52:20.740719+00:00",
+      "last_seen_at": "2026-12-31T02:52:20.740719+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2610.38800v1",
       "source": "arXiv",
       "title": "When Relevant Code Is Wrong: Runtime-Aware Context for AI Coding Agents",
@@ -13096,23 +13419,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 2,
-    "daily_candidate_paper_count": 0,
-    "conference_candidate_paper_count": 2,
-    "raw_daily_candidate_count": 554,
-    "daily_outside_cutoff_count": 173,
+    "candidate_paper_count": 5,
+    "daily_candidate_paper_count": 2,
+    "conference_candidate_paper_count": 3,
+    "raw_daily_candidate_count": 559,
+    "daily_outside_cutoff_count": 179,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 0,
-    "daily_backfill_added_count": 0,
+    "daily_backfill_candidate_count": 2,
+    "daily_backfill_added_count": 2,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 315,
-    "llm_domain_validated_count": 45,
+    "filtered_low_relevance_count": 313,
+    "llm_domain_validated_count": 48,
     "llm_domain_filtered_count": 43,
-    "high_recall_expansion_candidates": 76,
+    "high_recall_expansion_candidates": 77,
     "max_llm_domain_validations": 50,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-29T04:18:09.275832+00:00",
+    "collection_cutoff_iso": "2026-12-30T02:52:06.817706+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -13232,13 +13555,13 @@
         "type": "openalex",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 319
+        "candidate_count": 318
       },
       "Crossref": {
         "type": "crossref",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 168
+        "candidate_count": 169
       },
       "Semantic Scholar": {
         "type": "semantic_scholar",
@@ -13294,7 +13617,7 @@
     "conference_source_count": 5,
     "cached_conference_candidate_count": 6,
     "clear_cache": false,
-    "conference_abstract_enrichment_attempted": 2,
+    "conference_abstract_enrichment_attempted": 3,
     "conference_abstract_enrichment_succeeded": 0,
     "conference_abstract_enrichment_skipped": 0,
     "conference_abstract_enrichment_sources": [
@@ -13302,18 +13625,18 @@
       "openalex",
       "crossref"
     ],
-    "conference_arxiv_enrichment_attempted": 2,
+    "conference_arxiv_enrichment_attempted": 3,
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 83,
-    "new_paper_count": 0,
+    "paper_count": 85,
+    "new_paper_count": 2,
     "retained_paper_count": 83,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 985889,
+    "data_bytes": 1009210,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
