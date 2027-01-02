@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 01 Jan 2027 02:58:57 +0000",
-  "generated_at_iso": "2027-01-01T02:58:57.761037+00:00",
+  "generated_at": "Sat, 02 Jan 2027 02:47:49 +0000",
+  "generated_at_iso": "2027-01-02T02:47:49.229586+00:00",
   "config_source": "issue",
   "data_kind": "daily",
   "topics": [
@@ -10213,6 +10213,149 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "openalex:W7131891254",
+      "source": "OpenAlex",
+      "title": "Reading Lilong: a postcolonial approach to typology",
+      "authors": [
+        "Shiyu Jin"
+      ],
+      "summary": "As a distinctive housing form that emerged during China’s semi-colonial period (1840–1949), Lilong inherited architectural features of the traditional Chinese courtyard house while undergoing profound transformation driven by the commercialisation of housing—an important mechanism of Western economic colonisation. A comparable trajectory can be traced between Shanghai’s Lilong and the Victorian terraced house, reflecting the universal force of capitalism. This universality, grounded in political economy, provides a common analytical ground between East and West for a structural analysis of architecture in which cultural specificities can also be accommodated. Such a structural approach resonates with both architectural typology and the humanistic trajectory of postcolonial theory. This thesis develops a postcolonial approach to typology as a method for exploring colonial architectures and for revealing the confrontational power relations between colonisers and colonised embedded in the built environment. While existing scholarship has not fully examined the typological transformation of Lilong through the lens of political economy, this study positions Lilong housing as a case through which to articulate this postcolonial approach. Whereas postcolonialism seeks to construct new architectural frameworks incorporating non-Western discourses, type and typology have remained largely confined within Western architectural thought. This research aims to move beyond that constraint by rethinking type and typology in a Chinese context, and by using these reconceptualised notions to investigate how Lilong housing was produced and transformed in Shanghai’s semi-colonial confrontation between China and the West. Grounded in political economy, the study applies typological methods to analyse the physical forms and spatial organisations of Lilong, while also drawing on archival research to examine the colonial context of modern Shanghai, the production of Lilong projects, and everyday life in Lilong neighbourhoods. Through both diachronic comparison across categories of Lilong and synchronic comparison between Lilong and the English terraced house, the thesis delineates a typological trajectory of colonial architecture propelled by capitalism’s universal force. In doing so, it advances a concept of type beyond Western discourse—one that captures structural commonalities between China and the West through the lens of political economy—and develops a corresponding typology that makes visible the confrontations inscribed in colonial architectures. Ultimately, the research contributes to understanding the socio-spatial production of Chinese domestic space, proposes a new postcolonial approach to typology, and helps articulate a plural architectural framework bridging East and West.",
+      "published": "2028-01-01T00:00:00+00:00",
+      "updated": "",
+      "paper_url": "https://openalex.org/W7131891254",
+      "doi": "https://doi.org/10.21954/ou.ro.00108524",
+      "pdf_url": "",
+      "oa_url": "https://doi.org/10.21954/ou.ro.00108524",
+      "repository_url": "https://doi.org/10.21954/ou.ro.00108524",
+      "doi_url": "https://doi.org/10.21954/ou.ro.00108524",
+      "publisher_url": "https://oro.open.ac.uk/108524/",
+      "open_access": true,
+      "license": "green",
+      "categories": [
+        "Typology",
+        "Sociology",
+        "Postcolonialism (international relations)",
+        "Politics",
+        "Construct (python library)",
+        "Scholarship",
+        "Aesthetics",
+        "Reading (process)"
+      ],
+      "seed_topic": "east_asian_architectural_history",
+      "search_query": "traditional architecture",
+      "sources": [
+        "OpenAlex"
+      ],
+      "matches": [
+        {
+          "topic_id": "historical_architectural_evolution_typology",
+          "topic_name": "历史建筑演变与类型学",
+          "score": 0.307,
+          "level": "low",
+          "reason": "关键词命中：architectural typology；建筑领域语境：architectural typology",
+          "keyword_hits": [
+            "architectural typology"
+          ],
+          "domain_hits": [
+            "architectural typology"
+          ],
+          "exclude_hits": [],
+          "domain_score": 0.5,
+          "domain_gate_enabled": true,
+          "retrieval_method": "",
+          "domain_validation": "relevant",
+          "domain_validation_confidence": 0.96,
+          "domain_validation_reason": "论文以里弄住宅为对象，运用类型学方法分析其形态与空间组织的历史演变及中西殖民建筑转型，属于历史建筑类型学与建筑演变研究。",
+          "llm_reason": "论文直接匹配研究方向中的 architectural typology、historical building typology、architectural transformation、architectural morphology、traditional architectural forms、historic buildings 与 built heritage 等关键词，具体场景是上海里弄这一历史住宅类型在殖民与商业化条件下的形态与空间组织演变。但论文的核心问题是后殖民类型学方法与政治经济学分析，而非历史建筑演变与类型学本身的一般性研究；其类型学讨论服务于殖民权力关系揭示，与研究方向中建筑形态、空间组织、功能变化与建造体系历史演化的关注点部分重合。基础匹配分数为0.307、等级为low，建议人工复核其类型学分析是否足以支撑历史建筑演变研究。"
+        },
+        {
+          "topic_id": "east_asian_architectural_history",
+          "topic_name": "东亚历史建筑与建筑史",
+          "score": 0.112,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "sino_japanese_korean_architectural_exchange",
+          "topic_name": "中日韩建筑文化交流",
+          "score": 0.094,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "historic_building_conservation_settlements",
+          "topic_name": "历史建筑与历史城镇保护",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        },
+        {
+          "topic_id": "architectural_archaeology_digital_heritage",
+          "topic_name": "建筑考古与数字遗产",
+          "score": 0.037,
+          "level": "low",
+          "reason": "缺少明确关键词，但保留为低门槛候选交给二次验证。",
+          "keyword_hits": [],
+          "domain_hits": [],
+          "exclude_hits": [],
+          "domain_score": 0.0,
+          "domain_gate_enabled": true,
+          "retrieval_method": ""
+        }
+      ],
+      "best_match": {
+        "topic_id": "historical_architectural_evolution_typology",
+        "topic_name": "历史建筑演变与类型学",
+        "score": 0.307,
+        "level": "low",
+        "reason": "关键词命中：architectural typology；建筑领域语境：architectural typology",
+        "keyword_hits": [
+          "architectural typology"
+        ],
+        "domain_hits": [
+          "architectural typology"
+        ],
+        "exclude_hits": [],
+        "domain_score": 0.5,
+        "domain_gate_enabled": true,
+        "retrieval_method": "",
+        "domain_validation": "relevant",
+        "domain_validation_confidence": 0.96,
+        "domain_validation_reason": "论文以里弄住宅为对象，运用类型学方法分析其形态与空间组织的历史演变及中西殖民建筑转型，属于历史建筑类型学与建筑演变研究。",
+        "llm_reason": "论文直接匹配研究方向中的 architectural typology、historical building typology、architectural transformation、architectural morphology、traditional architectural forms、historic buildings 与 built heritage 等关键词，具体场景是上海里弄这一历史住宅类型在殖民与商业化条件下的形态与空间组织演变。但论文的核心问题是后殖民类型学方法与政治经济学分析，而非历史建筑演变与类型学本身的一般性研究；其类型学讨论服务于殖民权力关系揭示，与研究方向中建筑形态、空间组织、功能变化与建造体系历史演化的关注点部分重合。基础匹配分数为0.307、等级为low，建议人工复核其类型学分析是否足以支撑历史建筑演变研究。"
+      },
+      "chinese_summary": {
+        "problem": "论文要解决的是：现有建筑类型学研究主要囿于西方话语，尚未从政治经济学视角充分考察上海里弄在殖民语境下的类型学转型；作者试图建立一种后殖民类型学方法，以揭示殖民建筑中殖民者与被殖民者之间的对抗性权力关系。",
+        "method": "研究以政治经济学为共同分析基础，将类型学方法用于分析里弄的物理形态与空间组织；同时结合档案研究考察近代上海的殖民语境、里弄项目的生产及里弄社区的日常生活。分析上采用跨里弄类别的历时比较，以及里弄与英国联排住宅的共时比较，以勾勒资本主义普遍力量推动下的殖民建筑类型学轨迹。",
+        "innovation": "第一，提出一种后殖民类型学方法，将类型与类型学从西方建筑思想中重新概念化并置于中国语境中；第二，以政治经济学为桥梁，在东西方之间建立结构性比较框架，使文化特殊性也能被纳入分析；第三，通过历时与共时双重比较，揭示嵌入殖民建筑中的对抗性权力关系，并推进超越西方话语的类型概念。",
+        "evidence": "摘要中可核验的证据主要是理论框架与比较设计：以里弄为案例，结合档案研究考察殖民语境、项目生产与日常生活，并通过里弄类别间的历时比较及里弄与英国联排住宅的共时比较来论证类型学轨迹。摘要未提供具体样本量、档案来源、比较指标或量化结果，实证细节需阅读全文确认。",
+        "limitations": "摘要未说明档案材料的范围与代表性、里弄案例的选择标准、比较分析的具体操作化指标，也未交代如何避免政治经济学框架对建筑形态分析的过度决定。后殖民类型学方法的可迁移性与适用边界需阅读全文确认。",
+        "why_relevant": "论文直接匹配研究方向中的 architectural typology、historical building typology、architectural transformation、architectural morphology、traditional architectural forms、historic buildings 与 built heritage 等关键词，具体场景是上海里弄这一历史住宅类型在殖民与商业化条件下的形态与空间组织演变。但论文的核心问题是后殖民类型学方法与政治经济学分析，而非历史建筑演变与类型学本身的一般性研究；其类型学讨论服务于殖民权力关系揭示，与研究方向中建筑形态、空间组织、功能变化与建造体系历史演化的关注点部分重合。基础匹配分数为0.307、等级为low，建议人工复核其类型学分析是否足以支撑历史建筑演变研究。",
+        "translation": "作为中国半殖民时期（1840—1949）出现的一种独特住宅形式，里弄继承了中国传统合院住宅的建筑特征，同时在住房商业化——西方经济殖民的重要机制——的推动下经历了深刻转型。上海里弄与维多利亚时期联排住宅之间可以追溯出一条可比的轨迹，反映出资本主义的普遍力量。这种植根于政治经济学的普遍性，为东西方之间对建筑进行结构分析提供了共同的分析基础，同时也能容纳文化特殊性。这种结构性的方法既与建筑类型学相呼应，也与后殖民理论的人文轨迹相契合。本论文发展出一种后殖民类型学方法，作为探索殖民建筑并揭示嵌入建成环境中的殖民者与被殖民者之间对抗性权力关系的方法。尽管现有学术研究尚未充分从政治经济学视角考察里弄的类型学转型，本研究将里弄住宅定位为一个案例，用以阐明这一后殖民方法。后殖民主义力图构建纳入非西方话语的新建筑框架，而类型与类型学在很大程度上仍局限于西方建筑思想之中。本研究旨在超越这一限制，在中国语境中重新思考类型与类型学，并运用这些重新概念化的概念，考察里弄住宅在上海半殖民时期中西对抗中是如何被生产和转型的。研究以政治经济学为基础，运用类型学方法分析里弄的物理形态与空间组织，同时借助档案研究考察近代上海的殖民语境、里弄项目的生产以及里弄社区的日常生活。通过里弄各类别之间的历时比较，以及里弄与英国联排住宅之间的共时比较，论文勾勒出一条由资本主义普遍力量推动的殖民建筑类型学轨迹。由此，研究推进了一种超越西方话语的类型概念——它通过政治经济学的视角捕捉中西之间的结构性共性——并发展出相应的类型学，使铭刻于殖民建筑中的对抗关系得以显现。最终，本研究有助于理解中国居住空间的社会—空间生产，提出一种新的后殖民类型学方法，并有助于构建连接东西方的多元建筑框架。"
+      },
+      "first_seen_at": "2027-01-02T02:47:49.229586+00:00",
+      "last_seen_at": "2027-01-02T02:47:49.229586+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "openalex:W7221362482",
       "source": "OpenAlex",
       "title": "Mediating Soviet architecture in China, 1930s–1940s: translation, intermediation, and knowledge circulation",
@@ -13419,23 +13562,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 3,
-    "daily_candidate_paper_count": 0,
+    "candidate_paper_count": 4,
+    "daily_candidate_paper_count": 1,
     "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 561,
-    "daily_outside_cutoff_count": 175,
+    "raw_daily_candidate_count": 579,
+    "daily_outside_cutoff_count": 189,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 315,
-    "llm_domain_validated_count": 48,
+    "filtered_low_relevance_count": 320,
+    "llm_domain_validated_count": 49,
     "llm_domain_filtered_count": 45,
-    "high_recall_expansion_candidates": 76,
+    "high_recall_expansion_candidates": 78,
     "max_llm_domain_validations": 50,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-31T02:52:20.740719+00:00",
+    "collection_cutoff_iso": "2027-01-01T02:58:57.761037+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -13555,7 +13698,7 @@
         "type": "openalex",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 319
+        "candidate_count": 317
       },
       "Crossref": {
         "type": "crossref",
@@ -13629,14 +13772,14 @@
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 85,
-    "new_paper_count": 0,
+    "paper_count": 86,
+    "new_paper_count": 1,
     "retained_paper_count": 85,
     "retained_recent_low_count": 0,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 3000,
     "max_data_bytes": 67108864,
-    "data_bytes": 1009208,
+    "data_bytes": 1023652,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,

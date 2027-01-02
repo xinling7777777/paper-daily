@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 01 Jan 2027 02:58:57 +0000",
-  "generated_at_iso": "2027-01-01T02:58:57.761037+00:00",
+  "generated_at": "Sat, 02 Jan 2027 02:47:49 +0000",
+  "generated_at_iso": "2027-01-02T02:47:49.229586+00:00",
   "config_source": "issue",
   "data_kind": "conference",
   "topics": [
@@ -7011,7 +7011,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2027-01-01T02:58:57.761037+00:00",
+      "last_seen_at": "2027-01-02T02:47:49.229586+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8502,7 +8502,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-09-22T00:20:34.100949+00:00",
-      "last_seen_at": "2027-01-01T02:58:57.761037+00:00",
+      "last_seen_at": "2027-01-02T02:47:49.229586+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8851,8 +8851,8 @@
           "domain_gate_enabled": true,
           "retrieval_method": "",
           "domain_validation": "relevant",
-          "domain_validation_confidence": 0.78,
-          "domain_validation_reason": "研究对象为中国门楼木构榫卯与转角斗拱，涉及历史木构建筑的数字重建与参数化设计，属于建筑考古与数字遗产范畴。"
+          "domain_validation_confidence": 0.82,
+          "domain_validation_reason": "研究对象为中国门屋的木构榫卯与转角斗拱，涉及历史建筑构件的数字重建与参数化设计，属于建筑考古与数字遗产范畴。"
         },
         {
           "topic_id": "east_asian_architectural_history",
@@ -8922,8 +8922,8 @@
         "domain_gate_enabled": true,
         "retrieval_method": "",
         "domain_validation": "relevant",
-        "domain_validation_confidence": 0.78,
-        "domain_validation_reason": "研究对象为中国门楼木构榫卯与转角斗拱，涉及历史木构建筑的数字重建与参数化设计，属于建筑考古与数字遗产范畴。"
+        "domain_validation_confidence": 0.82,
+        "domain_validation_reason": "研究对象为中国门屋的木构榫卯与转角斗拱，涉及历史建筑构件的数字重建与参数化设计，属于建筑考古与数字遗产范畴。"
       },
       "chinese_summary": {
         "problem": "DBLP 题录没有摘要，且未在外部论文索引中找到足够可靠的同题论文摘要。",
@@ -8935,7 +8935,7 @@
         "translation": "摘要不可用，无法提供可靠中文翻译。"
       },
       "first_seen_at": "2026-08-25T22:14:10.949398+00:00",
-      "last_seen_at": "2027-01-01T02:58:57.761037+00:00",
+      "last_seen_at": "2027-01-02T02:47:49.229586+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -11530,23 +11530,23 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 3,
-    "daily_candidate_paper_count": 0,
+    "candidate_paper_count": 4,
+    "daily_candidate_paper_count": 1,
     "conference_candidate_paper_count": 3,
-    "raw_daily_candidate_count": 561,
-    "daily_outside_cutoff_count": 175,
+    "raw_daily_candidate_count": 579,
+    "daily_outside_cutoff_count": 189,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
-    "filtered_low_relevance_count": 315,
-    "llm_domain_validated_count": 48,
+    "filtered_low_relevance_count": 320,
+    "llm_domain_validated_count": 49,
     "llm_domain_filtered_count": 45,
-    "high_recall_expansion_candidates": 76,
+    "high_recall_expansion_candidates": 78,
     "max_llm_domain_validations": 50,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-31T02:52:20.740719+00:00",
+    "collection_cutoff_iso": "2027-01-01T02:58:57.761037+00:00",
     "max_per_topic": 30,
     "max_new_papers": 50,
     "max_new_conference_papers": 50,
@@ -11666,7 +11666,7 @@
         "type": "openalex",
         "successful_fetches": 5,
         "failed_fetches": 0,
-        "candidate_count": 319
+        "candidate_count": 317
       },
       "Crossref": {
         "type": "crossref",
@@ -11747,7 +11747,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 1000,
     "max_data_bytes": 67108864,
-    "data_bytes": 596509,
+    "data_bytes": 596515,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
